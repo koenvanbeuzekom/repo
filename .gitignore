@@ -1,0 +1,12 @@
+# Obsidian UI state — regenerates on open, no history value
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+
+# Claude Code session data — conversation logs, not vault content
+.claude/
+
+# Copyrighted source material + personal documents (diploma) — do not version
+raw/
+
+# Misc noise
+.Rhistory
