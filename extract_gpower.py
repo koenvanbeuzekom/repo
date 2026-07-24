@@ -1,17 +1,16 @@
-import PyPDF2
-import re
+"""Extraheer de G*Power 3.1 Manual uit raw/Books/GPowerManual.pdf en
+schrijf de volledige tekst als één Markdown-note naar
+wiki/sources/gpower-manual.md.
+"""
 
-with open("raw/Books/GPowerManual.pdf", "rb") as f:
-    r = PyPDF2.PdfReader(f)
-    pages = []
-    for page in r.pages:
-        t = page.extract_text() or ""
-        t = t.replace("\xad", "")
-        t = re.sub(r"\n{3,}", "\n\n", t).strip()
-        if t:
-            pages.append(t)
+import sys
 
-header = """---
+from pdf_helpers import open_pdf, clean_text
+
+PDF_PATH = "raw/Books/GPowerManual.pdf"
+OUT_PATH = "wiki/sources/gpower-manual.md"
+
+HEADER = """---
 source: "G*Power 3.1 Manual"
 author: "Faul, Erdfelder, Lang, Buchner"
 tags: [gpower, power-analysis, statistics, tools]
@@ -34,8 +33,39 @@ Zie ook: [[cohen-power/README]] | [[sample-size-statistical-power]]
 
 """
 
-with open("wiki/sources/gpower-manual.md", "w", encoding="utf-8") as f:
-    f.write(header)
-    f.write("\n\n---\n\n".join(pages))
 
-print(f"Done: {len(pages)} pages -> wiki/sources/gpower-manual.md")
+def extract_pages(reader):
+    """Extraheer en schoon de tekst van elke pagina op, sla lege pagina's over.
+
+    In tegenstelling tot extract_cohen.py worden aanhalingstekens hier NIET
+    genormaliseerd, om de bestaande output van gpower-manual.md ongewijzigd
+    te laten.
+    """
+    pages = []
+    for page in reader.pages:
+        text = page.extract_text() or ""
+        text = clean_text(text, normalize_quotes=False)
+        if text:
+            pages.append(text)
+    return pages
+
+
+def main():
+    """Lees de G*Power-PDF en schrijf de volledige tekst als één Markdown-note."""
+    try:
+        reader = open_pdf(PDF_PATH)
+    except FileNotFoundError as e:
+        print(f"FOUT: {e}")
+        sys.exit(1)
+
+    pages = extract_pages(reader)
+
+    with open(OUT_PATH, "w", encoding="utf-8") as f:
+        f.write(HEADER)
+        f.write("\n\n---\n\n".join(pages))
+
+    print(f"Done: {len(pages)} pages -> {OUT_PATH}")
+
+
+if __name__ == "__main__":
+    main()

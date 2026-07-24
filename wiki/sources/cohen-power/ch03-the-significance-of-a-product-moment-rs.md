@@ -19,7 +19,7 @@ tical method of expression of the relationship between two variables is
 the Pearson product-moment correlation coefficient, r. 
 r is an index of linear relationship, the slope of the best-fitting straight 
 line for a bivariate (X, Y) distribution where the X and Y variables have 
-each been standardized to the same variability. Its limits are -1.00 to 
+each been standardized to the same variability. Its limits are - 1.00 to 
 + 1.00. The purpose of this handbook precludes the use of space for a 
 detailed consideration of the interpretations and assumptions of r. For this, 
 the reader is referred to a general textbook, such as Cohen & Cohen (1983). 
@@ -43,7 +43,7 @@ population parameter involved, namely r, the population correlation co
 efficient. It is possible to test the null hypothesis that the population r equals 
 any value c (discussed in Chapter 4). In most instances, however, the behav
 ioral scientist is interested in whether there is any (linear) relationship 
-between two variables, and this translates into the null hypothesis, H0: 
+between two variables, and this translates into the null hypothesis, H0 : 
 r = 0. Thus, in common statistical parlance, a significant r. is one which 
 leads to a rejection of the null hypothesis that the population r is zero. It 
 is around this null hypothesis that this chapter and its tables are oriented. 
@@ -52,7 +52,7 @@ The significance test of r. may proceed by means of the t distribution,
 as follows: 
 (3.1.1) 
 where n is the number of (X, Y) pairs in the sample, and the appropriate 
-t distribution is that for n -2 degrees of freedom. 1 As in tests on means, 
+t distribution is that for n - 2 degrees of freedom. 1 As in tests on means, 
 the t criterion for rejection depends on the a (significance) level and the 
 directionality of the test: 
 I. If either a positive or a negative value of r. is considered (a priori) 
@@ -68,7 +68,10 @@ dicting Y from X, when each is in its original(" raw") unit of measurement,
 is called the regression coefficient, Bvx· Bvx is simply the unstandardized 
 slope of Y on X and can be written simply as a function of r and the two 
 standard deviations, ax and ay: 
-(3.1.2) ay Bvx= r-; ax 
+(3.1.2) 
+ay 
+Bvx= r-; 
+ax 
 ' In the power tables, minimum values of r. necessary for significance, given a and n, 
 are provided in the criterion r (r.) column. This obviates the necessity in most instances 
 of computing t from formula (3.1.1) and interpolating for df in t tables. See Section 3.5 
@@ -77,7 +80,8 @@ which describes this procedure in detail.
 3.2 THE EFFECT SIZE: r 
 thus 
 (3.1.3) ux r=Bvx-. 
-O'y 77 
+O'y 
+77 
 Bvx. being the slope of the regression line, indicates how many units 
 of change in Y are produced by a unit change in X, where the units are the 
 "raw" values of the respective variables. In problems where such dependencies 
@@ -99,13 +103,13 @@ ments for an ES index include that it be a pure (dimensionless) number, one
 not dependent on the units of the measurement scale(s). The population cor
 relation co-efficient, r, serves this purpose. 
 Thus, a general formulation of the power estimation problem is: One 
-is going to test the significance (H0: r = 0) of a sample r, value at the a 
+is going to test the significance (H 0 : r = 0) of a sample r, value at the a 
 significance criterion with n pairs of observations; if the population r is 
 some specified value (thus, the ES), what is the power of the test (the proba
 bility of rejecting the null hypothesis)? Tables 3.3 would be used to find the 
 power value. 
 Similarly, a general formulation of the sample size estimation problem 
-is: One plans to test the significance (H0: r = 0) of a sampler. value at the 
+is: One plans to test the significance (H 0 : r = 0) of a sampler. value at the 
 a significance criterion and wishes to detect some specified population r 
 (this being the ES); he then specifies the desired power (probability of 
 rejecting the null hypothesis). How many pairs of observations, n, would 
@@ -116,12 +120,12 @@ when one of the variables does not vary.
 
 78 3 THE SIGNIFICANCE OF A PRODUCT MOMENT r 5 
 3.2.1 r AS PV AND THE SIZE OF CORRELATIONAL EFFECTS. One concept
-ually useful way to approach an understanding of r is to consider r2 (as 
+ually useful way to approach an understanding of r is to consider r 2 (as 
 already noted in Chapter 2). 3 The square of the correlation coefficient is 
 the proportion of variance (PV) in either of the two variables which may be 
 predicted by (or accounted for, or attributed to) the variance of the other, 
 using a straight-line relationship (Cohen & Cohen, 1983). Concretely, given 
-an r of .50 between IQ and course grades, r2 = .25, so that 25% of the 
+an r of .50 between IQ and course grades, r 2 = .25, so that 25% of the 
 variance in course grades for the members of this population may be attributed 
 to differences among them in IQ. (Of course, the attribution of causality is a 
 logical or scientific issue, and not one of statistical inference, as such.) Note, 
@@ -176,7 +180,7 @@ science would consider appropriate standards is urged to make more suit
 able operational definitions. What are offered below are definitions for use 
 when no others suggest themselves, or as conventions. 
 SMALL EFFECT SIZE: r = .I 0. An r of .) 0 in a population is indeed 
-small. The implied PV is r2 = .01, and there seems little question but 
+small. The implied PV is r 2 = .01, and there seems little question but 
 that relationships of that order in X, Y pairs in a population would 
 not be perceptible on the basis of casual observation. But is it too 
 small? 
@@ -207,7 +211,7 @@ of the order of .10, by the very nature of the problem. In fields where
 correlation coefficients are used, one rarely if ever encounters low r;s on 
 samples large enough to yield standard errors small enough to distinguish 
 them from r's of zero. 
-MEDIUM EFFECT SIZE: r = .30. When r = .30, r2 = PV = .09, so that 
+MEDIUM EFFECT SIZE: r = .30. When r = .30, r 2 = PV = .09, so that 
 our definition of a medium effect in linear correlation implies that 9% 
 of the variance of the dependent variable is attributable to the independent 
 variable. It is shown later that this level of ES is comparable to that of medium 
@@ -225,7 +229,7 @@ correlations among representative tests of creativity average to almost
 exactly .30, and creativity tests have an average r with IQ of just below .30 
 (Getzels & Jackson, 1962, p. 20). In another area, scores on the two major 
 variables of personality self-description, neuroticism (or trait anxiety) and 
-extraversion correlate about -.30 in college students and in psychiatric 
+extraversion correlate about - .30 in college students and in psychiatric 
 populations (Jensen, 1965). In still another area, about 40% of the correla
 tion coefficients among the nine clinical scales of the Minnesota Multiphasic 
 Personality Inventory which are reported in the literature are in the .25-.35 
@@ -233,7 +237,7 @@ range. Broadly speaking, it seems justifiable to identify as a medium ES in
 correlation, a value at the midpoint of the range of correlations between 
 discriminably different psychological variables. 
 LARGE EFFECT SIZE: r =.50. The definition of a large correlational ES 
-as r = .50 leads to r2 = .25 of the variance of either variable being asso
+as r = .50 leads to r 2 = .25 of the variance of either variable being asso
 ciated linearly with variance in the other. Its comparability with the defini
 tion of large ES in mean differences (d = .8) will be demonstrated below. 
 Here, we may simply note that it falls around the upper end of the range of 
@@ -296,7 +300,8 @@ ceived, PV = r P 2• But if our model is changed so that the populations are ad
 jacent along a scale so that when combined they define a normal distribution 
 (e.g., an adult male population defined by a median cut into "tall" and 
 "short" men), the correlation with height of some dependent variable would 
-be given by the biserial r(rb) (Cohen & Cohen, 1983, pp. 66-67), so that PV = rb 2• But since rb is greater than r P' their squares and hence their PV s would 
+be given by the biserial r(rb) (Cohen & Cohen, 1983, pp. 66-67), so that PV 
+= rb 2• But since rb is greater than r P' their squares and hence their PV s would 
 differ. Thus, the "same" difference between means would, depending on the 
 nature of the model assumption, lead to different proportions of variance. 
 A further problem would arise in that, having somehow defined strictly 
@@ -341,20 +346,20 @@ of the significance of a sample r., after the data are gathered and the test
 is made. They can also be used in experimental planning by varying n, or 
 ES ( = r), or a to determine the consequence which such alternatives have 
 on power. 
-Specifically, the power tables yield power values for the t test of H0: 
+Specifically, the power tables yield power values for the t test of H0 : 
 r = 0, i.e., for the test of the significance of a product moment r., determined 
 on a sample of n pairs of observations X, Y at the a significance criterion. 
 The tables give values for a, r, and n: 
 1. Significance Criterion, a. Tables are provided for the following val
 ues of a: a1 = .01, a1 = .05, a1 = .10; a2 = .01, a2 = .05, a2 = .10, the 
-subscripts referring to one-and two-tailed tests. Since power at a1 is to an 
-adequate approximation equal to power at a2 = 2a1 for power greater than 
+subscripts referring to one- and two-tailed tests. Since power at a1 is to an 
+adequate approximation equal to power at a2 = 2a 1 for power greater than 
 .10, one can determine power at a2 = .02 (from the a1 = .01 table), a2 = .20 
 (from a1 = .10), a1 = .005 (from a2 = .01), and a1 = .025 (from a2 = .05). 
 2. Effect Size, ES. The ES index here is simply r, the population product
-moment correlation coefficient. In directional (one-tailed) tests (a1), r is 
+moment correlation coefficient. In directional (one-tailed) tests (a 1), r is 
 understood as either positive or negative, depending on the direction posited 
-in the alternate hypotheses, e.g., H 1 : r = -.30. In nondirectional (two
+in the alternate hypotheses, e.g., H 1 : r = - .30. In nondirectional (two
 tailed) tests, r is understood as absolute, e.g., "given a level of population 
 r = .30, whether positive or negative .... " 
 Provision is made for r = .10 (.10) .90. Conventional definitions of ES 
@@ -367,7 +372,7 @@ in the sample. Provision is made for n = 8 (1) 40 (2) 60 (4) 100 (20) 200 (50)
 500 (I 00) 1000. 
 The values in the body of the table are the power of the test times 100, 
 i.e., the percentage of tests carried out under the given conditions which 
-will result in the rejection of the null hypothesis, H0: r = 0. The values are 
+will result in the rejection of the null hypothesis, H 0 : r = 0. The values are 
 rounded to the nearest unit and are accurate to within ± I as tabled (i.e., 
 to within .01).
 
@@ -384,34 +389,30 @@ II 68S 02 04 07 13 22 37 S8 82 98
 13 6)1t 02 OS 09 16 28 lt6 69 90 99 
 14 612 02 OS 10 18 31 Sl 71t 92 * 
 1S 592 02 OS 10 20 31t ss 78 9lt 
-16 574 02 06 II 22 38 59 81 96 
-17 sse 03 06 12 23 ... 63 84 97 18 S43 03 06 13 25 43 66 86 98 
+16 574 02 06 II 22 38 59 81 96 17 sse 03 06 12 23 ... 63 84 97 18 S43 03 06 13 25 43 66 86 98 
 19 529 03 06 ... 27 46 69 89 98 
 20 516 03 07 15 29 49 72 91 99 
 21 503 03 07 16 31 52 75 92 99 
-22 492 03 07 17 32 54 77 94 99 
-23 482 03 08 18 31t 56 79 95 * 21t lt72 03 o8 18 36 59 81 95 
+22 492 03 07 17 32 54 77 94 99 23 482 03 08 18 31t 56 79 95 * 21t lt72 03 o8 18 36 59 81 95 
 25 lt62 03 o8 19 37 61 83 96 
 26 ltS3 03 09 20 39 63 85 97 
-27 lt4S 03 09 21 ... 6S 87 98 28 437 03 09 22 lt3 67 88 98 
-29 lt30 03 10 23 ..,. 69 89 98 
+27 lt4S 03 09 21 ... 6S 87 98 28 437 03 09 22 lt3 67 88 98 29 lt30 03 10 23 ..,. 69 89 98 
 30 lt23 03 10 21t lt6 71 91 99 
-31 lt16 04 II 25 lt7 73 92 99 
-32 lt09 04 II 26 lt9 75 93 99 
-33 ItO) 04 11 27 51 76 93 99 )It 397 04 12 28 52 78 9lt 99 
+31 lt16 04 II 25 lt7 73 92 99 32 lt09 04 II 26 lt9 75 93 99 
+33 ItO) 04 11 27 51 76 93 99 
+)It 397 04 12 28 52 78 9lt 99 
 35 392 04 12 29 Sit 79 95 * 36 386 04 12 30 ss 80 95 
-37 381 04 13 30 S6 82 96 
-38 376 04 13 31 sa 83 96 
+37 381 04 13 30 S6 82 96 38 376 04 13 31 sa 83 96 
 39 371 04 13 32 59 84 97 
-Ito 367 04 ,,. 33 61 8S 97 lt2 358 04 IS 35 63 87 98 ..,. 350 OS IS 37 66 89 98 
-lt6 31t2 OS 16 39 68 90 99 lt8 335 OS 17 ,., 70 92 99
+Ito 367 04 ,,. 33 61 8S 97 lt2 358 04 IS 35 63 87 98 ..,. 350 OS IS 37 66 89 98 lt6 31t2 OS 16 39 68 90 99 lt8 335 OS 17 ,., 70 92 99
 
 3.3 POWER TABLES 85 
 Table 3.3.1 (continued) 
 r 
 n r .10 .20 .30 c .Ito .so .60 .70 .so .90 
 so 328 OS 18 42 72 93 99 * * * S2 322 OS 18 ...,. 74 94 99 
-54 316 OS 19 46 76 9S * S6 310 06 20 48 78 96 sa 30S 06 21 49 80 96 
+54 316 OS 19 46 76 9S * S6 310 06 20 48 78 96 
+sa 30S 06 21 49 80 96 
 60 300 06 21 S1 81 97 
 64 290 06 23 S4 81+ 98 
 68 282 06 2S S7 87 98 
@@ -421,18 +422,16 @@ so 328 OS 18 42 72 93 99 * * * S2 322 OS 18 ...,. 74 94 99
 81+ 2S3 o8 31 68 93 * 88 248 08 33 70 94 
 92 242 o8 34 73 9S 
 96 237 09 36 7S 96 
-100 232 09 37 76 97 
-120 212 11 4S as 99 
+100 232 09 37 76 97 120 212 11 4S as 99 
 140 196 12 S2 90 * 160 181+ 14 S9 94 
 180 173 16 6S 96 
-200 164 18 70 98 
-2SO 147 23 81 99 
+200 164 18 70 98 2SO 147 23 81 99 
 300 134 28 88 * 3SO 124 32 93 400 116 37 96 
 4SO 110 42 98 
-soo 104 46 99 600 09S ss * 700 088 63 
+soo 104 46 99 
+600 09S ss * 700 088 63 
 800 082 69 
-900 078 7S 
-1000 074 80 
+900 078 7S 1000 074 80 
 * Power values below thfs point are greater than .99S.
 
 86 3 THE SIGNIFICANCE OF A PRODUCT MOMENT r 8 
@@ -497,14 +496,12 @@ ao 1as 22 S6 a6 98
 160 130 3S a2 99 
 1ao 123 3a a6 99 
 200 117 41 a9 * 250 10ft 47 94 300 09S 54 97 
-350 088 59 98 
-ltoo 082 6lt 99 
+350 088 59 98 ltoo 082 6lt 99 
 It SO 07a 68 * 
 soo 074 72 
 600 067 79 700 062 84 
 800 058 88 
-900 oss 91 
-1000 052 94 
+900 oss 91 1000 052 94 
 * Power values below thfs pofnt are greater than .995.
 
 88 3 THE SIGNIFICANCE OF A PRODUCT MOMENT r 1 
@@ -569,7 +566,8 @@ so 184 28 ss 81 95 99 * * * * 52 181 28 56 82 96 * 54 177 29 57 83 96
 160 102 49 90 * 180 096 52 92 
 200 091 ss 94 
 2SO o81 62 97 
-300 074 67 99 350 069 72 99 400 064 76 * 450 061 80 
+300 074 67 99 
+350 069 72 99 400 064 76 * 450 061 80 
 soo 057 83 
 600 052 88 
 700 048 91 
@@ -613,8 +611,7 @@ JO 46J 02 06 17 36 62 ss 98
 38 413 02 08 23 48 76 9ft * 39 408 02 09 24 49 77 95 
 Ito 403 02 09 2S so 78 95 
 42 393 OJ 09 26 53 81 96 
-44 J84 03 10 28 S6 83 97 
-46 376 03 11 29 S8 8S 98 
+44 J84 03 10 28 S6 83 97 46 376 03 11 29 S8 8S 98 
 48 368 03 11 J1 61 87 98
 
 3.3 POWER TABLES 91 
@@ -643,8 +640,7 @@ n r c • 10 .20 .30 .40 .so .60 .70 .80 .90
 300 149 20 82 * 350 138 24 89 
 400 129 28 93 
 450 121 32 96 
-500 115 37 97 
-600 105 45 99 
+500 115 37 97 600 105 45 99 
 700 097 53 * 800 091 60 
 900 086 67 
 1000 081 72 
@@ -660,8 +656,9 @@ n r ·' 0 .20 .30 .~o .so .60 .70 .so .90 c
 10 632 06 08 13 21 33 ~9 68 87 98 
 11 602 06 09 I~ 23 36 s~ 73 91 99 
 12 576 06 09 16 26 ~0 sa 7a 93 99 
-13 S53 06 10 17 2a " 63 a2 95 * 
-1~ S32 06 10 18 30 47 66 as 96 
+13 S53 06 10 17 2a 
+" 
+63 a2 95 * 1~ S32 06 10 18 30 47 66 as 96 
 IS 51~ 06 11 19 32 so 70 88 98 
 16 497 07 11 21 3S S3 73 90 98 
 17 ~82 07 12 22 37 S6 76 92 99 
@@ -681,7 +678,9 @@ IS 51~ 06 11 19 32 so 70 88 98
 33 3" 09 20 ~0 65 86 97 
 34 339 09 21 42 67 a7 97 
 3S 334 09 21 43 68 88 98 
-36 329 09 22 " 69 89 98 
+36 329 09 22 
+" 
+69 89 98 
 37 325 09 22 4S 70 90 98 
 38 320 09 23 46 72 91 99 
 39 316 09 23 47 73 91 99 
@@ -713,8 +712,7 @@ so 279 11 29 57 83 97 * * * * 52 273 11 30 59 85 97
 180 146 27 77 98 
 200 139 29 81 99 
 250 121t 35 89 * 300 113 lt1 9ft 
-350 105 lt6 97 
-ltoo 098 52 98 
+350 105 lt6 97 ltoo 098 52 98 
 It SO 092 56 99 
 500 088 61 99 
 600 080 69 * 700 071t 76 
@@ -736,11 +734,9 @@ a 621 11 14 19 27 3a 52 68 as 97
 14 4S8 12 18 28 43 60 78 91 98 
 15 .... , 12 19 30 45 63 81 93 99 
 16 lt26 12 19 31 48 66 83 95 99 
-17 412 13 20 33 so 69 as 96 * 1a 400 13 21 34 sz 71 a7 97 
-19 3a9 13 22 36 S4 73 89 97 
+17 412 13 20 33 so 69 as 96 * 1a 400 13 21 34 sz 71 a7 97 19 3a9 13 22 36 S4 73 89 97 
 20 378 13 22 37 S6 75 90 98 
-21 369 13 23 39 sa 77 92 98 
-22 360 13 2ft ItO 60 79 93 99 
+21 369 13 23 39 sa 77 92 98 22 360 13 2ft ItO 60 79 93 99 
 23 352 14 24 41 62 a1 9ft 99 
 2ft , .... 14 2S 42 6ft 83 95 99 
 zs 337 14 26 .... 65 84 95 99 
@@ -756,10 +752,8 @@ zs 337 14 26 .... 65 84 95 99
 37 275 16 33 S7 ao 9S 99 
 3a 271 16 34 sa 81 9S 99 
 39 267 16 34 59 82 95 * 
-ItO 26ft 16 3S 60 a3 96 
-lt2 257 17 36 62 as 97 .... 251 17 37 6ft 86 97 
-lt6 246 17 38 66 88 98 
-ItS 240 18 39 67 89 98
+ItO 26ft 16 3S 60 a3 96 lt2 257 17 36 62 as 97 .... 251 17 37 6ft 86 97 
+lt6 246 17 38 66 88 98 ItS 240 18 39 67 89 98
 
 3.3 POWER TABLES 95 
 Table 3.3.6 (continued) 
@@ -785,8 +779,7 @@ t60 130 3S 82 99
 200 117 41 89 * 250 104 47 94 
 300 095 54 97 
 350 088 59 98 
-400 o82 64 99 
-4SO 078 68 * 
+400 o82 64 99 4SO 078 68 * 
 500 074 72 
 600 067 79 
 700 062 84 
@@ -801,11 +794,11 @@ illustrative Examples
 he obtained paired meas.ures on a sample of 50 subjects. One of these variables 
 is a questionnaire score on extraversion, the other a neurophysiological 
 measure which his theory posits should relate to the former. His hypothesis 
-is formulated as nondirectional and he selects a2 = .05 as his significance cri
+is formulated as nondirectional and he selects a 2 = .05 as his significance cri
 terion. Although his theory dictates a strong relationship, unreliability and 
 lack of high construct validity of his measures (e.g., social desirability 
 variance in his questionnaire measure) lead him to expect only a medium ES, 
-hence he posits r = .30 (PV = r2 = .09). What is the power of the test of 
+hence he posits r = .30 (PV = r 2 = .09). What is the power of the test of 
 the significance of r, he performs? His specifications are 
 a2 = .05, r= .30, n=50. 
 In Table 3.3.5 (for a2 = .05), column r = .30, row n =50, power= .57. 
@@ -819,11 +812,11 @@ in a certain specific way, should cit least predict the direction of the associa
 Indeed it does-it predicts a p1sitive correlation. If the investigator would 
 have been prepared to renounce all interest in discovering an unanticipated 
 negative correlation (if such, despite his theory, should be the case), he 
-would have formulated his null and alternate hypothesis directionally (H0: 
+would have formulated his null and alternate hypothesis directionally (H 0 : 
 r ~ 0, H 1 : r = + .30) and, leaving his other conditions unchanged, may have 
 instead used a one-tailed significance criterion, thus: 
-a1 =.05, r=.30, n=50. 
-In Table 3.3.2 for a1 = .05 (instead of Table 3.3.5 for a2 = .05), column 
+a 1 =.05, r=.30, n=50. 
+In Table 3.3.2 for a 1 = .05 (instead of Table 3.3.5 for a 2 = .05), column 
 r = .30, row n = 50, power = .69. The use of a directional instead of a non
 directional test under these conditions (of a, r, and n) would result in his 
 chance of rejecting the null hypothesis being improved from .57 to .69. 
@@ -851,19 +844,19 @@ correlation with Y, if any, represents incremental validity beyond present
 selection practices. The decision is made that if r = . 10, then it is worth 
 adding to the selection procedure. Each annual freshmen class numbers 
 about 500. The educational psychologist first seeks to determine power under 
-these conditions if the decision to proceed is made at the a2 = .01 and a2 = .05 
+these conditions if the decision to proceed is made at the a 2 = .01 and a2 = .05 
 criteria. Her specifications are 
-a2 = .01, r = .10, n = 500, 
-a2 = .05, r = .10, n = 500. 
+a 2 = .01, r = .10, n = 500, 
+a 2 = .05, r = .10, n = 500. 
 In Table 3.3.4 for a2 = .01, with column r = .10 and row n = 500, power= 
 .37. Then in Table 3.3.5 (for a2 = .05) for the same column and row, 
 power= .61. 
 The educational psychologist finds herself dissatisfied with these results, 
-since, even with the 82 = .05 risk, she has only a three in five chance of de
-tecting r = .10. She checks the consequence of 82 = .10 (Table 3.3.6) for 
-these conditions and finds power = .72, the same as for 81 = .10 (Table 
-3.3.2). Thus, even if she were to use an 82 = .10 criterion (which she and the 
-dean judge to be too large a risk in this situation), or an 81 = .05 criterion 
+since, even with the 8 2 = .05 risk, she has only a three in five chance of de
+tecting r = .10. She checks the consequence of 8 2 = .10 (Table 3.3.6) for 
+these conditions and finds power = .72, the same as for 8 1 = .10 (Table 
+3.3.2). Thus, even if she were to use an 8 2 = .10 criterion (which she and the 
+dean judge to be too large a risk in this situation), or an 8 1 = .05 criterion 
 (which would mean eliminating the possibility of a valid conclusion that r is 
 of sign opposite from the one anticipated), she would have power of not 
 quite three in four. Since even liberalizing conditions which are unacceptable 
@@ -873,11 +866,13 @@ The psychologist considers an experimental plan which involves combin
 ing the data for two successive years, so that n will equal about 1000. The 
 conditions now are 
 a2 = .01, 
-a2 = .05, r= .10, 
-r=.IO, n = 1000, 
+a2 = .05, 
+r= .10, 
+r=.IO, 
+n = 1000, 
 n = 1000. 
-She uses Table 3.3.4 (for 82 = .01), with column r = .10 and row n = 
-1000, and finds power = .72. Then, she considers Table 3.3.5 (for 82 = .05) 
+She uses Table 3.3.4 (for 8 2 = .01), with column r = .10 and row n = 
+1000, and finds power = .72. Then, she considers Table 3.3.5 (for 8 2 = .05) 
 and finds power = 89. She suggests to the dean that if two successive years'
 
 98 3 THE SIGNIFICANCE OF A PRODUCT MOMENT r 1 
@@ -891,7 +886,8 @@ as follows:
 n=500 
 (Table 3.3.4) &z = .01 .97 
 (Table 3.3.5) &z =.OS .99 
-(Table 3.3.6) a1 = .10 (a1 = .05) >.995 n= 1000 
+(Table 3.3.6) a1 = .10 (a 1 = .05) >.995 
+n= 1000 
 >.995 
 >.995 
 >.995 
@@ -917,7 +913,7 @@ Since the ES is a regression coefficient, in order to use Tables 3.3 and 3.4.1,
 it must be converted into r. For this, values or estimates of the relevant 
 population standard deviations of X and Y are needed. Assume these 
 values are available, and are ux = 8 and uy = 80. Thus, from formula (3.1.3), 
-ux 8 r=Bvx- =(4)-= .40. 
+ux 8 r=Bvx- =(4)- = .40. 
 Uy 80 
 Thus, the specifications are 
 a1 = .01, r=.40, n = 120.
@@ -927,7 +923,7 @@ In Table 3.3.1 (for a1 = .01), with column r = .40 and row n = 120,
 power= .99. Thus, if the relationship in the population is such that a dollar 
 increase in weekly pay is associated with an increase of 4 work units (which, 
 given uy and ux, implies r = .40), then, with n = 120, the probability that 
-he will reject the null hypothesis at the a1 = .01 criterion is .99. Note that 
+he will reject the null hypothesis at the a 1 = .01 criterion is .99. Note that 
 these conditions happen to yield equality of alpha and beta risks at .01, a 
 result which can, of course, be directly sought. For this, the sample size 
 Tables (3.4. I) are somewhat more convenient. 
@@ -945,19 +941,19 @@ and homoscedasticity as those applying to the power tables in the previous
 section (see Section 3.1 ). Tables give values for a, r, and desired power: 
 1. Significance Criterion, a. The same values of a are provided as for 
 the power tables. Five tables are provided, one for each of the following 
-nonparenthetic a levels: a1 = .01 (a2 = .02), a1 = .05 (a2 = .10), a1 = .10 
+nonparenthetic a levels: a1 = .01 (a2 = .02), a 1 = .05 (a2 = .10), a1 = .10 
 (a2 = .20), a2 = .01 (a1 = .005), and a2 = .05 (a1 = .025). 
 2. Effect Size, ES. The population r serves as ES. For problems in 
 which the effeet size is expressed as a regression coefficient, it is converted to 
 r by means of formula (3.1.3). The same provision for r is made as in the 
 power tables: .10 (.10) .90. For r values other than the nine provided, the 
 following formula, rounding to the nearest integer, provides an excellent 
-approximation5: 
+approximation 5 : 
 (3.4.1) (.100)2 
-n = n.10 --;-+ 2, 
+n = n. 10 --;- + 2, 
 where n.10 is the necessary sample size for the given a and desired power 
 at r = .10 (obtained from the table), and z is the Fisher z transformation for 
-sA check on formula (3.4.1) was made by applying it to the 96 values for a1 = .005, 
+sA check on formula (3.4.1) was made by applying it to the 96 values for a 1 = .005, 
 .025, .050, and .010, r = .20 (.10) .90 at power levels .50, .80, and .99. The mean discrepancy 
 from the rounded values of Tables 3.4 was +.01, with a standard deviation of .46. No 
 discrepancy exceeded I. I. Since rounding error alone would result in a standard deviation 
@@ -979,8 +975,8 @@ vertical stub. n, the necessary sample size to detect r at the a significance
 criterion with the desired power, is then determined. If the r value in his 
 specifications is not provided in the tables, he (a) finds the table for the 
 significance criterion he is using, and (b) enters it in column r = .I 0 and row for 
-desired power, and reads out n.10• He then finds in Table 4.2.2 of the next 
-chapter the Fisher z value for his r, and enters it and n.10 in formula (3.4.1) 
+desired power, and reads out n. 10 • He then finds in Table 4.2.2 of the next 
+chapter the Fisher z value for his r, and enters it and n. 10 in formula (3.4.1) 
 to compute n. 
 It should be noted that these tables are not valid under conditions of 
 range restriciton such as may occur in personnel selection. See Schmidt, 
@@ -1040,7 +1036,8 @@ Power .10 .20 .30 .40 .50 .60 .70 .80 .90
 213 294 74 33 18 12 8 6 4 4 
 .70 327 82 36 20 13 9 6 5 4 
 .75 383 96 42 23 14 10 7 5 4 
-.80 451 113 49 27 17 11 8 6 ~ .85 537 134 58 32 19 13 9 6 4 
+.80 451 113 49 27 17 11 8 6 ~ 
+.85 537 134 58 32 19 13 9 6 4 
 .90 656 163 72 39 24 16 11 7 5 
 .95 854 211 92 50 31 20 13 9 6 
 .99 1296 320 139 76 45 29 19 13 8
@@ -1115,7 +1112,7 @@ and informed hunches of his substantive field and with statistical analytic
 issues. Thus, he might decide after reviewing the table that he is prepared to 
 expend the money and effort involved in running 85 or 86 subjects, but 
 would prefer the 85 subjects called for when he posits r = .30 at power = .80 
-for 82 = .05 rather than the 86 called for when, with more stringent 82 = .01 
+for 8 2 = .05 rather than the 86 called for when, with more stringent 8 2 = .01 
 and greater power= .90, he must posit r = .40; he may not consider the risk 
 of assuming r so high worth the a and power advantage. He may consider 
 least desirable the plan which calls for n = 82, which allows for a distinctly 
@@ -1145,11 +1142,11 @@ will satisfy these specifications, which, summarized, are
 r = .10, power= .90. 
 Table 3.4.1 for a1 = .05 (a2 = .10), for column r = .10, row power= .90, 
 yields n = 854. (Since both X and Y are obtained by group procedures, this 
-large sample may well be within his resources. 6) 
+large sample may well be within his resources. 6 ) 
 Assume that the data are collected and he finds r, = .04, which is not 
 significant at a2 = .10. He can conclude that the population r is effectively 
 zero. This is because, if the population r is as large as .I 0, it is unlikely 
-(b = I -power= I -.90 = .10) that he would have failed to find r. signifi
+(b = I -power= I - .90 = .10) that he would have failed to find r. signifi
 cant. 
 In this way, experiments can be organized which can accomplish what is 
 really sought when we attempt to "prove null hypotheses." What we have 
@@ -1170,18 +1167,20 @@ patient groups. An issue arises as to whether the OR is appreciably related to
 amount of confusion as rated by trained observers (C). In the context of the 
 study, she decides that if the proportion of variance in OR associated with C 
 is as large as .10, she wants to perform a preliminary experiment at the 
-82 = .1 0 level which will have power of . 90 to detect it. Since PV = r = .1 0, 
+8 2 = .1 0 level which will have power of . 90 to detect it. Since PV = r = .1 0, 
 ES =r = .../.10 = .32, a value not provided in Table 3.4.1. She thus takes 
 recourse to formula (3.4.1), which requiresn. 10 (from Table 3.4.1 for a2 = .10) 
 and z, the Fisher z transformation of an r of .32. The latter is found in 
-Table 4.2.2 of the next chapter to be z = .332. n.10 is found in Table 3.4.1 
+Table 4.2.2 of the next chapter to be z = .332. n. 10 is found in Table 3.4.1 
 for a2 = .10 in column r = .10, row power = .90, as 854. Entering these val
 ues in formula (3.4.1), 
-( 100)2 n = 854 :332 + 2 = 79.5. 
+( 100)2 
+n = 854 :332 + 2 = 79.5. 
 Thus, if she is to have a .90 probability of detecting r = .32 (PV = r = 
-.10) at the 82 = .10 level, she will need a sample n of 80 cases. 
+.10) at the 8 2 = .10 level, she will need a sample n of 80 cases. 
 If, on reconsideration, she decides she would prefer to use more stringent 
-82 = .05level and is prepared to operate with .85 power to detect the same PV = .1 0, all that changes is then. 10 value. She uses Table 3 .4.1 for 82 = .05, r = 
+8 2 = .05level and is prepared to operate with .85 power to detect the same PV 
+= .1 0, all that changes is then. 10 value. She uses Table 3 .4.1 for 8 2 = .05, r = 
 .1 0, power = . 85, and finds n. 10 = 895. Substituting in formula (3 .4.1 ), 
 ( 100)2 
 n = 895 :332 + 2 = 83.1, 
@@ -1205,8 +1204,8 @@ Ulustrative Examples
 3.7 Consider the analysis of the data arising from the experiment relating 
 extraversion to a neurophysiological measure given in example 3.1. Assume 
 that the data have been collected as planned, and the sample '• is found to 
-equal -.241. The specifications for the significance test are 
-a2 = .05, n=50, '· =-.241. 
+equal - .241. The specifications for the significance test are 
+a2 = .05, n=50, '· =- .241. 
 Table 3.3.5 (for a2 = .05) is used for n =50, and the rc value is found to 
 equal .279. Since .241 (the sign is ignored because the test is two-tailed) is 
 smaller than rc, the null hypothesis is not rejected. 
@@ -1229,10 +1228,10 @@ hypothesis was r = .40. When the sample data were analyzed, the '• was
 found to equal + .264. The following specifications, then, are the conditions 
 for his test of the null hypothesis that population r = 0: 
 a1 = .01, n = 120, '• = + .264. 
-He uses Table 3.3.1 (for a1 = .01) at row n = 120 and finds that rc = .212. 
-Since his sample '• exceeds the a1 = .01 criterion value .212, and is of the 
+He uses Table 3.3.1 (for a 1 = .01) at row n = 120 and finds that rc = .212. 
+Since his sample '• exceeds the a 1 = .01 criterion value .212, and is of the 
 proper sign (since the test was directional), the null hypothesis is rejected. 
-Note that rejecting H0: r = 0 means rejecting H0: B = 0, i.e., if the correla
+Note that rejecting H0 : r = 0 means rejecting H0 : B = 0, i.e., if the correla
 tion is not zero, neither is the regression coefficient (as discussed in Section 
 3.1). 
 Note, too, that although the sample '• of .264 is much smaller than the 

@@ -54,8 +54,8 @@ close approximation, particularly when samples are not small (Cohen, 1970).
 The types of tests on proportions which the methods of this chapter 
 facilitate are organized into cases, according to the specific hypothesis and 
 sample(s) employed: 
-Case 0. P. values from equal size samples to test P1 = P2. 
-Case I. The same hypothesis, but n1 =F n2• 
+Case 0. P. values from equal size samples to test P1 = P2 . 
+Case I. The same hypothesis, but n1 =F n2 • 
 Case 2. One sample drawn from a population to test P =c. 
 6.2 THE ARCSINE TRANSFORMATION AND THE EFFECT SIZE INDEX: h 
 P. shares with the product moment r. the difficulty that the standard 
@@ -65,19 +65,19 @@ of a difference in magnitude between either population P's or r's is not a
 simple function of the difference. This problem and its resolution for differ
 ences in r's was discussed in Section 4.2 (q.v.). The same problem with P's 
 has a similar resolution. 
-If we were to define j = P 1 -P 2 , and try to use j as our ES, we would 
+If we were to define j = P 1 - P 2 , and try to use j as our ES, we would 
 soon discover that the delectability of some given value of j, under given 
 fixed conditions of a and n, would not be constant, but would vary depend
 ing upon where along the scale of P between zero and one the value j occurred. 
 Concretely, when 
 1. P1 = .65 and P2 = .45, j = .65-.45 = .20; and when 
-2. P1 = .25 and P2 = .05, j = .25-.05 = .20 also. 
+2. P1 = .25 and P2 = .05, j = .25- .05 = .20 also. 
 But for these two equal differences of j = .20, given a2 = .05 and n = 46 (for
 
 6.2 THE ARCSINE TRANSFORMATION AND THE EFFECT SIZE INDEX: h 181 
 Table 6.2.1 
-P 1 values as a function of P 2 and h = 1/11 -1/12 
-h.+ -+ 1 2 
+P 1 values as a function of P 2 and h = 1/11 - 1/12 
+h.+ - + 1 2 
 '2 .10 .20 .30 .40 .so .60 .70 .so .90 1.00 1.10 1.20 
 .os 07 10 13 17 21 25 30 34 39 44 49 54 
 .10 13 17 21 25 29 3'+ 39 44 49 54 59 63 
@@ -88,13 +88,14 @@ h.+ -+ 1 2
 .35 40 45 50 55 60 65 69 74 78 82 86 89 
 .40 45 so 55 60 65 69 74 78 82 86 89 92 
 .45 50 55 60 65 69 74 78 82 86 89 92 95 
-.so 55 60 65 69 74 78 82 86 89 92 95 97 .ss 60 65 69 74 78 82 86 89 92 95 97 98 
+.so 55 60 65 69 74 78 82 86 89 92 95 97 
+.ss 60 65 69 74 78 82 86 89 92 95 97 98 
 .60 65 70 74 78 82 86 89 92 95 97 98 99 
 .65 70 7lt 78 82 86 89 92 95 97 98 99 * .70 74 79 83 86 90 92 95 97 98 99 * 
 .75 79 83 87 90 93 95 97 98 99 * .so 84 87 91 93 96 97 99 * * .85 88 91 94 96 98 99 * .90 93 95 97 99 * * .95 97 98 99 * 
 * Values below thfs pofnt •~e g~eate~ than .995. 
-example), the power to detect the first difference (.65-.45) is .48, while 
-the power for the second (.25 -.05) is .82. Thus, P does not provide a 
+example), the power to detect the first difference (.65- .45) is .48, while 
+the power for the second (.25 - .05) is .82. Thus, P does not provide a 
 scale of equal units of detectability, hence the difference between P's is not 
 an appropriate ES index. 
 As was the case with r, a nonlinear transformation of P provides a solution 
@@ -103,26 +104,26 @@ to the problem. When P's are transformed by the relationship. 1
 equal differences between ~·s are equally detectable. Thus, we define as the 
 ES index for a difference in proportions 
 (6.2".2) h =~1 -~2 (directional) 
-= 1~1-~21 (nondirectional). 
+= 1~1- ~21 (nondirectional). 
 1 The use of the symbol ~ for the arcsin transformation should not be confused with 
 its use elsewhere in this book to represent the fourfold point product-moment correlation 
 coefficient.
 
 182 6 DIFFERENCES BETWEEN PROPORTIONS 
-Thus, unlike P 1 -P 2, 4>1 -4>2 = h gives values whose delectability does 
+Thus, unlike P 1 - P 2 , 4> 1 - 4>2 = h gives values whose delectability does 
 not depend on whether the 4>'s (and hence the P's) fall around the middle or 
 on one side of their possible range. The power and sample size tables in this 
 chapter provide values for h = .10 (.10) 1.20. 
-Tables 6.2.1 and 6.2.2 provide the necessary conversion of P 1 -P 2 to 
-4>1 -4>2 = h values. Table 6.2.1 gives h values as a function of P 1 -P 2; 
+Tables 6.2.1 and 6.2.2 provide the necessary conversion of P 1 - P 2 to 
+4>1 - 4>2 = h values. Table 6.2.1 gives h values as a function of P 1 - P 2 ; 
 Table 6.2.2 is a P to 4> transformation table. 
 Table 6.2.1 is likely to be more convenient for use in power analysis, 
 and when the tabled h values are sufficient. It provides direct conversion 
-of P 1 -P 2 to 4>1 -4>2 = h values for tabled h. Taking P 1 > P 2, locate at 
-the left P 2, the smaller P, and read horizontally to P 1, the larger. When 
+of P 1 - P 2 to 4> 1 - 4>2 = h values for tabled h. Taking P 1 > P 2 , locate at 
+the left P 2 , the smaller P, and read horizontally to P 1, the larger. When 
 P 1 is found, determine the heading of the column which is h, the difference 
-between the arcsine transformations of the P's, that is, 4>1-4>2• For example, 
-with P's of .35 ( = P 2) and .50 ( = P 1), the table provides the difference 
+between the arcsine transformations of the P's, that is, 4> 1 - 4>2 • For example, 
+with P's of .35 ( = P 2 ) and .50 ( = P 1), the table provides the difference 
 h between their respective 4> values, as follows: Find in the first column 
 P 2 = .35 and read across to P 1 = .50; then read up to the head of that column, 
 where you find h = .30. 
@@ -133,17 +134,17 @@ values in the row for P 2 = .25 indicate that h = .50 for P 1 = .49 and
 h = .60 for P 1 = .54. Linear interpolation gives the approximate value of 
 h=.52. 
 Alternatively, for exact values ofh, P1 =.50 and P2 = .25 may be located 
-in Table 6.2.2 and their respective</> values found: </>1 = 1.571, </>2 = 1.047. 
-Then, h = 1.571 -1.047 = .524. Note that with the resulting nontabled 
+in Table 6.2.2 and their respective</> values found: </> 1 = 1.571, </>2 = 1.047. 
+Then, h = 1.571 - 1.047 = .524. Note that with the resulting nontabled 
 h value, interpolation would be required in order to use it in the power tables 
-(but not for sample size determination2). 
+(but not for sample size determination 2 ). 
 Table 6.2.2 will also be useful for finding h. when the power tables are 
 used for significance testing, as described in Section 6.5. 
 In practice, the need to use non tabled values of h in power and sample 
 size determination will not arise frequently. This is because one rarely has 
 so highly specified an alternate hypothesis in terms of P 1 and P 2 that one 
 must find power or sample size for a value of h which is not tabled. A looser 
-specification of the P 1 -P 2 difference permits the use of the nearest tabled 
+specification of the P 1 - P 2 difference permits the use of the nearest tabled 
 value of h in Table 6.2.1 and the later tables in this chapter. Indeed, the 
 even looser procedure of defining h as "small," "medium," or "large," 
 with the operational definitions proposed below, will suffice for most pur
@@ -198,20 +199,20 @@ the use of these conventions, if he can, in favor of exact values provided
 by theory or experience in the specific area in which he is working. 
 As noted above, in working with h, we use an index of ES which provides 
 units which are equal in detectability, rather than equal in units of raw 
-differences in proportion (i.e., j = P 1 -P 2). This means that for any given 
+differences in proportion (i.e., j = P 1 - P 2 ). This means that for any given 
 value ofh, the value of j varies depending on whether j occurs symmetrically 
-about .50 as a midpoint between P 1 and P 2, where it is at its largest, or 
+about .50 as a midpoint between P 1 and P 2 , where it is at its largest, or 
 toward either tail (P2 near zero or P1 near one), where it is at its smallest. 
 If we restrict ourselves to the part of the P scale between .05 and .95, the 
 range of j is tolerably small. Thus, we do not have to pay a large price in 
-consistency of interpretation of h in terms of P 1 -P 2 = j for the convenience 
+consistency of interpretation of h in terms of P 1 - P 2 = j for the convenience 
 of using an equal power unit. In the description of each conventional 
 level of ES which follows, the range of j values for each value of h will be 
 described. 
 SMALL EFFECT SIZE: h = .20. A small difference between proportions 
 is defined as a difference between their arcsine transformation values of .20. 
 The following pairs of P's illustrate this amount of difference: .05, .10; .20, 
-.29; .40, .50; .60, .70; .80, .87; .90, .95 (Table 6.2.1). The (P1, P2) pairs 
+.29; .40, .50; .60, .70; .80, .87; .90, .95 (Table 6.2.1). The (P 1, P2) pairs 
 yielding any value of h are symmetric about P =.50 (where q, = 1.571); 
 also, j is largest when P 1 and P 2 are symmetrical about .50. Thus, for h = .20, 
 j reaches its maximum of .100 when the Ps are .45 and .55. The minimum 
@@ -232,7 +233,7 @@ populations are equally numerous, the value of this r implied by h = .20
 varies narrowly from .095 {for P's of .05-.10 or .90-.95) to .100 {for P's of
 
 6.3 POWER TABLES 185 
-.45-.55). 3 This is quite consistent with the definition of a small r given in 
+.45-.55).3 This is quite consistent with the definition of a small r given in 
 Section 3.2. 
 In summary, a small difference in proportions is a difference of about .10 
 (down to .05 near the extremes) and is equivalent to an r of about .10. 
@@ -251,7 +252,7 @@ Thus, a medium difference in proportions is a raw difference of about
 .20 to .25 over most of the scale and is equivalent to an r between population 
 and attribute of about .25. 
 LARGE EFFECT SIZE: h = .80. A large difference in proportions is oper
-ationally defined as one which yields h = ~1 -~2 = .80. Pairs of P's 
+ationally defined as one which yields h = ~ 1 - ~ 2 = .80. Pairs of P's 
 illustrative of this degree of difference are: .05, .34; .20, .58; .40, .78; .60, 
 .92; .80, .996. The maximum difference is .390 and occurs for P's of .305 
 and .695. For P's between .05 and .95, the smallest difference is .293 (for 
@@ -313,7 +314,8 @@ Zit .672 02 05 10 17 28 40 Sit 67 79 87 93 97
 38 .53ft 03 07 15 28 ..,. 61 77 88 94 98 99 
 39 .527 03 07 16 29 ft5 63 78 89 95 98 99 
 Ito .szo 03 08 16 30 ft6 64 79 89 96 98 * ft2 .soB 03 08 17 31 ft9 66 81 91 96 99 ..,. .ft96 03 08 18 33 51 69 83 92 97 99 
-lt6 .485 03 09 19 3ft 53 71 as 93 98 99 ItS .lt7S 03 09 20 36 ss 73 86 ,. 98 99
+lt6 .485 03 09 19 3ft 53 71 as 93 98 99 
+ItS .lt7S 03 09 20 36 ss 73 86 ,. 98 99
 
 6.3 POWER TABLES 187 
 Table 6.3.1 (continued) 
@@ -323,11 +325,14 @@ n he .10 .20 .30 .40 .so .60 .70 .so .90 1.00 1.10 1.20
 54 ..... 8 olt 10 22 40 61 79 91 97 99 
 56 ..... o olt 10 23 42 63 80 92 97 99 
 58 .432 olt II 24 43 ~ 82 93 98 99 
-60 .425 olt II 25 4S 66 83 93 98 * ~ ·"" olt 12 26 47 69 86 95 99 
+60 .425 olt II 25 4S 66 83 93 98 * ~ 
+·"" 
+olt 12 26 47 69 86 95 99 
 68 .399 olt 12 28 so 72 88 96 99 
 72 .388 olt 13 30 53 75 90 97 99 
 76 .3n olt 14 32 56 78 91 98 * 
-80 .368 OS 14 33 s8 80 93 98 a.. .359 OS 15 35 60 82 ~ 99 
+80 .368 OS 14 33 s8 80 93 98 
+a.. .359 OS 15 35 60 82 ~ 99 
 88 .351 OS 16 37 63 84 95 99 
 92 .343 OS 17 39 65 86 96 99 
 96 .336 OS 17 40 67 87 97 99 
@@ -336,10 +341,7 @@ n he .10 .20 .30 .40 .so .60 .70 .so .90 1.00 1.10 1.20
 200 .233 09 37 75 95 * 250 .208 11 46 as 98 
 300 .190 14 55 91 99 
 350 .176 16 63 95 * 400 .165 18 69 97 450 .I 55 20 75 99 
-500 .147 23 80 99 600 .134 28 87 * 700 .124 32 92 
-800 .116 37 95 
-900 .110 42 97 
-1000 .1 olt 46 98 
+500 .147 23 80 99 600 .134 28 87 * 700 .124 32 92 800 .116 37 95 900 .110 42 97 1000 .1 olt 46 98 
 * Power values below thfs pofnt are greater than .995.
 
 188 6 DIFFERENCES BETWEEN PROPORTIONS 
@@ -347,7 +349,8 @@ Table6.3.2
 Power of Normal Curve Test of P1 .. P2 
 viaArcsineTransformation at a1 = .05 
 h 
-" h .10 c .20 .30 .40 .so .60 .70 .80 .90 1.00 1.10 1.20 
+" 
+h .10 c .20 .30 .40 .so .60 .70 .80 .90 1.00 1.10 1.20 
 10 .736 08 12 17 23 30 38 47 56 ~ 72 79 as 
 11 .701 08 12 17 24 32 41 so 59 68 76 83 88 
 12 .672 08 12 Ia 25 )It It] 53 62 71 79 as 90 
@@ -402,8 +405,7 @@ tltO • 197 21 51 81 96 99
 160 .I Sit 23 56 8s 97 * 180 • 173 21t 60 89 98 
 200 .164 26 64 91 99 
 250 .llt7 30 72 96 * 300 .131+ )It 79 98 
-350 .12 .. 38 Sit 99 
-I+OO .116 I+ I 88 * It SO .110 .... 91 
+350 .12 .. 38 Sit 99 I+OO .116 I+ I 88 * It SO .110 .... 91 
 500 • 1 Olt lt7 ,.. 
 600 .095 53 97 
 700 .088 59 98 
@@ -419,7 +421,8 @@ h
 n he .10 .20 .30 .Ito .so .60 .70 .80 .90 1.00 l.to t.20 
 to .sn IS 20 27 3S .... 52 61 69 77 83 88 92 
 11 .Sit7 IS 21 28 37 lt6 ss 6lt 72 80 86 90 9lt 
-12 .sn IS 21 29 38 lt8 57 67 75 82 88 92 95 t) .SOl IS 22 30 Ito so 60 69 7a Bit 90 9lt 96 
+12 .sn IS 21 29 38 lt8 57 67 75 82 88 92 95 
+t) .SOl IS 22 30 Ito so 60 69 7a Bit 90 9lt 96 
 tit .lt&lt 15 23 )t Itt 52 62 72 80 86 91 9S 97 
 IS ... 68 t6 2) 32 .. , 53 6lt 71t 82 88 93 96 98 
 16 • ItS) 16 2lt 33 .... ss 66 76 Bit 90 9lt 97 98 
@@ -442,26 +445,41 @@ zs .362 18 za Itt ss 69 80 88 9lt 97 99 * 26 .3SS Ia 29 lt2 S6 70 8t 89 9S 98 99
 37 • 298 20 , .. so 67 81 90 96 98 * 38 • 29'+ 20 , .. Sl 68 82 91 96 99 
 39 .290 20 3S 52 69 82 91 96 99 
 ItO .287 20 3S 52 69 83 92 97 99 
-lt2 .280 2t 36 Sit 7t 8lt 93 97 99 .... .273 21 37 ss 72 86 9lt 98 99 
+lt2 .280 2t 36 Sit 7t 8lt 93 97 99 
+.... .273 21 37 ss 72 86 9lt 98 99 
 le6 .267 21 37 56 71t 87 ,.. 98 99 
 lt8 .262 21 38 57 7S 88 9S 98 *
 
 6.3 POWER TABLES 191 
 Table 6.3.3 (continued} 
 h 
-" h c ,10 ,20 .30 .40 .so .60 .70 .so .90 1,00 1,10 1.20 
-so .2S6 22 39 S9 76 89 96 " * * * * * S2 .2S1 22 40 60 78 90 96 " S4 .247 22 40 61 79 ,, 97 " S6 .242 23 41 62 80 ,, 97 " ss .238 23 42 63 81 92 97 " 60 .234 23 43 64 82 93 98 " 64 ,227 24 44 66 84 94 98 * 68 .220 24 4S 68 85 9S " 72 .214 25 47 70 87 96 99 
+" 
+h c ,10 ,20 .30 .40 .so .60 .70 .so .90 1,00 1,10 1.20 
+so .2S6 22 39 S9 76 89 96 
+" * * * * * S2 .2S1 22 40 60 78 90 96 
+" S4 .247 22 40 61 79 ,, 97 
+" S6 .242 23 41 62 80 ,, 97 
+" ss .238 23 42 63 81 92 97 
+" 60 .234 23 43 64 82 93 98 
+" 64 ,227 24 44 66 84 94 98 * 68 .220 24 4S 68 85 9S 
+" 72 .214 25 47 70 87 96 99 
 76 .208 25 48 71 88 96 99 
 80 .203 26 49 73 89 97 99 
 84 .198 26 51 75 91 97 * 88 .193 27 S2 76 91 98 
 92 .189 27 53 77 92 98 
 96 .18S 28 S4 79 93 99 
-100 .181 28 ss 80 94 " 120 .16S 31 61 as 97 * 140 .1S3 33 6S 89 98 
-160 .143 3S 69 92 " 180 .135 37 73 94 " 200 .128 39 76 96 * 2SO ,11 s 44 83 98 
-300 ,105 48 88 " 350 ,097 52 91 * 400 .091 55 ,.. 
+100 .181 28 ss 80 94 
+" 120 .16S 31 61 as 97 * 140 .1S3 33 6S 89 98 
+160 .143 3S 69 92 
+" 180 .135 37 73 94 
+" 200 .128 39 76 96 * 2SO ,11 s 44 83 98 
+300 ,105 48 88 
+" 350 ,097 52 91 * 400 .091 55 ,.. 
 4SO .oe5 59 96 
 500 .o81 62 97 
-600 .074 67 " 700 .069 72 " 800 .064 76 * 900 ,060 80 
+600 .074 67 
+" 700 .069 72 
+" 800 .064 76 * 900 ,060 80 
 1000 ,OS7 83 
 * Power values below thfs pofnt are greater than ,995.
 
@@ -493,26 +511,31 @@ n h .10 .20 .]0 .Ito .so .60 .70 .eo .90 1.00 1.10 1.20 c
 29 .676 02 Olt 08 15 25 39 Sit 68 80 89 95 98 
 ]0 .66S 02 Olt 08 1S 26 Ito ss 70 82 90 9S 98 
 31 .65ft 02 Olt 08 16 27 lt2 S7 72 83 91 96 98 
-32 ·'" 02 Olt o8 16 2a .. , S9 73 a5 92 97 99 
+32 
+·'" 
+02 Olt o8 16 2a .. , S9 73 a5 92 97 99 
 33 .6]1t 02 Olt 09 17 29 .... 61 7S a6 93 97 99 ,.. .62S 02 oft 09 18 30 lt6 62 77 87 ,.. 97 99 
 3S .616 02 Olt 09 18 31 lt7 6ft 78 88 9S 98 99 
 36 .607 02 Olt 10 19 32 lt9 6S 79 89 9S 98 99 
 37 .s99 02 Oft 10 20 ]It so 67 81 90 96 98 * 38 .S91 02 oft 10 20 3S S2 68 82 91 96 99 
 39 .s83 02 OS 11 21 ]6 S3 70 83 92 97 99 
 ItO .S76 02 OS 11 22 37 Sit 71 8ft 93 97 99 
-lt2 .S62 02 OS 11 23 39 S7 71t 86 ,.. 98 99 .... .Sit9 02 OS 12 2lt lt1 S9 76 88 95 98 * lt6 .sn 02 OS 13 26 .. , 62 78 90 " 99 
+lt2 .S62 02 OS 11 23 39 S7 71t 86 ,.. 98 99 
+.... .Sit9 02 OS 12 2lt lt1 S9 76 88 95 98 * lt6 .sn 02 OS 13 26 .. , 62 78 90 
+" 
+99 
 lt8 .S26 02 06 1] 27 ItS 6ft 80 91 97 99
 
 6.3 POWER TABLES 193 
 Table 6.3.4 (continued) 
 -------------·-·-
 h 
-n he ,10 ,20 .30 ,40 .so ,60 .70 .so .90 1,00 1,10 1.20 ------------
+n he ,10 ,20 .30 ,40 .so ,60 .70 .so .90 1,00 1,10 1.20 
+------------
 so .SIS 02 06 14 28 47 66 82 92 97 99 * * S2 .sos 02 06 IS 30 49 69 84 93 98 99 
 S4 .496 02 06 IS 31 Sl 7l 86 94 98 * S6 .487 02 06 16 32 S3 73 87 9S 99 
 S8 .478 02 07 17 34 ss 74 88 96 99 
-60 .470 02 07 18 3S S6 76 90 96 99 
-64 .4ss 02 07 19 38 60 79 92 97 99 
+60 .470 02 07 18 3S S6 76 90 96 99 64 .4ss 02 07 19 38 60 79 92 97 99 
 68 .442 02 08 20 40 63 82 93 98 * 72 .429 02 08 22 43 66 8s 9S 99 
 76 .418 03 09 23 46 69 87 96 99 
 80 .407 03 09 2S 48 72 89 97 99 
@@ -521,11 +544,9 @@ S8 .478 02 07 17 34 ss 74 88 96 99
 96 .372 03 12 31 S8 81 94 99 
 100 .364 03 12 33 60 83 9S 99 
 120 .333 04 IS 40 70 90 98 * 140 .308 04 18 47 78 9S 99 160 .288 OS 22 S4 84 97 * 180 .272 OS 2S 61 89 98 
-200 .2S8 06 28 66 92 99 
-250 .230 07 37 78 97 * 300 .210 09 45 86 99 
+200 .2S8 06 28 66 92 99 250 .230 07 37 78 97 * 300 .210 09 45 86 99 
 350 .195 II 53 92 * 400 .182 12 60 9S 450 .172 14 66 97 
-500 .163 16 72 98 
-600 .149 20 81 * 700 .138 24 88 
+500 .163 16 72 98 600 .149 20 81 * 700 .138 24 88 
 Boo ,129 28 92 
 900 .121 32 9S 1000 ,115 37 97 
 * Powe~ values below thfs pofnt •~e g~eate~ than ,995,
@@ -591,10 +612,10 @@ h
 180 .207 16 ItS 81 97 * 
 200 .196 17 52 85 98 
 250 .175 20 61 92 99 
-300 .160 23 69 96 * )50 .ta.8 26 75 98 
-400 .139 29 81 99 
+300 .160 23 69 96 * )50 .ta.8 26 75 98 400 .139 29 81 99 
 4SO .1)1 32 85 99 
-500 .124 3S 89 * 600 .113 41 93 700 .105 46 96 
+500 .124 3S 89 * 600 .113 41 93 
+700 .105 46 96 
 800 .098 52 98 
 900 .092 S6 99 1000 .088 61 99 
 * Powe~ values below thfs pofnt •~• g~tltt~ than .995.
@@ -604,19 +625,49 @@ T8ble6.3.6
 Power of Normal Curve Test of P1 "P2 
 via Arcsine Transformation at a2 " .10 
 h 
-" he .10 .20 .30 .Ito .so .60 .70 .80 .90 1.00 1.10 1.20 
+" 
+he .10 .20 .30 .Ito .so .60 .70 .80 .90 1.00 1.10 1.20 
 10 .736 11 13 18 23 30 38 47 56 6lt 72 79 85 
 11 .701 11 ... 18 24 32 41 so 59 68 76 83 88 
 12 .672 11 lit 19 26 , .. .. , 53 62 71 79 85 90 
 13 .61ts 11 14 20 27 36 ItS 56 65 74 82 88 92 
 lit .622 11 15 20 28 38 48 58 68 77 8lt 90 ,.. 
 15 .601 11 15 21 29 39 so 61 71 79 86 91 95 
-16 .582 11 15 22 31 ... 52 63 73 82 88 " " 17 .s61t 11 16 23 32 43 54 65 75 8lt 90 ,.. 97 
+16 .582 11 15 22 31 ... 52 63 73 82 88 
+" " 17 .s61t 11 16 23 32 43 54 65 75 8lt 90 ,.. 97 
 18 .548 12 16 23 33 .... 56 68 77 as 91 95 97 
-19 .534 12 16 24 34 lt6 58 70 79 117 92 " 98 
+19 .534 12 16 24 34 lt6 58 70 79 117 92 
+" 
+98 
 20 .520 12 17 25 35 48 60 72 81 89 ,.. 97 98 
-21 .5o& 12 17 25 37 .. , 62 73 83 90 ,.. 97 " 22 ... ,, 12 17 26 38 51 6lt 75 8lt 91 95 98 " 23 .485 12 18 27 39 52 65 77 86 92 96 98 " 2lt .475 12 18 28 ItO 54 67 78 87 93 97 98 " 25 .465 12 18 28 lt1 55 68 80 88 ,.. 97 " * 26 .lt56 12 19 29 lt2 56 70 81 89 95 98 " 27 ..... , 12 19 30 lt3 58 71 82 90 95 98 " 28 .ltlto 12 19 30 .... 59 73 8ft 91 " 98 " 29 .lt32 12 20 31 ItS 60 71t as 92 96 98 " 30 .lt2S 13 20 32 lt6 61 75 86 93 97 " * 31 .lt18 13 20 32 lt7 63 76 87 93 97 " 32 .lt11 13 21 33 lt8 6lt 77 88 ,.. 97 " 33 • lt05 13 21 , .. 49 65 79 88 95 98 " ,.. .399 13 21 34 so 66 80 89 95 98 " 
-3S ·'" 13 22 35 51 67 81 90 96 98 " 36 .388 13 22 36 52 68 82 91 96 " * 37 .382 13 22 36 53 69 83 91 96 " 38 .377 13 23 37 Sit 70 83 92 97 " 39 .372 13 23 38 55 71 8ft 93 97 " Ito .368 13 23 38 56 72 85 93 97 " lt2 .359 lit 2ft 39 57 7ft 87 ,.. 98 " .... .351 ... 2ft lt1 59 76 88 95 98 * lt6 .31t3 lit 25 lt2 61 77 89 " " 48 .336 lit 26 lt3 62 79 90 " "
+21 .5o& 12 17 25 37 .. , 62 73 83 90 ,.. 97 
+" 22 ... ,, 12 17 26 38 51 6lt 75 8lt 91 95 98 
+" 23 .485 12 18 27 39 52 65 77 86 92 96 98 
+" 2lt .475 12 18 28 ItO 54 67 78 87 93 97 98 
+" 25 .465 12 18 28 lt1 55 68 80 88 ,.. 97 
+" * 26 .lt56 12 19 29 lt2 56 70 81 89 95 98 
+" 27 ..... , 12 19 30 lt3 58 71 82 90 95 98 
+" 28 .ltlto 12 19 30 .... 59 73 8ft 91 
+" 
+98 
+" 29 .lt32 12 20 31 ItS 60 71t as 92 96 98 
+" 30 .lt2S 13 20 32 lt6 61 75 86 93 97 
+" * 31 .lt18 13 20 32 lt7 63 76 87 93 97 
+" 32 .lt11 13 21 33 lt8 6lt 77 88 ,.. 97 
+" 33 • lt05 13 21 , .. 49 65 79 88 95 98 
+" ,.. .399 13 21 34 so 66 80 89 95 98 
+" 3S 
+·'" 
+13 22 35 51 67 81 90 96 98 
+" 36 .388 13 22 36 52 68 82 91 96 
+" * 37 .382 13 22 36 53 69 83 91 96 
+" 38 .377 13 23 37 Sit 70 83 92 97 
+" 39 .372 13 23 38 55 71 8ft 93 97 
+" Ito .368 13 23 38 56 72 85 93 97 
+" lt2 .359 lit 2ft 39 57 7ft 87 ,.. 98 
+" .... .351 ... 2ft lt1 59 76 88 95 98 * lt6 .31t3 lit 25 lt2 61 77 89 
+" " 48 .336 lit 26 lt3 62 79 90 
+" "
 
 6.3 POWER TABLES 197 
 Table 6.3.6 (continued} 
@@ -635,31 +686,31 @@ so .]29 14 26 .... ~ 80 91 97 99 * * * * 52 ,]2] 14 27 4S 6S 82 92 97 99
 88 ,248 17 38 ~ 84 95 99 
 92 .243 18 39 65 86 96 99 
 96 .237 18 40 67 87 97 99 
-100 .233 18 41 68 88 97 * 120 ,212 20 46 75 93 99 140 .197 22 51 81 96 99 
+100 .233 18 41 68 88 97 * 120 ,212 20 46 75 93 99 
+140 .197 22 51 81 96 99 
 160 .184 23 56 8S 97 * 180 .173 25 60 89 98 
 200 .1~ 26 ~ 91 99 
 250 ,147 30 72 96 * 300 .134 34 79 98 
 350 .124 ]8 84 99 400 .116 41 88 * 4SO .110 .... ,, 
-soo .1oft 48 94 600 .095 ~ 97 
-700 .oss 59 98 800 .082 ~ 99 
+soo .1oft 48 94 600 .095 ~ 97 700 .oss 59 98 800 .082 ~ 99 
 900 .078 68 * 1000 .074 72 
 * Powe~ values below this point •~• g~e~te~ then .995.
 
 198 6 DIFFERENCES BETWEEN PROPORTIONS 
 it is planned. They can, of course, also be used in research planning by 
 varying n, ES or a, or all three to see how their variation affects power. 
-6.3.1 CASE 0: n1 =n2• The power tables of this chapter are designed 
+6.3.1 CASE 0: n 1 =n2 • The power tables of this chapter are designed 
 to yield directly power values for the normal curve test of the difference 
 between P's of two independent samples of equal size (via the arcsine trans
 formation). This is designated Case 0. Other cases are described and illus
 trated in succeeding sections. Tables are entered with a, h, and n. 
 1. Significance Criterion, a. Six tables are provided for the following 
-values of a: a1 = . 01, .05, . 10 and a2 = .01, .05, and . 10, where the subscripts 
-refer to one-and two-tailed tests. since power at a1 is to a close approxima
-tion equal to power at a2 = 2a1 for power greater than (say) .10, the tables 
-can also be used for power at a2 = .02, a2 = .20, a1 = .005, and a1 = .025. 
+values of a: a 1 = . 01, .05, . 10 and a 2 = .01, .05, and . 10, where the subscripts 
+refer to one- and two-tailed tests. since power at a 1 is to a close approxima
+tion equal to power at a 2 = 2a 1 for power greater than (say) .10, the tables 
+can also be used for power at a 2 = .02, a 2 = .20, a 1 = .005, and a 1 = .025. 
 2. Effect Size, ES. This is the difference between arcsine-transformed 
-P's, i.e., f/>1 -4>2 = h, whose properties are described in Section 6.2. Table 
+P's, i.e., f/>1 - 4>2 = h, whose properties are described in Section 6.2. Table 
 6.2.1 facilitates the conversion of P 1, P 2 pairs into h values. The tables pro
 vide for h = .I 0 (. 10) 1.20. Conventional or operational definitions of ES 
 have been offered, as follows: 
@@ -686,13 +737,13 @@ gether" while only about half of the B's do. On the expectation of a
 6.3 POWER TABLES 199 
 difference of similar magnitude in the other culture, even though both P's 
 might rise or fall under his particular conditions, he posits an ES of about 
-the same size, namelyh = .30 (actually, h = </>.67-</>.so= 1.918-1.571 = .347 
+the same size, namelyh = .30 (actually, h = </>.67 - </>.so= 1.918- 1.571 = .347 
 from Table 6.2.2). He plans a directional test of H0: P A= P0 at a1 = .05. 
 What is the power of the test? The specification summary is 
-a1 =.05, h=.30, nA =n8 =n = 80. 
-In Table 6.3.2 for a1 = .05, column h = .30, and row n = 80, he finds 
+a1 =.05, h=.30, nA =n 8 =n = 80. 
+In Table 6.3.2 for a 1 = .05, column h = .30, and row n = 80, he finds 
 power = .60. Thus, he works with only 3 : 2 odds of obtaining a significant 
-(a1 = .05) result if the populations in the new culture have proportions 
+(a 1 = .05) result if the populations in the new culture have proportions 
 whose .P's differ by .30 in favor of the A sample. Note that h = .30 when the 
 following pairs of proportions are compared: . 10 and .21, .25 and .39, 
 .40 and .55, .60 and .78, .75 and .87, .90 and .97, as well as .50 and .65, 
@@ -703,8 +754,8 @@ increasing n or by increasing a, preferably the former. This assumes, of
 course, that the experiment has not yet been run. If it has, and his results 
 were nonsignificant, he could not readily conclude that the U.S. finding did 
 not generalize, since even if h were .30 in the new culture, his b risk was 
-much too large (I -.60 = .40) for such a conclusion. If, on the other hand, 
-the results were significant, although he can conclude that P A> P0, he cannot 
+much too large (I - .60 = .40) for such a conclusion. If, on the other hand, 
+the results were significant, although he can conclude that P A> P0 , he cannot 
 conclude that the population difference in terms of h was .30 (although his 
 results are consistent with h being .30, and, of course, other values). 
 6.2 A clinical psychologist plans a research in which patients, upon 
@@ -726,7 +777,7 @@ are
 a2 = .05, h = .40, nc =ny =n = 100.
 
 200 6 DIFFERENCES BETWEEN PROPORTIONS 
-To find the power of this test, use Table 6.3.5 (for a2 = .05) with column 
+To find the power of this test, use Table 6.3.5 (for a 2 = .05) with column 
 h = .40, row n = 100; power is .81. She thus has about four chances in five 
 of concluding (at the .05 level) that the atmosphere difference has conse
 quence to length of stay !f the difference in proportions amounts to h = .40. 
@@ -749,7 +800,7 @@ This value may well give her pause.If h is as small as .30, she would have to
 run about seven months (so that n = 180) to get power of .81 at a2 = .05. 
 6.3.2 CASE 1: n1 =1= n2. The tables will yield valid power values for 
 tests on differences between population proportions when samples of differ
-ent sizes are drawn. In such cases, find the harmonic mean ofn1 and n2, i.e., 
+ent sizes are drawn. In such cases, find the harmonic mean ofn 1 and n2, i.e., 
 (6.3.1) ' 2nln2 n =---nl +n2 
 and use the n column of the power table for n'. The results of this procedure 
 are exact,4 provided that neither n is very small ( < 10). 
@@ -763,7 +814,7 @@ posited that the social psychologist obtained the cooperation of 80 Ss of
 
 6.3 POWER TABLES 201 
 each birth-order type. It was found there that if h = .30, the probability 
-of finding a difference significant at a1 = .05 was .60. That example was 
+of finding a difference significant at a 1 = .05 was .60. That example was 
 somewhat artificial, in that in canvassing people to volunteer for the experi
 ment, it is likely that the number of first and only born volunteers would not 
 equal the number of later born volunteers, since there are more of the latter 
@@ -786,15 +837,15 @@ clinical psychologist has records available for 85 P's and 450 O's. On the
 expectation that the difference in relative incidence or proportion of cases 
 in which homosexuality is found in the case records of the two popula
 tions is "medium," i.e., h =.50, what is the power of a (directional) test of 
-H0: Pp< P0 at a1 = .01? The specifications are 
-a1 = .01, h=.50, np = 85 ::;i-450 = n0. 
+H 0 : Pp< P0 at a1 = .01? The specifications are 
+a1 = .01, h=.50, np = 85 ::;i-450 = n0 . 
 For unequal n's, first find [from formula (6.3.1)] 
 n' = 2(85)( 450) = 143 0 
 85 + 450 .. 
 Using Table 6.3.1 (for a1 = .01) for column h =.50, row n = 140, one 
 finds power= .97. 
 The psychologist formulated the test as directional, since the theory's 
-prediction was not merely that there would be a difference, but that Pp > P0. 
+prediction was not merely that there would be a difference, but that Pp > P0 . 
 Theories normally do predict the direction of differences. However, if, in 
 fact, it turned out that the sample proportions differed in the direction 
 opposite to prediction, no conclusion could be drawn no matter how great
@@ -806,7 +857,7 @@ permits conclusions in either direction, were performed. The specifications
 are to be otherwise held constant, i.e., 
 a2 = .01, h =.50, n' = 143. 
 In Table 6.3.4 (for a2 = .01) for column h =.50, row n = 140, we find 
-power= .95, in contrast to the a1 = .01 power value of .97. The clinical 
+power= .95, in contrast to the a 1 = .01 power value of .97. The clinical 
 psychologist might well decide that the loss in power is trivial, and that it 
 is worth formulating the problem in nondirectional (two-tailed) terms to 
 make possible the converse conclusion. 5 
@@ -828,16 +879,17 @@ frequently cast in a form which predicts values of P not generally equal to
 .50. The rejection or affirmation of such hypotheses may proceed by use of 
 the tables provided in this chapter. 
 For Case 2 we define the ES as for the other cases, that is, as the differ
-ence between arcsine-transformed P's. However, in formula (6.2.2), P2-</>2 
+ence between arcsine-transformed P's. However, in formula (6.2.2), P2 -</>2 
 is an estimable population parameter. Here it is a constant, so that for Case 2 
-(6.3.2) h2' = </>1 -</>c 
-= l</>1-4>c I (directional) 
+(6.3.2) h2' = </>1 - </>c 
+= l</>1- 4>c I 
+(directional) 
 (nondirectional), 
-where 4>1 =the arcsine transformation of P 1 as before, and 
+where 4> 1 =the arcsine transformation of P 1 as before, and 
 4>c = the arcsine transformation of c. 
 5 It should be noted that the smallness of the power difference is due to the fact that 
 the power values are close to 1.00. 
-6 As in the case where H0: P =.SO, the test of Ho: P = c can be performed exactly 
+6 As in the case where H0 : P =.SO, the test of Ho: P = c can be performed exactly 
 by means of tables for the binomial distribution. The present procedure, however, requires 
 no additional tables and provides an excellent approximation unless n is quite small.
 
@@ -845,7 +897,7 @@ no additional tables and provides an excellent approximation unless n is quite s
 There is no conceptual change in the ES; h/ is the difference between 
 the (alternate) population value P 1 and the value specified by the null hypoth
 esis, c, expressed in units of the arcsine transformation of formula (6.2.1). 
-and Table 6.2.2. The interpretation of h2' proceeds exactly as described in 
+and Table 6.2.2. The interpretation of h2 ' proceeds exactly as described in 
 Section 6.2 with regard to Table 6.2.1 and the operational definition of 
 small, medium, and large ES. 
 The power and sample size tables, however, cannot be used directly with 
@@ -856,26 +908,26 @@ half the amount, 1/n. This is simply allowed for by finding
 (6.3.3) 
 The value h is sought in the tables, while hz' is the ES index which is 
 interpreted. 
-If h2' is chosen as a convenient multiple of .10, h will in general not be 
+If h2 ' is chosen as a convenient multiple of .10, h will in general not be 
 such a multiple. Thus, the proposed operational definitions of ES for hz' 
 of .20, .50, and .80 become, for table entry, .28, . 71, and 1.13. Linear inter
 polation between columns will provide values which are sufficiently close 
 (within .01 or .02) for most purposes. 
 Illustrative Example 
 6.5 A mathematical model predicts that a certain response will occur 
-in {H0: P 1 = c =) .40 of the animals subjected to a certain set of conditions. 
+in {H0 : P 1 = c =) .40 of the animals subjected to a certain set of conditions. 
 An experimental psychologist plans to test this model using n = 60 animals 
 and as the significance criterion a2 = .05. Assuming that the model is incor
 rect, and that the population rate is actually .50, what would be the power of 
 this test? 
 The ES is found directly from Table 6.2.1, where, from .40 (column P 2) 
 to .50 amounts to a difference in t/>'s of .20. This value is for hz'. For entry 
-into the power table, we require [from (6.3.3)], h = h2' v'2 = .20 v'2 = .28. 
+into the power table, we require [from (6.3.3)], h = h2 ' v'2 = .20 v'2 = .28. 
 Thus, the specifications are 
 a2 = .05, h=.28, n=60. 
-In Table 6.3.5 (for a2 = .05), row n = 60, for column h = .20, power is 
+In Table 6.3.5 (for a 2 = .05), row n = 60, for column h = .20, power is 
 .19 and for h = .30, power is .38. Interpolating linearly between these values, 
-we approximate the power as . 19 + (.38-. 1 9)(.28 -.20)/(.30- .20) = .34. 
+we approximate the power as . 19 + (.38- . 1 9)(.28 - .20)/(.30- .20) = .34. 
 Thus, even if a discrepancy of .50-.40 in the parameter existed, the experi
 ment as planned would have only about one chance in three of detecting it. 
 It is apparent that if this experimental plan is followed, and the result is
@@ -904,16 +956,17 @@ populations P's are to be compared. The description of their use in two
 other cases follows this subsection. Tables give values for a, h, and desired 
 power: 
 1. Significance Criterion, a. The same a values are provided as in the 
-power tables by means of a table for each of the following: a1 = .01 {a2 = .02), 
-a1 = .05 (a2 = .10), a1 = .10 (a2 = .20), a2 = .01 (a1 = .005), and a2 = .05 
+power tables by means of a table for each of the following: a 1 = .01 {a2 = .02), 
+a1 = .05 (a2 = .10), a1 = .10 (a2 = .20), a2 = .01 (a 1 = .005), and a2 = .05 
 (a1 = .025). 
 2. Effect Size. h is defined and interpreted as above [formula (6.2.2)) 
 and used as in the power tables. The same provision is made: h = .10 (.10) 
 1.20. 
 To find n for a value of h not tabled, substitute in 
-(6.4.1) n.IO 
+(6.4.1) 
+n.IO 
 n = l00h2' 
-where n.10 is the necessary sample size for the given a and desired power at 
+where n. 10 is the necessary sample size for the given a and desired power at 
 h = .10 (read from the table) and his the nontabled ES. Round to the nearest 
 integer. 
 3. Desired Power. Provision is made for desired power values of .25, 
@@ -923,7 +976,7 @@ as a convention in the absence of another basis for a choice. )
 
 6.4 SAMPLE SIZE TABLES 205 
 Tlble6.4.1 
-n to detect h • ~. -~2 via Arcsine Transformation 
+n to detect h • ~. - ~ 2 via Arcsine Transformation 
 ., •• 01 Ca2 • .02) 
 Power .10 .20 .30 .40 .so .60 .70 .so .90 1.00 1.10 1.20 
 .25 546 136 61 34 22 15 11 9 7 5 5 .. 
@@ -950,7 +1003,8 @@ Power .10 .20 .30 .Ito .so .60 .70 .so .90 1.00 1.10 1.20
 .as 1438 359 160 90 58 Ito 29 22 18 14 12 10 
 .90 1713 428 190 107 69 48 3S 27 21 17 14 12 
 .95 216ft 541 240 135 87 60 44 34 27 22 18 IS 
-·" )154 789 350 197 126 88 6ft 49 39 32 26 22 
+·" 
+)154 789 350 197 126 88 6ft 49 39 32 26 22 
 a1 = .1~ Ca2 = .20) 
 h 
 Power .10 .20 .30 .40 .so .60 .70 .so .90 1.00 1.10 1.20 
@@ -1007,15 +1061,15 @@ quently prefer to wait with others than do Ss who were later born. It was
 
 6.4 SAMPLE SIZE TABLES 207 
 found there that if the population proportions differed by h = .30, a test of 
-the null hypothesis at a1 = .05 using samples of 80 cases in each group, 
+the null hypothesis at a 1 = .05 using samples of 80 cases in each group, 
 would have only a .60 probability of rejection (power). If power of .80 is 
 desired, what sample sizes should be used? The specifications are 
-a1 = .05, h= .30, power= .80. 
+a 1 = .05, h= .30, power= .80. 
 Table 6.4.1 for a1 = .05, column h = .30, and row power= .80 yields n = 
 137. The social psychologist would thus need samples of I 37 each of the two 
 kinds of Ss in order to have a probability of .80 of rejecting the null hypoth
 esis if the population P's differed by h = .30. 
-6.4.2 CASE I: n1 -=1= n2. Although in manipulative experiments one 
+6.4.2 CASE I: n1 -=1= n2 . Although in manipulative experiments one 
 does not ordinarily plan to use samples of unequal size (since the equal n 
 condition is optimal), unequal n's can occur in planning when a sample pro
 portion is already available for one population or when the size of one 
@@ -1039,7 +1093,7 @@ of a small difference of h = .20. He plans the test at the a2 = .01 criterion.
 From past records of nF = 1600 patients bearing the diagnosis, he has avail
 able a sample P c· His specifications summary is 
 h=.20, power= .90. 
-In the section of Table 6.4.1. for a2 = .01, column h = .20, and row 
+In the section of Table 6.4.1. for a 2 = .01, column h = .20, and row 
 power= .90, he findsn = 744. Thus, his specifications are met by two samples,
 
 208 6 DIFFERENCES BETWEEN PROPORTIONS 
@@ -1056,21 +1110,21 @@ using the n tables for the one-sample test, the only departure from Case 0
 is that which was discussed for the use of the power tables for Case 2, namely 
 the proper value of h to use the tables (see Section 6.3.3). Briefly, to test 
 with a single sample the null hypothesis that a population P has some 
-specified value, i.e., H0: P = c, and the ES is indexed in the usual way, 
+specified value, i.e., H0 : P = c, and the ES is indexed in the usual way, 
 as a difference between arcsine transformed values of the alternate, P" 
-and c, namely h/ = .P 1 -</>2, entry into then tables is made with h = h2' Vi~ 
+and c, namely h/ = .P 1 - </>2 , entry into then tables is made with h = h2 ' Vi~ 
 If, as is probable, the resultant h is not tabled, recourse is taken to formula 
 (6.4.1). 
 Illustrative Example 
 6.8 Return to example 6.5, where an experimental psychologist was 
 testing a derivation from a mathematical model that a population response 
 rate was P = .40. With a test to be performed at a2 = .05, given that the true 
-parameter differs from .40 byES= h2' = .20, how large a sample of animals 
+parameter differs from .40 byES= h2 ' = .20, how large a sample of animals 
 does he need to attain power of .95? He sets this high power requirement 
 because he wishes to interpret nonsignificance as confirmatory of the model 
 (Section 1.5.5). 
 Since there is only one sample P yielding sampling error, as described in 
-Section 6.3.3, for the table entry he requires [formula (6.4.1)] h = h2' v2 = 
+Section 6.3.3, for the table entry he requires [formula (6.4.1)] h = h2 ' v2 = 
 .20 v'2 = .2828. Thus, the specifications are 
 a2 = .05, h = .2828, power= .95. 
 Since h = .2828 is not tabled, he follows the procedure described in 
@@ -1081,8 +1135,8 @@ h = .2828 in formula (6.4.1) for the required n:
 n = 100(.2828)2 = 325.
 
 6.5 THE USE OF THE TABLES FOR SIGNIFICANCE TESTING 209 
-Thus, if P = .50, a one-sample test of H0: P = .40 performed at the 
-a2 = .05 level, in order to have .95 probability of rejection of H0, must 
+Thus, if P = .50, a one-sample test of H0 : P = .40 performed at the 
+a2 = .05 level, in order to have .95 probability of rejection of H 0 , must 
 have sample n = 325. (This is much larger than the n = 60 experiment origi
 nally posited, but a nonsignificant result from the latter would have been 
 inconclusive.) 
@@ -1119,8 +1173,9 @@ difference is significant at the a level for that table; otherwise, it is not.
 sizes are equal, the relationship between h. and the normal deviate x are 
 simplified: 
 (6.5.4) 
-(6.S.5) h5 =xJ~, 
-X=h5J~. 
+(6.S.5) 
+h5 =xJ~, 
+X=h5 J~. 
 [Formula (6.5.4) was used for the computation of the tables, qc values, x 
 being taken as the normal curve deviate for the a criterion.] 
 Use of the he values in Case 0 is straightforward: the investigator looks 
@@ -1136,16 +1191,16 @@ of 100 cases originally admitted to each ward who are discharged within
 six months. Now assume that the experiment is performed as planned and 
 the sample proportions discharged turn out to be .41 for the C condition 
 and .57 for the T condition. Is this difference significant at the planned 
-82 = .05level? First, she looks up the cp transformation ofthese P.'s in Table 
+8 2 = .05level? First, she looks up the cp transformation ofthese P.'s in Table 
 6.2.2, and finds them to be respectively, 1.390 and I. 711: Thus, h. = II. 711 -
 1.3901 = .321. Therefore, the specifications are: 
 a2 = .OS, n = 100, h.= .321. 
-In Table 6.3.5 (for 82 = .05) for row n = 100, she finds under he the 
+In Table 6.3.5 (for 8 2 = .05) for row n = 100, she finds under he the 
 value .277. Since her h5 value exceeds he, her observed difference is signifi
 cant. This determination may be sufficient for her purposes, but if she wants 
 the exact normal deviate value, x, she can substitute in formula (6.5.5) and 
 find X = .321 ..J100/2= 2.27. 
-6.5.3 SIGNIFICANCE TESTING IN CASE 1, n1 =F n2• Inequality of sample 
+6.5.3 SIGNIFICANCE TESTING IN CASE 1, n1 =F n2 • Inequality of sample 
 sizes in significance testing using the tabled he values requires only finding 
 the harmonic mean of the two n's, n', as described in Section 6.3.2 [formula 
 (6.3.1)]: 
@@ -1162,23 +1217,23 @@ Illustrative Example
 cross-cultural test of the experimental hypothesis that, under anxiety con
 ditions, first-born and only children (A) more frequently than later-born (B) 
 prefer to wait with others. As revised in example 6.3, sample sizes ofnA = 80 
-and n8 = 245 are available for a test at a1 = .05. Assume now that when the 
+and n8 = 245 are available for a test at a 1 = .05. Assume now that when the 
 experiment is run, he finds the sample proportions preferring to wait with 
 others to be 56/80 = .70 for the A sample and 159/245 = .65 for the B sample. 
-Since the difference is in the predicted direction (P A> P8), the test pro
+Since the difference is in the predicted direction (P A> P8 ), the test pro
 ceeds. The P,'s are transformed to ,P's by finding in Table 6.2.2 the values 
-respectively of 1.982 and 1.875. Their difference, h.= 1.982-1.875 = .107, 
+respectively of 1.982 and 1.875. Their difference, h.= 1.982- 1.875 = .107, 
 is found. For use in the table, find n' from formula (6.3.1) (as in example 
 6.3): 
 n'= ~(80)(245) = 120 6 
 80+ 245 .. 
 The specifications for significance testing of the sample difference are: 
 a1 = .05, n' = 120.6, h, = .107. 
-Table 6.3.2 (for a1 = .05) for row n = 120 and column h., yields .212 
+Table 6.3.2 (for a 1 = .05) for row n = 120 and column h., yields .212 
 Since h, is smaller than the criterion h., the difference is not significant at 
-a1 = .05.7 Thus, the research provides no warrant for concluding the general
+a 1 = .05.7 Thus, the research provides no warrant for concluding the general
 izability of the United States finding to this culture. 
-6.5.4 SIGNIFICANCE TESTING IN CASE 2: ONE SAMPLE, H0: P =c. When 
+6.5.4 SIGNIFICANCE TESTING IN CASE 2: ONE SAMPLE, H 0 : P =c. When 
 the null hypothesis takes the form: "For a population from which a sample 
 of n observations is randomly drawn, the P having a given characteristic 
 equals c," an adjustment must be made of the tabled h., value. This is because 
@@ -1193,9 +1248,9 @@ proper criterion for one sample tests of P = c is
 (6.5.6) 
 where he is the tabulated value for n. 
 As for the observed h. value for Case 2, we follow the principle expressed 
-in (6.5.1) and simply define h.' as we defined h2' [formula (6.3.2)], merely 
-substituting the sample value of cp. for the population parameter cp1: 
-(6.5.7) h.'= cp5-c/Je (directional) 
+in (6.5.1) and simply define h.' as we defined h2 ' [formula (6.3.2)], merely 
+substituting the sample value of cp. for the population parameter cp 1 : 
+(6.5.7) h.'= cp5 - c/Je (directional) 
 (nondirectional). 
 The prime is used to denote a one-sample test. The relationships between 
 h.' and the normal deviate x for the case are now 
@@ -1206,8 +1261,8 @@ is desired, e.g., for reporting results for publication.
 Illustrative Example 
 6.11 Assume that the experimental psychologist of example 6;5, follow
 ing the power analysis described therein, actually performs the experiment 
-to test H0: P = .40, but uses instead the more liberal rejection criterion of 
-a2 = .20 and a larger sample size ofn = 100, both of these changes in specifi
+to test H 0 : P = .40, but uses instead the more liberal rejection criterion of 
+a 2 = .20 and a larger sample size ofn = 100, both of these changes in specifi
 cations serving to make it easier to detect departures from, and hence reject, 
 the model. (The reader can determine as an exercise that, if in fact, P =.SO, 
 then power is now approximately .75.) Given these new conditions, he finds 
@@ -1219,7 +1274,7 @@ He finds the arcsine transformations of these two values from Table
 (6.5.7)]h.' = 11.511- 1.3691 = .142. This is the sample ES. His specifications, 
 then, are 
 a2 = .20, n = 100, h.'= .142. 
-Table 6.3.3 (for a1 = .10, but used here for a2 = .20}, with row n = 100 
+Table 6.3.3 (for a 1 = .10, but used here for a 2 = .20}, with row n = 100 
 and column he, gives the value .181. This would be the criterion for a
 
 6.5 THE USE OF THE TABLES FOR SIGNIFICANCE TESTING 213 

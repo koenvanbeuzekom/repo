@@ -112,17 +112,20 @@ The Binomial Effect Size Display:
 is Accounted for 
 Condition 
 Treatment 
-Control Outcome% 
+Control 
+Outcome% 
 Alive 
 65 
-35 Dead 
 35 
-65 Total 
+Dead 
+35 
+65 
+Total 
 100 
 100
 
 534 11 SOME ISSUES IN POWER ANALYSIS 
-tions (.65 -.35) equals the r is not a coincidence, but a necessity when the 
+tions (.65 - .35) equals the r is not a coincidence, but a necessity when the 
 table is symmetrical (i.e., when the two values are equidistant from .50). 
 This means, for example, that a difference in percent alive between .45 and 
 .55, which most people would consider important (alive, mind you!), yields r 
@@ -315,14 +318,14 @@ where u is the common within population standard deviation.
 Now, imagine that a pretest measure xis available for the subjects. Ran
 dom assignment assures that the population means and a's of x are equal for 
 A and B. If we qualify y by subtracting that case's x, we have a difference 
-score, g = y -x. 
-(11.4.2) m11A -m118 = (myA -mxA) -mya -mxa) = 
-myA -mxA -myB + mxBt 
+score, g = y - x. 
+(11.4.2) m11A - m118 = (myA - mxA) - mya - mxa) = 
+myA - mxA - myB + mxBt 
 bUt Since mxA = mxB• 
 (11.4.3) 
 the same as the numerator for the unqualified dy in (11.4.1). So whether the 
 difference is zero (null) or any other value, the size of the effect, prior to 
-standardization, is the same for the qualified g ( = y -x) score as for the un
+standardization, is the same for the qualified g ( = y - x) score as for the un
 qualified y score.
 
 11.4 "QUALIFYING" DEPENDENT VARIABLES 539 
@@ -331,18 +334,18 @@ For the g score, however, the standardizing denominator is not uy as in
 (11.4.4) 
 where r is the population correlation between x andy. Thus, the d index for 
 qualifying by differencing is 
-(11.4.5) d -myA-mya 
-g ---''-:;;::;:;:::=::::::::;: 
-uy -../2 (1 -r) 
+(11.4.5) d - myA- mya 
+g - --''-:;;::;:;:::=::::::::;: 
+uy -../2 (1 - r) 
 Consider now the form of qualification used in the analysis of 
 covariance (ANCOVA), or, more generally, partialling or residualization. 
 We can qualify y by regressing it on x and using the residual. With equal u's, 
 r's, and mx's in populations A and B, the regression-adjusted y is 
-(11.4.6) y' = y -r (x -mx), 
+(11.4.6) y' = y - r (x - mx), 
 and it works out that the difference between the population mean 
 regression-adjusted scores, 
 (11.4.7) 
-the same d numerator as for unqualified y and for the g = y -x difference 
+the same d numerator as for unqualified y and for the g = y - x difference 
 score. Here, too, it should be noted that whether the difference is zero (and 
 thus the null hypothesis holds), or any other value, the size of the effect be
 fore standardization is the same for regression-adjusted y as it is for the 
@@ -351,7 +354,7 @@ dardizing denominator differs-the standard deviation of regression
 adjusted scores is 
 (11.4.8) 
 so the d index for this form of qualification is 
-(11.4.9) d -myA-mya y-
+(11.4.9) d - myA- mya y-
 uy-J~ 
 Note that the three versions of d in Equations (11.4.1), (11.4.5), and 
 (11.4.9) differ from each other only by factors that are a function of r, a fact 
@@ -366,7 +369,7 @@ where z1 = the unit normal curve deviate for a (e.g., for a2 = .05, z1 =
 1.96, for a1 = .01, z1 = 2.33), and 
 z2 = the unit normal curve deviate for power (e.g., for power = .80, 
 z2 = .84, and for power= .95, z2 = 1.65 
-(Cohen, 1970). 1 
+(Cohen, 1970).1 
 The d is either the unqualified dy, or d11, or dy'. Since Equations ( 11.4.1 ), 
 (11.4.5), and (11.4.9) differ only in the functions of r in their denominators, 
 their relative n demands can be expressed as ratios of these denominators: 
@@ -375,21 +378,21 @@ For n11 relative ton for unqualified y,
 for ny' relative ton for qualified y, 
 (11.4.12) 
 and for ny' relative to n11, 
-(11.4.13) nyln11 = (1 + r)/2. 
+(11.4.13) nyln 11 = (1 + r)/2. 
 Here are some examples illustrating some implications of these relative n 
 demands: 
 1. Assume that for some specified a, desired power, and d for just plain 
 y, it turns out that the necessary per sample n = 100 (either by Equation 
 11.4.10 or from Table 2.4.1). If the qualifying x correlates .60 ( = r) withy, 
 then the n necessary to meet these specifications using the y - x difference 
-score (n11) is, from (11.4.11), 2 (l -.60) = .80 as large, i.e., 80 cases. If in
+score (n11) is, from (11.4.11), 2 (l - .60) = .80 as large, i.e., 80 cases. If in
 stead, x is used as a covariate, the necessary n(ny) is, from (11.4.12), 1 -
 .6Q2 = .64 as large, 64 cases. For r = .60, then, g is more efficient than un
 qualified y, but y' more efficient still. However, as r approaches unity, the 
 relative superiority of y' over g decreases-for example, for r = .80, n11 = 
 40, while ny. = 36. 
 2. Assume again that for a given set of specifications with unqualified 
-y, n = 100, but now r = .40. Equation (11.4.11) works out to 2 ( 1 -.40) = 
+y, n = 100, but now r = .40. Equation (11.4.11) works out to 2 ( 1 - .40) = 
 1This simple formula is worth memorizing- in case someone should swipe your copy of 
 this book. For example, for the "standard" conditions: a2 = .OS, desired power = .80, d = .SO, 
 n = 2 (1.96 + .84)2 I .SOZ = 63. The exact value given in Table 2.4.1 is 64. (It works at other val
@@ -401,9 +404,9 @@ cases. The regression-adjusted n,. relative tony requires only (11.4.12) 1 -
 .402 = .84 as many, i.e., 84 cases. 
 3. See what happens if one is so benighted as to have a qualifying x 
 whose r with y is zero, with a set of specifications that require 100 cases for 
-just plain y: The y -x difference would require 2 (1 -0) or twice as many 
+just plain y: The y - x difference would require 2 (1 - 0) or twice as many 
 cases to meet these specifications, while the regression-adjusted (actually un
-adjusted) ny. requires (1 -02 = 1), i.e., the same number of cases as for un
+adjusted) ny. requires (1 - 02 = 1), i.e., the same number of cases as for un
 qualified y. (Actually, the exact n demand would be trivially larger because 
 of the loss of 1 df from the ANCOV A error term.) 
 As is evident from Equation (11.4.11 ), qualifying by differencing confers 
@@ -437,7 +440,7 @@ ther to set correlation (see Sections 10.3.3, and 10.3.6).
 Moreover, although the demonstration of comparative power above was 
 made for the two-group case in the interest of simplicity, the relative n for-
 2Negativeris hardly worth discussing, but if it should occur, Equation (11.4.11) still works. 
-For example, for r = -.SO, it would take 2 (1 -[-.50)) = 3 times as many cases as for y alone.
+For example, for r = -.SO, it would take 2 (1 - [-.50)) = 3 times as many cases as for y alone.
 
 542 11 SOME ISSUES IN POWER ANALYSIS 
 mulas (11.4.11-13) hold for the K-group case of the analysis of 

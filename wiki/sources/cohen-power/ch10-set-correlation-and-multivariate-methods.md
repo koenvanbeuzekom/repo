@@ -99,7 +99,7 @@ has been partialled, represented as D•C. Similarly, set X may be a set ofinde
 pendent variables 8, or a set of independent variables 8 from which another 
 set A has been partialled, 8•A. Note that because the number of variables in 
 set X, kx, is not affected by partialling, kx = k8 for all types of association. 
-Similarly, ky always equals k0. 
+Similarly, ky always equals k0 . 
 There are thus five types of association possible in SC: 
 Set Y-Dependent Set X-Independent 
 Whole: set 0 with set B 
@@ -146,7 +146,7 @@ Cohen (1982, Table 2) gives the matrix expressions for Hand the error
 matrices of the two models for all five types of association. When Model I 
 error is used, for all but the bipartial type of association, it can be shown 
 that 
-(10.1.4) L = 1 -R2Y,X• 
+(10.1.4) L = 1 - R2Y,X• 
 so that L is simply the complement of the proportion of set Y's generalized 
 variance accounted for by set X; L thus measures degree of association back
 wards: small values of Limply strong association, and conversely. 
@@ -167,13 +167,14 @@ where
 (10.1.6) 
 (10.1.7) 
 (10.1.8) 
-(10.1.9) F = (L-ItS -1)! , 
+(10.1.9) 
+F = (L- ItS -1)! , 
 u 
 u = numerator df = kv kx, 
-v = denominator df = ms + 1 -u/2, where 
-m = N -max (kc,kA + k0) -(kv + kx + 3)/2, and 
+v = denominator df = ms + 1 - u/2, where 
+m = N -max (kc,kA + k0 ) - (kv + kx + 3)/2, and 
 k2vk2x- 4 
-k2v + k2x-5 
+k2v + k2x- 5 
 except that when k2 v kx 2 = 4, s = 1. For partial R2 v.x• set A = set C, so kA = 
 kc is the number of variables in the set that is being partialled, and for whole 
 R2 v.x• neither set A nor set C exists. Set G is the set of variables used for 
@@ -220,24 +221,25 @@ portion of variance accounted for, on the average. Cohen & Nee (1984, p.
 911) provide a "shrinkage" formula for sample R2 v.x• that is, an almost unbi
 ased estimate of the population value, 
 (10.1.11) 2 2 y + u ( ). 
-Rv,x = 1 -(1 - R v,x) -Y- • 
+Rv,x = 1 - (1 - R v,x) -Y- • 
 Solving this equation for R2 v,x• we obtain an approximation of the expected 
 (average) value of the sample R2 v.x for a given value of the population R2 v,x: 
 (10.1.12) 2 2 v ( ). 
-Exp1 (R v,x) = 1 -(1 - R v,x) v + u • 
+Exp1 (R v,x) = 1 - (1 - R v,x) v + u • 
 Thus, for example, for the previous specifications (ky = 4, kx = 5, N = 60, 
 which led to u = 20, v = 170, s = 3.32), when the population R2 v x = .20, 
 the average sample R2v,x = 1 -(1 -.20) (170 /(170 + 20))3·32 = .45. 
-Changing N to 100 (which makes v = 303) results in an average sample R2 v,x = .35. If we posit a population R2 v,x = .10, then for N = 60, Exp1 (R2 v,x) = 
+Changing N to 100 (which makes v = 303) results in an average sample R2 v,x 
+= .35. If we posit a population R2 v,x = .10, then for N = 60, Exp1 (R2 v,x) = 
 .38, and for N = 100, it equals .27. Small wonder that sample R2 v,x's run 
 high. The moral is that analysts should not be seduced by the relatively large
 
 10.2 THE EFFECT SIZE INDEX: 12 473 
 sample R2 v,x's they are likely to encounter to expect that population R2v,x's 
 are similarly large. The sample R2 v,x is a biased estimate of its population 
-value, potentially strongly so, and much more so than is the multiple R2• In
+value, potentially strongly so, and much more so than is the multiple R2 • In
 cidentally, Equations (10.1.10), (10.1.11), and (10.1.12) specialize to the 
-correct values for multiple R2, and simple r. For example, for multiple R2, 
+correct values for multiple R2, and simple r. For example, for multiple R2 , 
 kv = 1, kx = u, so s = 1 and v = N -kx -1), so (10.1.11) becomes the 
 standard Wherry shrinkage formula for R2 (Cohen & Cohen, 1983, pp. 
 105-106). 
@@ -261,8 +263,9 @@ First, we restate Wilks' likelihood ratio:
 but specify that E and H now refer to population error and hypothesis matri
 ces. 
 Then, we generalize the f2 signal to noise ratio as our ES measure: 
-(10.2.2) f2 = L-liS -1 
--·~IE+ HI -·~lEf - ·~lEf 
+(10.2.2) f2 = L- liS - 1 
+-·~IE+ HI -·~lEf 
+- ·~lEf 
 the latter form makes it apparent that it is a signal to noise ratio. Note the 
 parallel to MRC: f2 defined on the population is the ES portion of the F test 
 of equation (I 0.1.5). That equation (10.2.2) is in fact a generalization of the 
@@ -273,7 +276,7 @@ contains a single variable: when kv = 1, whatever the value of kx, we see
 from (10.1.9) that s = 1. If s = 1 and equation (10.1.4) are then substituted 
 in (10.2.2), the Model 1 error equations for f2 in MRC, (9.2.2) and (9.2.3), 
 result. 
-10.2.1 f2, s, L, AND R2 v,x· The relationship between f2 and R2 v,x is 
+10.2.1 f2 , s, L, AND R2 v,x· The relationship between f2 and R2 v,x is 
 complex. First, f2 is a function of the sth root of L, where sis the function of 
 kv and kx given in Equation (10.1.9) (and is not in general an integer). Sec
 ond, Lis a function of the determinants of the population hypothesis and er
@@ -289,7 +292,7 @@ call that q = min(kv, kx). When q equals 1 (as in MRC) or 2, s = q. For q >
 2, s < q. With q held constant, as the larger set increases, s approaches q. 
 Note particularly that the size of the smaller set strongly influences the value 
 ofs. 
-In turn, s strongly influences the effect size, f2, as can be seen in formula 
+In turn, s strongly influences the effect size, f2 , as can be seen in formula 
 (10.2.1). Table 10.2.2 shows how f2 varies as a function of sand L. The table 
 also gives the R2 v,x values for the R2-complementary cases. (Remember that 
 these are population R2 v,x values, smaller than the sample values one en
@@ -320,7 +323,8 @@ trl
 Table 10.2.1 trl 
 s as a Function of ky and kx ~ n 
 ky --1 
-Cll 1 2 3 4 5 6 7 8 9 10 12 14 16 20 30 50 N 
+Cll 
+1 2 3 4 5 6 7 8 9 10 12 14 16 20 30 50 N 
 kx trl 
 1 1 z 
 2 1 2 t:) 
@@ -416,14 +420,14 @@ smaller (possibly much smaller) proportion of variance (R2 v,x) than the same
 The value of L or R2 v,x implied by any given 12 can be found by rewriting 
 (10.2.2) as 
 (10.2.3) 
-which, when L = 1 -R2 v,x becomes 
+which, when L = 1 - R2 v,x becomes 
 (10.2.4) 
-Table 10.2.3 gives the solution of these equations: the R2v,x (or 1 -L) 
+Table 10.2.3 gives the solution of these equations: the R2v,x (or 1 - L) 
 values implied by 12 ass increases. As the size of the smaller set, and there
 fore s, increases, any given level of the effect size, 12, implies increasing 
 R2 v,x· Table 10.2.3 will facilitate our understanding of the operational defi
 nitions of small, medium, and large f2 values in terms of the implied R2v,x 
-(and 1 -L) values. 
+(and 1 - L) values. 
 Small Effect Size: f2 = .02. In MRC, this implies R2 = (.0196 =) .02 (see 
 Section 9.2.2), as can be seen for s = 1 in Table 10.2.3. In SC, for 2 depen
 dent variables (s = 2), 12 = .02 implies R2 v,x = .04, still small, but twice as 
@@ -434,14 +438,15 @@ large as for MRC. For large sets, let us say, for example, when kv = 6 and kx
 Medium Effect Size: f2 = .15. While in MRC (where s = 1), this implies 
 R2 = .13, even for a modest s = 2, f2 = .15 implies R2v,x = .25 (Table 
 1 0.2.3). We are not accustomed to thinking of .25 of the variance amounting 
-to only a medium ES-for a simple bivariate ..Z, that was defined as a large 
+to only a medium ES- for a simple bivariate ..Z, that was defined as a large 
 effect (see Section 3.2.1). For large set sizes, say, when s = 5, f2 = .15 im
 plies R2 v,x = .50. Again we see how severely a proportion of variance is dis
 counted under the stress of large set sizes. 
 Large Effect Size: f2 = .35. In MRC, this implies R2 = .26. In SC, for s 
 = 2, f2 = .35 implies R2v,x = .45. Consider a somewhat larger value of s: 
 for example when s = 4, which occurs when kv = 5, kx = 6 (Table 10.2.1), 
-f2 = .35impliesR2v,x = .70. Whens ""7(say,forkv = 8,kx = 14,orforkv = 7, kx = 50 or more, see Table 10.2.1), a large effect implies R2 v,x = .88. 
+f2 = .35impliesR 2v,x = .70. Whens ""7(say,forkv = 8,kx = 14,orforkv 
+= 7, kx = 50 or more, see Table 10.2.1), a large effect implies R2 v,x = .88. 
 I am even more diffident in offering the above operational definitions 
 for f2 in SC than for the other ESs in this book. Because of the novelty of 
 SC and the neglect of the issue of the size of multivariate effects in standard 
@@ -454,7 +459,7 @@ get a feel for how set sizes influences and how s, in turn, mediates the rela
 tionship between the effect size measure, f2, and R2 v.x (in the 
 R2-comp1ementary cases) and L. They should be of some use in making deci
 sions in research planning. 
-10.2.3 SETTING f2• There are several alternative routes by which one 
+10.2.3 SETTING f2 • There are several alternative routes by which one 
 can arrive at the f2 value needed for power and sample size analysis: 
 1. Using the Correlation Matrix and the SC program. The idea is to 
 fool the SC program (Cohen & Nee, 1983; Eber & Cohen, 1987) into finding 
@@ -464,15 +469,15 @@ the variables in the analysis and enter them into the program as if they were
 sample results. Then, for problems where power is to be determined (Section 
 10.3), enter the specified value for N. When the program is run for the rele
 vant type of association, it will produce a (phony) F ratio and the (correct) 
-degrees of freedom (u and v). Since the L-115 -1 term of (10.1.5) equals the 
+degrees of freedom (u and v). Since the L- 115 - 1 term of (10.1.5) equals the 
 f2 given as (10.2.2), simple algebraic manipulation yields 
 (10.2.5) 
 Since power is fully determined by f2, u, and v (and a), this procedure will 
 generally be preferred.
 
-10.2 THE EFFECT SIZE INDEX: f2 479 
+10.2 THE EFFECT SIZE INDEX: f 2 479 
 Table 10.2.3 
-R2v.x or 1 - L as a function of f2 and s 
+R2v.x or 1 - L as a function of f 2 and s 
 f2 
 s .02 .05 .10 .15 .20 .25 .30 
 1 02 05 09 13 17 20 23 
@@ -522,19 +527,19 @@ program with the correlation matrix as above together with an arbitrary
 
 480 10 SET CORRELATION AND MULTIVARIATE METHODS 
 value for N, say, N = 1000. Substituting the F, u, and v produced by the pro
-gram in (10.2.5) will yield the proper f2. 
+gram in (10.2.5) will yield the proper f2 . 
 2. Using R2v,x· For Model 1 error, use the following L formulas for 
 whole, partial, Y semipartial, and X semipartial association, respectively: 
 (10.2.6) 
 (10.2.7) 
-(10.2.8) Lvs = 1 -R2 o.c,a 
+(10.2.8) Lvs = 1 - R2 o.c,a 
 (10.2.9) 
 Thus, Lis simply the complement of the appropriate R~.x in these cases, and 
-f2 is found from (10.2.2); i.e., as L-115 -1. Note that the bipartial f2 cannot 
+f2 is found from (10.2.2); i.e., as L- 115 - 1. Note that the bipartial f2 cannot 
 be found by this R2-complement route, and that to determine the X 
 semi partial f2 by this procedure, it is the R2 v,x for the partial R2 that is re
 quired, as is the case in MRC. 
-With Model2 error, set G reduces the error variance from lEd to IE21. 
+With Model2 error, set G reduces the error variance from lEd to IE2 1. 
 Let g express this reduction as a proportion, i.e., 
 (10.2.10) 
 The f2 for Model 2 error is adequately approximated by dividing the 
@@ -582,7 +587,7 @@ parameters, unlike the earlier chapters, the power tables were written not for
 entry of the ES measure (f2), but rather for A, the noncentrality parameter of 
 the noncentral F distribution (see Equation 9.3.1): 
 (10.3.1) A = f2 (u + v + 1). 
-Note that A combines multiplicatively f2, the size of the effect in the first 
+Note that A combines multiplicatively f2 , the size of the effect in the first 
 term, with the amount of information about the effect in the second term, 
 which depends heavily on N. A, with its accompanying degrees of freedom 
 and a, give the power value. 
@@ -591,11 +596,11 @@ use the power tables of Chapter 9, Tables 9.3.1 and 9.3.2, for determining
 power in SC. Recall from Section 10.1.1 that 
 (10.1.6) u = numerator df = kv kx, 
 and 
-(10.1.7) v = demonimator df = ms + 1 -u/2,
+(10.1.7) v = demonimator df = ms + 1 - u/2,
 
 482 I 0 SET CORRELATION AND MULTIVARIATE METHODS 
 where 
-(10.1.8) m = N -max (kc,kA + k0) -(kv + kx + 3)/2. 
+(10.1.8) m = N -max (kc,kA + k0 ) - (kv + kx + 3)/2. 
 Given 12, u and v,}.. is computed using (10.3.1). Then Table 9.3.1 (for a 
 = .01) or Table 9.3.2 (for a = .05) is entered and power is read out, interpo
 lating as necessary (see Section 9.3 for details). 
@@ -642,8 +647,8 @@ ment in this research, this may well be considered a little short of ideal.
 Therefore, the psychologist determines what the power would be for N = 
 70. Although this can be done as before with the SC program, because nei
 ther 12 nor u changes, all that is needed is the new v. For this, s is 
-needed, which, reading from Table 10.2.1, for kv = k0 = 4 and kx = k8 = 
-5, is found to be 3.32. Then, from (10.1.8), m = 70 -(4 + 5 + 3)/2 = 63, 
+needed, which, reading from Table 10.2.1, for kv = k 0 = 4 and kx = k 8 = 
+5, is found to be 3.32. Then, from (10.1.8), m = 70 - (4 + 5 + 3)/2 = 63, 
 andfrom(I0.1.7),v = 63(3.32) +I -20/2 = 203. Thenew}. = .1556(20 
 + 203 + l) = 34.9 and the specifications are now: 
 a= .01 u = 20 v = 203 A= 34.9, 
@@ -693,7 +698,7 @@ This problem is also instructive with regard to the relationship between
 R2v,x and f2 and our operational definitions of effect sizes. We found f2 = 
 .1556, almost identically the operational definition of a medium ES in SC. 
 While R2 v,x = .3810 may have suggested a stronger relationship, the set sizes 
-and resulting s = 3.32 produced an f2less than half as large as R2 v,x· 
+and resulting s = 3.32 produced an f2 less than half as large as R2 v,x· 
 Finally, the reader is reminded that the R2 v,x of .3810 is a (hypothesized) 
 population value. A sample R2v,x of .3810 in a sample of 60 for the present 
 parameters would be quite unimpressive, because by Equation (lO.l.ll) we 
@@ -710,11 +715,11 @@ chopathology dimensions (e.g., anxiety, depression, oppositional disorder,
 etc.). Since in the course of this investigation multiple significance tests will 
 be performed, in order to hold down the experimentwise a level, a = .01 
 is to be used for this and subsequent tests. She uses the second method of ar
-riving at f2, and posits that the population R2 v,x = .25 between the two sets. 
+riving at f2 , and posits that the population R2 v,x = .25 between the two sets. 
 The type of association is whole, so from (10.2.6), Lw = l -.25 = .75. 
 From Table 10.2.1 she finds that for sets of 6 and 8 variables, s = 4.92 (re
 member that because of symmetry, kv and kx are interchangeable). Then, 
-from (10.2.2) f2 = . 75 -114•92 -1 = .0602. From (10.1.6) u = 8 (6) = 48,
+from (10.2.2) f2 = . 75 - 114•92 - 1 = .0602. From (10.1.6) u = 8 (6) = 48,
 
 10.3 DETERMINING POWER 485 
 from(10.1.8)m = 100 -(8 + 6 + 3)/2 = 91.5,sofrom(l0.1.7)v = 91.5 
@@ -738,7 +743,7 @@ Assume that this process results in kv = 3 and kx = 2. She estimates that
 with the reduction of information that would result, for these new measures 
 R2v,x = .20 (down from .25). Now, from Table 10.2.1, s = 2 (down from 
 (4.92), and (10.2.2) gives f2 = .so-.s -1 = .1180 (up from .0602). For the 
-df, u = 2 (3) = 6 (down from 48), m = 100 -100 -(2 + 3 + 3)/2 = 96, so 
+df, u = 2 (3) = 6 (down from 48), m = 100 - 100 - (2 + 3 + 3)/2 = 96, so 
 v = 96 (2) + 1 -6/2 = 190 (down from 427). From (10.3.1) we can now 
 find>.. = .1180 (6 + 190 + 1) = 23.2. The new specifications are: 
 a= .01 U=6 v = 190 A= 23.2. 
@@ -780,7 +785,7 @@ him proceed with the SC method. He drops d2 and runs the SC program on
 the remaining variables with kv = 1 and kx = 3. 
 He now finds R2 v,x = .2008, F = 2.847, u = 3, and v = 34. Using 
 (10.2.5), he finds f2 = 2.847 (3)/34 = .2512, or equivalently, using equation 
-(9.2.2) in Chapter 9, f2 = .2008/(1 -.2008) = .2513. From (10.3.1), A = 
+(9.2.2) in Chapter 9, f2 = .2008/(1 - .2008) = .2513. From (10.3.1), A = 
 .2512 (3 + 34 + 1) = 9.5. His new specifications are: 
 a= .05 u=3 v = 34 A= 9.5, 
 Table 10.3.2 
@@ -792,21 +797,24 @@ d, 1.0
 d2 .3 
 b, .4 
 b2 .3 
-b3 .2 d2 
+b3 .2 
+d2 
 1.0 
 .1 
 .0 
-.2 b, 
+.2 
+b, 
 1.0 
 .3 
-.4 Physiolog leal 
+.4 
+Physiolog leal 
 1.0 
 .6 1.0
 
 10.3 DETERMINING POWER 487 
 and, interpolating in Table 9.3.2, he finds power to be .68, slightly less than 
 it was for the original problem. 
-Why did his effort to attain greater power fail? In dropping d2, despite 
+Why did his effort to attain greater power fail? In dropping d2 , despite 
 the fact that it was the more weakly related variable, R2 v x dropped from 
 .2653 to .2512, and although f2 increased from .1666 to .2S12, the decrease 
 in v in (10.3.1) for A reduced it too sharply to be offset by the decrease in u. 
@@ -860,7 +868,7 @@ variable coding is used (see Cohen & Cohen, 1983, Chapter 5 and example
 the (multi)variance of the two scores in a MAN OVA at the .05 level. For kv 
 = 2, kx = K -1 = 3, Table 10.2.1 gives s = 2, and Equation (10.2.2) gives 
 12 = .0847. From Equation (10.1.6), u = 2 (3) = 6, from (10.1.8), m = SO 
--(2 + 3 + 3)/2 = 46, so from (10.1.7) v = 46 (2) + 1 -6/2 = 90. Finally, 
+- (2 + 3 + 3)/2 = 46, so from (10.1.7) v = 46 (2) + 1 -6/2 = 90. Finally, 
 Equation (10.3.1) gives A = .0847 (6 + 90 + 1) = 8.2. The specification 
 summary is: 
 a= .OS u=6 v = 90 A= 8.2. 
@@ -897,7 +905,7 @@ four brands of detergents in ratings of 12 product characteristics, for which
 a total sample of 120 cases is available. She plans first to do a MAN OVA at a 
 = .05 on the kv = 12 variables in the interest of experimentwise Type I error 
 control. She posits that, in the population, R2 v,x = .15 of the multi variance 
-of the set of characteristics will be accounted for by the K -1 = kx = 3 vari
+of the set of characteristics will be accounted for by the K - 1 = kx = 3 vari
 ables needed to code brand membership for the four groups. For kv = 12, kx 
 = 3, we find from Table 10.2.1 that s = 2.95 (remember that sis symmetric 
 in kv and kx), and Equation (10.2.2) gives f2 = .0566. From Equations 
@@ -935,9 +943,12 @@ to be .89, a far and happy cry from the .58 of the previous specifications.
 Let's hold the other specifications (R2v,x = .15, N = 120, and kx = 3) con
 stant, and see how power varies as a function of kv: 
 ky 1 2 3 4 5 
-Power .98 .94 .89 .84 .81 6 
-.77 8 10 12 
-.70 .64 .58 16 
+Power .98 .94 .89 .84 .81 
+6 
+.77 
+8 10 12 
+.70 .64 .58 
+16 
 .50 
 Although the rate at which power declines as kv (or kx) increases will vary as 
 a function of the values chosen for the other parameters, the rate we see here 
@@ -949,7 +960,8 @@ equivalently, MRC analyses. Given the generality of SC, however, we can
 continue the power analysis of this special case exactly as we performed the 
 other. She can not, of course, assume that she can expect to account for .15 
 of the variance of individual scores. Let's say she now posits R2 v,x = multi
-ple R2 = .05. Since kv = 1, s = 1, f2 = .05/(1 -.05) = .0526, u = 3, and v = (120 -3 - 1 = ) 116. Therefore,>. = .0526 (3 + 116 + 1) = 6.3. Sum
+ple R2 = .05. Since kv = 1, s = 1, f2 = .05/(1 - .05) = .0526, u = 3, and v 
+= (120 -3 - 1 = ) 116. Therefore,>. = .0526 (3 + 116 + 1) = 6.3. Sum
 marizing, 
 a= .05 u=3 v = 116 ). = 6.3. 
 From Table 9.3.2, power works out to .52. This phase of the study is obvi
@@ -959,13 +971,13 @@ than .05. (See the denouement in example 10.21.)
 10.3.2.1 2-GROUP MANOVA. Hotelling (1931) offered the T2 test as a 
 multivariate generalization of the Student t test, i.e., a test of the hypothesis 
 that two groups have equal means on all the kv variables in theY set. When T2 
-is determined from a sample, multiplication by (v -2)/v, where v = N -2, 
+is determined from a sample, multiplication by (v - 2)/v, where v = N -2, 
 produces F for I and v degrees of freedom. This obviously parallels the 
 univariate t2 = F relationship. Thus, we do not need tables for the T2 distri
 bution because we can treat it as a special case of the F distribution, just as 
 we strictly do not need tables for the t distribution. 
 It is nevertheless instructive to pursue the 2-group case. Mahalanobis' 
-(1936) generalized distance, 02, is a generalization of d2, where dis the stan
+(1936) generalized distance, 02 , is a generalization of d2 , where dis the stan
 dardized difference between population means that was employed as the ef
 fect size measure in Chapter 2 (2.2.1) (Flury & Riedwyl, 1986). If we square 
 both sides of the Chapter 2 Equation (2.2. 7) that relates the product moment 
@@ -982,13 +994,13 @@ seem strange to have set Y as "independent" variables and a single x variable
 the "dependent" variable, but recall the symmetry of the X andY sets in SC.) 
 It can be demonstrated that (10.3.2) generalizes to 
 (10.3.3) R2 - 02 
-x-Y -02 + [1/p (1 _ p)] · 
+x-Y - 0 2 + [1/p (1 _ p)] · 
 Thus, if the investigator can posit the effect size as a Mahalanobis 02, he can 
 readily translate it into proportion of variance terms. Alternatively, if he is 
 prepared to posit the ES in proportion of variance terms, he can assess the 02 
 which is implied. Also, because one-way MANOV As are 
 R2-complementary, he can transform freely among R2, 02, and A. Note also 
-that for this case, f2 = R2 /(1 -R2). 
+that for this case, f2 = R2 /(1 - R2). 
 Finally, the significance test for a 2-group discriminant analysis is the 
 same as for a 2-group MANOV A, therefore the power analysis is the same. 
 The discriminant analysis is performed to determine the weights for the lin
@@ -1004,13 +1016,13 @@ patients and 40 controls, and will use the a = .05 significance criterion. For
 his ES estimate, in addition to the methods for setting f2 described in Section 
 10.2.3, he may posit Mahalanobis' 02 and (for p = 50/90) find R2 v,x ( = 
 R2x-Y) from Equation (10.3.3); because the R2 v,x here is a multiple R2, s = 
-1, and f2 = R2 v,x/(1 -R2 v,x). 
+1, and f2 = R2 v,x/(1 - R2 v,x). 
 As already noted, it generally would be salutary to use more than one of 
 the above approaches, checking one against another, to zero in on an f2 that 
 he finds compelling.
 
 492 10 SET CORRELATION AND MULTIVARIATE METHODS 
-Assume he ends up positing R2v.x = .125, so 12 = .125/(1 -.125) = 
+Assume he ends up positing R2v.x = .125, so 12 = .125/(1 - .125) = 
 .1429. u = 6, v = (90 -6 -1 =) 83, and therefore X = .1429 ( 6 + 83 + 1) 
 = 12.9. The summary: 
 a= .05 u=6 v = 83 }. = 12.9. 
@@ -1019,7 +1031,8 @@ Interpolating with (9.3.1) in Table 9.3.2 in block u = 6 for v = 83 and}. =
 The follow-up tests on the individual CAT scan measures may be accom
 plished by ordinary 2-sample t tests, and their power analysis may be accom
 plished by the methods of Chapter 2. Continuing, however, in our general 
-SC framework, he posits an R2 v x (in this special case actually an r2 pb) of .05, 2 • thus an f = .05/(1 -.05) = .0526. u = 1, v = 90 -2 = 88, and}. = .0526 
+SC framework, he posits an R2 v x (in this special case actually an r2 pb) of .05, 2 • 
+thus an f = .05/(1 - .05) = .0526. u = 1, v = 90 -2 = 88, and}. = .0526 
 (1 + 88 + 1) = 4. 7. The specifications for an individual summary score's 
 test are: 
 a= .05 u = 1 v = 88 }. = 4.7, 
@@ -1032,7 +1045,7 @@ terms of d, if we posit a medium ES of d = .5 and apply (10.3.2), with p =
 r-2= .52 + (1/(.556) (.444)) = .0581, 
 so the R2 v.x = .05 value we chose was somewhat smaller than what Chapter 
 2 defines as a medium difference between means. If we recalculate power for 
-R2v,x = .0581, f2 = .05811(1 -.0581) = .0617,}. = .0617(1 + 88 + 1) = 
+R2v,x = .0581, f2 = .05811(1 - .0581) = .0617,}. = .0617(1 + 88 + 1) = 
 5.6, and power is found from Table 9.4.1 to be .64. If you go back to Chap
 ter 2 and use the unequal sample procedure of Section 2.3.2 (Case 1), ford 
 = .5 and n' = 44.4, you also get power = .64-the results agree as they 
@@ -1103,9 +1116,9 @@ pp. 237-238). Thus, the set A that is to be partialled will contain (kA =) 4
 variables. He posits that the population R2 v,x between sets D·A and B·A is 
 .25. 
 For kv = 3, kx = 2, from Table 10.2.1, s = 2. Then, from (10.2. 7), LP = 
-1-.25 = .75,andfrom(10.2.2),f 2 = .75-112-1 = .1547.From(l0.1.6), 
-u = 2 (3) = 6, from (10.1.8) m = 100 - 4 -(2 + 3 + 3)/2 = 92, so from 
-(1 0.1. 7) v = 92 (2) + I -6/3 = 182. With the necessary ingredients at hand, 
+1-.25 = .75,andfrom(10.2.2),f 2 = .75- 112 -1 = .1547.From(l0.1.6), 
+u = 2 (3) = 6, from (10.1.8) m = 100 - 4 - (2 + 3 + 3)/2 = 92, so from 
+(1 0.1. 7) v = 92 (2) + I - 6/3 = 182. With the necessary ingredients at hand, 
 he can find from (10.3.1) A = .1547 (6 + 182 + I) = 29.2, so the specifica
 tions for the determination of power are: 
 a= .01 u=6 v = 182 A= 29.2. 
@@ -1127,9 +1140,9 @@ prove his power to detect such a hypothesized interaction, will use the a =
 .05 criterion.
 
 10.3 DETERMINING POWER 495 
-Forkv = 3andkx = 8,s = 2.90andu = 3(8) = 24.3WithN = 100and 
+Forkv = 3andkx = 8,s = 2.90andu = 3(8) = 24.3 WithN = 100and 
 kA = 6,m = 100-6 -(3 + 8 + 3)12 = 87,sov = 87(2.90) + 1 + 24/2 = 
-241. Then, f2 = (1 -.10)2·90 -1 = .0370, and A = .0370 (24 + 24 + 1) = 
+241. Then, f2 = (1 - .10)2·90 - 1 = .0370, and A = .0370 (24 + 24 + 1) = 
 9.8, so the specifications are: 
 a= .05 u = 24 v = 241 A= 9.8. 
 The interpolated power value from Table 9.3.2 (for a = .05) is a poor .34. 
@@ -1151,9 +1164,9 @@ from which are partialled the age/ed variables and ability 2 and the X set is
 ability 1 partialling the same variables. Assume that he posits a partial R2 v,x 
 = .15 for each of these unique ability variables. What is the power of these 
 tests? 
-u = 3 (1) = 3, m = 100 -5 -(3 + 1 + 3)/2 = 91.5, so v = 91.5 (1) + 1 
--3/2 = 91. Since one of the sets (X) has only one variable, s = 1, so f2 = 
-.15/(1 -.15) = .1765, and A= .1765 (3 + 91 + 1) = 16.8. Summarizing, 
+u = 3 (1) = 3, m = 100 -5 - (3 + 1 + 3)/2 = 91.5, so v = 91.5 (1) + 1 
+- 3/2 = 91. Since one of the sets (X) has only one variable, s = 1, so f2 = 
+.15/(1 - .15) = .1765, and A= .1765 (3 + 91 + 1) = 16.8. Summarizing, 
 a= .01 u=3 v = 91 A= 16.8. 
 The interpolated power value from Table 9.3.1 is .81. 
 Two other types of follow-up tests would likely be pursued. One is the 
@@ -1197,7 +1210,7 @@ Illustrative Example
 10.9 Let us return to the experimental psychologist in example 10.5 
 who plans a learning experiment involving three experimental and one con
 trol group (with a total N = 50) and a D set made up of a time and an error 
-score, with R20,8 = .15. These specifications led to unsatisfactory power= 
+score, with R2 0 ,8 = .15. These specifications led to unsatisfactory power= 
 .51 (at a = .05). Assume now that there is available a set of 2 verbal ability 
 measures that relate to learning ability for this task. To the extent to which 
 they do so there will be variance in the D set that is irrelevant to the issue of 
@@ -1206,21 +1219,21 @@ and partials them from both D and B, his experiment is no longer about time
 and error scores, but rather about time and error scores from which ability 
 variance has been removed. He can similarly conceptualize the groups as 
 having had that ability variance removed; that is, the groups are "equated" 
-for verbal ability: B·A. Whereas originally he estimated R20,8 = .15, he has
+for verbal ability: B·A. Whereas originally he estimated R2 0 ,8 = .15, he has
 
 10.3 DETERMINING POWER 497 
 every reason to believe that with the variance in verbal ability removed, sub
 stantially more than .15 of the remaining variance in time and error scores 
-can be accounted for. He may directly estimate a value for R2M0.A,B·A• or he 
+can be accounted for. He may directly estimate a value for R2M0 .A,B·A• or he 
 may find it by positing population values for R2o,A and R2o,A+a· 4 As given 
 in Cohen (1982, p. 308, Equation 7), 
-(10.3.4) R2 -R2 R2 -D.A+B D.A 
-D·A,B·A -1 R2 
--D,A 
-Thus,ifhepositsthatR 2o,A+B = .50andR2o,A = .35,thenR 20.A,B·A = .23. 
+(10.3.4) R2 - R2 R2 - D.A+B D.A 
+D·A,B·A - 1 R2 
+- D,A 
+Thus,ifhepositsthatR 2o,A+B = .50andR 2o,A = .35,thenR 20 .A,B·A = .23. 
 From (10.2.7), LP = 1 -.23 = .77. Since kv = 2 and kx = 3, s = 2 and u = 
 2(3) = 6 (all as before), but f2 now equals .1396. Since the covariate set has 2 
-variables, kA = 2, so m = 50 - 2 -(2 + 3 + 3)/2 = 44 and v = 44 (2) + 1 
+variables, kA = 2, so m = 50 - 2 - (2 + 3 + 3)/2 = 44 and v = 44 (2) + 1 
 -6/2 = 86. Finally, A = .1396 (6 + 86 + 1) = 13.0. The new specifications 
 are: 
 a= .05 u=6 v = 86 A= 13.0 
@@ -1239,12 +1252,12 @@ Combining these with the verbal ability covariates (v 1, v2) results in the com
 plete covariate set A for this contrast being v1 +v2+x2+x3 (so kA = 4), and 
 set B is made up of the single variable x1 (so kx = k8 = 1). kv = k0 = 2, as 
 before. Since the smaller set has only one variable, s = 1. Assume that he 
-positsR20.A,B·A = .15.Sinces = l,f2 = .15/(1 -.15) = .1765. Thenumer
+positsR 20 .A,B·A = .15.Sinces = l,f2 = .15/(1 -.15) = .1765. Thenumer
 ator df, u = kv kx = 2, and given that m =50 -4 -(2 + 1 + 3)/2 = 43, 
 thedenominatordf, v= 43 (1) + 1 -2(1)/2 = 43. Then, A= 1.765 (2 + 43 
 + 1) = 8.1, and he has the specification summary: 
 a= .05 u=2 v = 43 A= 8.1. 
-"The"+" sign between variables or sets signifies their combination. Thus, x1•x2+x3 is x1 
+"The"+" sign between variables or sets signifies their combination. Thus, x1•x2 +x3 is x1 
 from which x2 and x3 are partialled.
 
 498 10 SET CORRELATION AND MULTIVARIATE METHODS 
@@ -1253,7 +1266,7 @@ vidual tests of experimental-control contrasts to be .69. He may well con
 sider increasing his sample size. (See example 10.24.) 
 10.3.3.2 BIPARTIAL ANALYSIS. The logic of some investigations that re
 late two or more partialled sets requires that the partialling sets not be the 
-same, thus R2v,x is R20.c,B·A• where sets C and A are not (exactly) the same. 
+same, thus R2v,x is R20 .c,B·A• where sets C and A are not (exactly) the same. 
 This occurs for the obvious reason that what needs to be controlled in one set 
 is not the same as what needs to be controlled in the other. For example, 
 when working with a battery of cognitive ability scores B that are not 
@@ -1296,7 +1309,7 @@ All tests are to be performed using the a = .01 significance criterion.
 For the treatment effects on the somatic variables, D = SOM, C = 
 COV +Sex, B = TRT, and A= COV. Thus, kv = k0 = 3, kx = k8 = 2, 
 and for the partialling sets, kc = 6 and kA = 5. Therefore, s = 2, u = 3 (2) 
-= 6, and given that m = 300 - 6 -(3 + 2 + 3)/2 = 290, v = 290 (2) + 1 
+= 6, and given that m = 300 - 6 - (3 + 2 + 3)/2 = 290, v = 290 (2) + 1 
 -6/2 = 578. Either by positing the population correlation matrix or di
 rectly they set 12 = .04. Therefore, A = .04 (6 + 578 + 1) = 23.4. The spec
 ifications are thus: 
@@ -1307,10 +1320,10 @@ determine the power of a follow-up test. If the two dummy variables ofTRT
 are designated t 1 and t2, then t 1 • t2 and t2 • t 1 carry, respectively, the Treat
 ment 1 vs. Control and Treatment 2 vs. Control contrasts. The sets for the 
 bipartial for the Treatment 1 contrast remain as before for D and C, but B is 
-now t1 and A is now t2 + COV. (For the Treatment 2 contrast, t1 and t2 are 
+now t 1 and A is now t2 + COV. (For the Treatment 2 contrast, t 1 and t2 are 
 simply reversed.) Therefore, kv remains 3, but kx = 1; kc remains 6, but kA 
 is now also 6. With only one variable in B, s = 1. For the df, u = 3 (1) = 3, 
-and given that m = 300 -6 -(3 + 1 + 3)/2 = 290.5, v = 290.5 + 1 -3/2 
+and given that m = 300 -6 - (3 + 1 + 3)/2 = 290.5, v = 290.5 + 1 -3/2 
 = 290. The team posits f2 = .04 for these two tests, so their A = .04 (3 + 290 
 + 1) = 11.8. Their power specifications are: 
 a= .01 u = 3 v = 290 }\=11.8, 
@@ -1318,13 +1331,13 @@ and Table 9.3.1 gives power = .63 for a = .01. At a = .OS, Table 9.3.2 gives
 power= .83. 
 Further follow-up tests may be employed to assess the two treatment vs. 
 control contrasts on the individual SOM variables or on unique aspects of 
-the SOM variables (designated p1, p2, p3), e.g., p1•p2+p3• An example of 
+the SOM variables (designated p1, p2, p3), e.g., p1 •p2 +p3 • An example of 
 one of the latter six tests is the treatment 1 vs. control contrast (adjusted by 
 COV) of unique p1 (adjusted by COV and Sex): the bipartial between 
-t2•t2+C0Vand p1•p2+p3 +COV +Sex. Sets Band A remain as before, but 
+t2 •t2 +C0Vand p1•p2 +p3 +COV +Sex. Sets Band A remain as before, but 
 set Dis now p1, and set Cis now p2 + p3 + COV +Sex. Thus, kv = k0 = 1, kx 
 = k8 = 1, kc = 8, and kA = 6. Note that this is a bivariate relationship, so s 
-= u = 1. m = 300 - 8 -(1 + 1 + 3)/2 = 289.5, so v = 289.5 (1) + 1 -1/2 
+= u = 1. m = 300 - 8 - (1 + 1 + 3)/2 = 289.5, so v = 289.5 (1) + 1 -1/2 
 = 290. They posit f2 = .03, so A = .03 (1 + 290 + 1) = 8.8. The specifica
 tion summary is: 
 a= .01 u =I v = 290 A= 8.8,
@@ -1347,12 +1360,12 @@ The research team will also assess the association between the two sets of
 outcome variables. SOM•COV +Sex with BEH•COV +Sex+Age. Now kx 
 = 3, kv = 4, kA = 6, and kc = 7. From Table 10.2.1, s = 2.65. Forthedf, u 
 = 4(3) = 12,andm = 300-7 -(4 + 3 + 3)/2 = 288,sov = 288(2.65) + 
-1 -12/2 = 758. They posit an f2 = .05, so A = .05 (12 + 758 + 1) = 38.6. 
+1 - 12/2 = 758. They posit an f2 = .05, so A = .05 (12 + 758 + 1) = 38.6. 
 Summarizing, 
 a= .01 u = 12 v = 758 >.. = 38.6, 
 and Table 9.3.1 gives power = .98. 
 The pursuit of the setwise relationship between SOM and BEH down to 
-unique aspects of each, e.g., of p2•p2+p3 with b1•b2 +b3 +b4, is left to the 
+unique aspects of each, e.g., of p2 •p2 +p3 with b1•b2 +b3 +b4 , is left to the 
 reader as an exercise. If f2 = .03, power at a = .01 works out to .64. 
 It is worth noting that when this study was actually done, the sample size 
 was 650 (Cohen, 1982, pp. 326-329; Rush, Stein, & Susser, 1980). (See ex
@@ -1415,9 +1428,9 @@ The .01 significance criterion is to be used throughout.
 502 10 SET CORRELATION AND MULTIVARIATE METHODS 
 The team posits that the research factor U accounts for .10 of the vari
 ance of the (kv =) 2 dependent variables, so the whole association R2 o,a = 
-.10. kx = 9 and s = 2. Since Lw = 1 -R20,8 = .90, t2 = .90-112 -1 = 
-.0541. u = 2 (9) = 18, m = 400 -(2 + 9 + 3)/2 = 393, so v = 393 (2) + 1 
--18/2 = 778. The noncentrality parameter, A= .0541 (18 + 778 + 1) = 
+.10. kx = 9 and s = 2. Since Lw = 1 - R20 ,8 = .90, t2 = .90- 112 -1 = 
+.0541. u = 2 (9) = 18, m = 400 - (2 + 9 + 3)/2 = 393, so v = 393 (2) + 1 
+- 18/2 = 778. The noncentrality parameter, A= .0541 (18 + 778 + 1) = 
 43.1. The complete specifications are: 
 a= .01 u = 18 v = 778 A= 43.1 
 Reference to Table 9.3.1 reveals that the A value is beyond the table's limit 
@@ -1427,7 +1440,7 @@ the dependent variable set and V, they posit that the proportion of variance
 accounted for is .05; this is the partial type of association, R2 D·A.B·A• where 
 D is the dependent variable set, B is the research factor V, and A is the re
 search factor U that is to be partialled. kx = 10, kv remains 2, and kA = 9. s 
-= 2, and from (10.2.7), Lp = 1 -R20.A,B·A = .95, so f2 = .95-112-1 = 
+= 2, and from (10.2.7), Lp = 1 - R20 .A,B·A = .95, so f2 = .95- 112 - 1 = 
 .0260. u = 2 (10) = 20, m = 400 -9 -(2 + 10 + 3)/2 = 383.5, so v = 
 383.5 (2) + 1 + 20/2 = 758. Finally, A= .0260(20 + 758 + 1) = 20.3. The 
 specification summary is: 
@@ -1437,9 +1450,9 @@ The last research factor in the hierarchy is hospital membership, W. The
 research team posits that it accounts for .075 ofthe variance in the set oftwo 
 dependent variables, after both U and V have been partialled. Thus again the 
 form of association is partial, but now set A is made up of research factors U 
-and V. Since s remains 2, f2 = (1 -.075)-112 -1 = .0398. kv remains 2, kx 
+and V. Since s remains 2, f2 = (1 - .075)- 112 - 1 = .0398. kv remains 2, kx 
 = 7, and kA = 9 + 10 = 19. For the df, u = 2 (7) = 14, and given that m = 
-400 -19 -(2 + 7 + 3)/2 = 375, v = 375 (2) + 1 -14/2 = 744. A = .0398 
+400 -19 - (2 + 7 + 3)/2 = 375, v = 375 (2) + 1 - 14/2 = 744. A = .0398 
 (14 + 744 + 1) = 30.2, so the specification summary is: 
 a= .01 u = 14 v = 744 A= 30.2, 
 and Table 9.3.1 yields the interpolated power value of .89. 
@@ -1469,8 +1482,8 @@ presumed potency is U, V, W, and she will use the a = .05 significance crite
 rion. 
 She hypothesizes that the age 10 self-ratings (U) will account for .15 of 
 the adult ratings variance. Since kv = kx = 3, s = 2.43 (from Table 10.2.1). 
-This is a whole association R2-complimentary case, so f2 = (I -.15)-112·43 
-- I = .0692. She determines u = 3 (3) = 9 and m = 120 -(3 + 3 + 3)/2 = 
+This is a whole association R2-complimentary case, so f2 = (I - .15)- 112·43 
+- I = .0692. She determines u = 3 (3) = 9 and m = 120 - (3 + 3 + 3)/2 = 
 115.5,sov = 115.5(2.43) + 1 -9/2 = 277. Thus,>..= .0692(9 + 277 + 1) 
 = 19.9. Her specifications are: 
 a= .05 u=9 v = 277 >.. = 19.9. 
@@ -1484,8 +1497,8 @@ ance overlap of the parents' ratings and adult self-ratings when the child's
 self-ratings have been partialled from both, and is thus variance that is 
 uniquely due to parents' ratings. 
 kv = kx = 3, s = 2.43, and u = 9 (all as before). Since partial associa
-tion is R2-complimentary (10.2. 7), f2 = (1 -.075)-112.43 -1 = .0326. m = 
-120 -3 -(3 + 3 + 3)/2 = 112.5, so v = 112.5 (2.43) + 1 -912 = 270, and 
+tion is R2-complimentary (10.2. 7), f2 = (1 - .075)- 112 .43 - 1 = .0326. m = 
+120 -3 - (3 + 3 + 3)/2 = 112.5, so v = 112.5 (2.43) + 1 -912 = 270, and 
 }.. = .0326 (9 + 270 + 1) = 9.1, resulting in the specifications: 
 a= .05 U=9 v = 270 >.. = 9.1. 
 The interpolated power value from Table 9.3.2 is .50. (See example 10.27 for 
@@ -1498,8 +1511,9 @@ is (as throughout) the young adult self-ratings, B is the teacher ratings set
 is hypothesized to be .05. This represents unique (relative to child 
 self-ratings and parent ratings) variance in adult self-ratings accounted for 
 by teacher ratings 
-kv = kx = 3, s = 2.43, and u = 9 (as throughout), but kA is now 3 + 3 = 6. f2 for the partial is (I -.05)-112·43 -I = .02I3. m now equals I20 -
-6 -(3 + 3 + 3)/2 = I09.5, so v = I09.5 (2.43) + I -912 = 263. A = 
+kv = kx = 3, s = 2.43, and u = 9 (as throughout), but kA is now 3 + 3 
+= 6. f2 for the partial is (I - .05)- 112·43 - I = .02I3. m now equals I20 -
+6 - (3 + 3 + 3)/2 = I09.5, so v = I09.5 (2.43) + I - 912 = 263. A = 
 .0213 (9 + 263 + I) = 5.8, and the specification summary is: 
 a= .05 u=9 v = 263 A= 5.8, 
 and power is found from Table 9.3.2 to equal .32. 
@@ -1596,10 +1610,10 @@ and the lEI for error Model I is
 In factorial designs, we wish to exclude from error, not only the variance 
 due to the hypothesis X, but all the other research factors and interactions 
 that together comprise the set G. Thus, 
-(10.3.6) IE21 = I -R2 Y,X + 0 
+(10.3.6) IE21 = I - R2 Y,X + 0 
 or, equivalently, 
 (10.3. 7) 
-IE21 is thus the within-cell or "pure" error variance that is standard in facto
+IE2 1 is thus the within-cell or "pure" error variance that is standard in facto
 rial designs. 
 For power analysis of any hypothesis in factorial designs (main effects or 
 interactions), we specialize the error reduction ratio g of Equation (10.2.10) 
@@ -1611,14 +1625,14 @@ Section 2, to find the Model 2 t2 we employ
 
 10.3 DETERMINING POWER 507 
 For example, in the two factor design, take U as the source of variance X 
-whose 122 is to be found. We posit R20,u, take its complement as Lw (10.2.6), 
-and determine 121 as L -115 -1 (10.2.2). We then estimate R2o,cens as the 
-proportion of between-cells variance, and its complement as l£21. Since l£11 
-is 1 -R2 o,u• we can find g from (10.3.8) and 122 from (10.2.11). 
+whose 122 is to be found. We posit R20 ,u, take its complement as Lw (10.2.6), 
+and determine 121 as L - 115 -1 (10.2.2). We then estimate R2o,cens as the 
+proportion of between-cells variance, and its complement as l£2 1. Since l£11 
+is 1 - R2 o,u• we can find g from (10.3.8) and 122 from (10.2.11). 
 When X is U•V, the operation proceeds similarly. Since this is an X 
-semi partial type of association, find Lxs from the posited 1 -R2 0.v,u.v 
-(10.2.9), then 121 from (10.2.2). The within cell error l£21 remains as before, 
-but l£11 is now 1 -R2 o,u.v• so the g ratio differs from before. Dividing 121 by 
+semi partial type of association, find Lxs from the posited 1 - R2 0 .v,u.v 
+(10.2.9), then 121 from (10.2.2). The within cell error l£2 1 remains as before, 
+but l£11 is now 1 - R2 o,u.v• so the g ratio differs from before. Dividing 121 by 
 g produces 12 2• 
 For the UV product set to be the U x Vinteraction, it must have partialled 
 from it the U and V sets. Thus, the variance it accounts for is the X 
@@ -1657,16 +1671,16 @@ treatments, and to assess the possibility that the treatment effects vary over
 Thus, for this research, a power analysis of the H main effect need not be un
 dertaken. However, in the interest of completeness, we will have them go 
 through a power analysis of H. 
-They posit a value of R2 v,x = R2 D,H = .02. For this test, kv = k0 = 2, kx 
+They posit a value of R2 v,x = R 2 D,H = .02. For this test, kv = k0 = 2, kx 
 = kH = 3 (the number of hospitals less 1), so s = 2 (Table 10.2.1). Since the 
-type of association is whole, from (10.2.6) we find that Lw = 1 -.02 = .98, 
+type of association is whole, from (10.2.6) we find that Lw = 1 - .02 = .98, 
 and from (10.2.2), f2 = .0102. This is Model 1 t2, and presumes l£11 = 1 
-- R2 D,H = .98. They anticipate that R2 v, Cells (based on 11 df for the 12 cells of 
+- R 2 D,H = .98. They anticipate that R2 v, Cells (based on 11 df for the 12 cells of 
 the design) = .22, so from (10.3.7), l£11 = .78, and from (10.3.8), g = 
 .78/.98 = .1959. Then from (10.2.11), the desired f22 = .0102/.7959 = 
 .0128. (Presumably, in a study in which H was of serious interest, we would 
-have a more robust ES for this main effect.) u = 2 (3) = 6, m = 120 -11 
--(2 + 3 + 3)/2 = 105, so v = 107.5 (2) + 1 -(2) (2)/2 = 214. Finally we 
+have a more robust ES for this main effect.) u = 2 (3) = 6, m = 120 - 11 
+- (2 + 3 + 3)/2 = 105, so v = 107.5 (2) + 1 - (2) (2)/2 = 214. Finally we 
 find). = .0813 (4 + 214 + 1) = 2.8. The specification summary is: 
 a= .OS u=6 v = 208 ). = 2.8. 
 A glance at Table 9.3.2 at block u = 6 in the vicinity of>.= 2 shows that it is 
@@ -1678,15 +1692,15 @@ Their central interest is in the effect of treatments controlled for what
 ever hospital effects exist, that is, in T • H. The team's collective judgment is 
 that the population R2 o,T·H (an X semipartial) is somewhere in the vicinity of 
 .12. For this test, k, = 2, kx = kT = 2, so s = 2. To find t2, they need the Lxs 
-of (10.2.9), which calls for the partial R20.H,T·H• which they posit to be .13. 
+of (10.2.9), which calls for the partial R20 .H,T·H• which they posit to be .13. 
 Note that this is assumed to be only slightly larger than the semipartial, be
 cause they do not expect a large H effect on D. From (10.2.2), they find f2 = 
-.0721. This is the Modell f2, and presumes lEI = 1 -R2o,T·H = .88. Be
-cause, as noted above, they anticipate that R2 v,cens = .22, from (10.3. 7) l£21 
+.0721. This is the Modell f2, and presumes lEI = 1 - R2o,T·H = .88. Be
+cause, as noted above, they anticipate that R2 v,cens = .22, from (10.3. 7) l£2 1 
 = .78, and from (10.3.1), g = .78/.88 = .8864. Then, from (10.2.11), the 
 desired f22 = .0721/.8864 = .0813. 
-u = 2 (2) = 4, m = 120 -(3 + 6) -(2 + 2 + 3)/2 = 107 .5, so v = 
-107.5 (2) + 1 -(2) (2)/2 = .0813 (4 + 214 + 1) = 17.8. The specification 
+u = 2 (2) = 4, m = 120 - (3 + 6) - (2 + 2 + 3)/2 = 107 .5, so v = 
+107.5 (2) + 1 - (2) (2)/2 = .0813 (4 + 214 + 1) = 17.8. The specification 
 summary is: 
 a= .05 U=3 y = 214 ). = 17.8. 
 Entering Table 9.3.2 (for a = .05) and interpolating via (9.3.2) gives power 
@@ -1698,15 +1712,15 @@ The existence of an H x T interaction would indicate that the treatment
 effects vary across hospitals, a matter of considerable interest and concern, 
 because it would mean that conclusions about treatment efficacy would re
 quire qualification. They posit that the proportion of the variance accounted 
-for by the interaction, the X semipartial R2o,HT·H+T = .08, an amount they 
+for by the interaction, the X semipartial R2 o,HT·H+T = .08, an amount they 
 judge large enough to be important. As planned, what is the power of the in
 teraction test? 
 To find.f2 requires the partial R2o.H+T,HT·H+T> which they posit to be .09, 
-and for s = 2 gives .0483 for the 12, which employs Model I error, I 
--R2o,HT·H+T· (Since H, T, and their interaction exhaust the between cells 
+and for s = 2 gives .0483 for the 12 , which employs Model I error, I 
+- R2 o,HT·H+T· (Since H, T, and their interaction exhaust the between cells 
 variance, set G is empty, so it is Model I error we employ in testing the inter
 action in a two-factor design.) For the df, u = kv kx = k0 kHT = 2 (6) = 12, m 
-= 120 -5 -(2 + 6 + 3)/2 = 109.5, so v = 109.5 (2) + I -(2) (6)/2 = 214. 
+= 120 - 5 - (2 + 6 + 3)/2 = 109.5, so v = 109.5 (2) + I - (2) (6)/2 = 214. 
 Then, A = .0483 (12 + 214 + I) = 11.0, so the summary of the specifica
 tions for the interaction test is: 
 a= .05 u = 12 v = 214 A= 11.0. 
@@ -1724,26 +1738,27 @@ have considered the rest of the power analysis. (Also, see example 10.29.)
 A useful feature of SC (although not of MANOV A) is its ability to focus 
 on unique aspects of a variable by partialling from it the other variables in its 
 set, as we have already seen. The two dependent variables here, psychiatrist
-and self-rating, d1 and d2, are likely to be correlated to some degree, yet the 
+and self-rating, d1 and d2 , are likely to be correlated to some degree, yet the 
 team is interested in that which is unique to each relative to the other. This is 
-defined as each partialled by the other, d1•d2 and d2•d1. They are interested 
+defined as each partialled by the other, d1 •d2 and d2 •d1 . They are interested 
 in a power analysis of the a proportion of variance accounted for by T • H in 
 each of these unique dependent variables, which they posit to be .05. While 
 this is a bipartial type of association, note that kv = I, hence this can be 
 treated (approximately) as a semipartial multiple R2 with a partialled depen
-dent variable, and from (9.2.2), 121 = .05/.95 = .0526, which presumes 1£.1 
-= .95. Since l£21 = I - R2v,cens = .78, we find from (10.2.10) g = .78/.95 = .8211, and from (10.2.11) 122 = .0526/.8211 = .0641.
+dent variable, and from (9.2.2), 12 1 = .05/.95 = .0526, which presumes 1£.1 
+= .95. Since l£21 = I - R 2v,cens = .78, we find from (10.2.10) g = .78/.95 
+= .8211, and from (10.2.11) 122 = .0526/.8211 = .0641.
 
 510 10 SET CORRELATION AND MULTIVARIATE METHODS 
-Since kv = 1 and kx = kT = 2, for the df, u = 1 (2) = 2, m = 120 -(3 + 
-6) -(1 + 2 + 3)/2 = 108, so v = 108 (1) + 1 -2/2 = 108. From (10.3.1), 
+Since kv = 1 and kx = kT = 2, for the df, u = 1 (2) = 2, m = 120 - (3 + 
+6) - (1 + 2 + 3)/2 = 108, so v = 108 (1) + 1 -2/2 = 108. From (10.3.1), 
 A = .0641 (2 + 108 + 1) = 7 .1. The specifications for these two tests of the 
 unique components are: 
 a= .05 U=2 v = 108 A= 7.1 
 From the power Table 9.3.2, interpolating in u = 2 for A = 7.1 and v = 108 
 with Equation (9.3.2), we find power = .65. One wishes it were higher. 
 Finally, because of the coding employed for T, the unique aspects of 
-those two variables, t1•t2 + H represent the contrast of each of the treatment 
+those two variables, t1 •t2 + H represent the contrast of each of the treatment 
 groups with the control group, controlled for hospital differences. Each may 
 be related to both the whole set D and the two unique dependent variables 
 just considered. 
@@ -1761,8 +1776,8 @@ They then consider finally the effect of each treatment on the unique as
 pects of each outcome rating. They are interested in being able to detect an 
 ES as large as f2 2 = .05 for any of these four hypotheses. Note that we are 
 now considering bipartials between two single variables, for example 
-t1•t2+H with d2•d1, so kv = kx = 1, u = 1, and s = 1. m = 120 -(4 + 6) 
--(1 + 1 + 3)/2 = 107.5, so v = 107.5 (1) + 1 -112 = 108. Thus, A= .05 
+t1 •t2 +H with d2 •d1 , so kv = kx = 1, u = 1, and s = 1. m = 120 -(4 + 6) 
+- (1 + 1 + 3)/2 = 107.5, so v = 107.5 (1) + 1 -112 = 108. Thus, A= .05 
 (1 + 108 + 1) = 5.5. The summary specifications for each of these four 
 tests is: 
 a= .05 u = 1 v = 108 A= 5.5. 
@@ -1813,19 +1828,19 @@ or "reducing error" in experimental design. (See Section 11.4.)
 Again, despite its irrelevance to the research but in the interest of com
 pleteness (and with apology), consider the power of the test on the hospital 
 main effect, whose R2 v,x = R2 o,H = .02. With the pre-treatment covariates 
-partialled, they now posit R2v,x = R20.A,H·A = .04. From (10.2.7), L = 1
+partialled, they now posit R2v,x = R2 0 .A,H·A = .04. From (10.2.7), L = 1
 
 512 10 SET CORRELATION AND MULTIVARIATE METHODS 
--.04 = .96. For s = 2, from (10.2.2), the Model 1 f2 = .0206. This pre
-sumes l£11 = 1 -R2 o,H +A> which, because of the strong relationship they 
+- .04 = .96. For s = 2, from (10.2.2), the Model 1 f2 = .0206. This pre
+sumes l£11 = 1 - R2 o,H +A> which, because of the strong relationship they 
 expect between D and A (post and pre), they posit to be .45. But the Model2 
 error that the analysis will employ will also remove from error the variance 
-due to T and the H x T interaction, l£21 = 1 -R2o,H+T+HT+A• or 1 
--R2 o,cens+A• which they posit to be .25. (Note that in all, there are 13 inde
+due to T and the H x T interaction, l£2 1 = 1 - R2o,H+T+HT+A• or 1 
+- R2 o,cens+A• which they posit to be .25. (Note that in all, there are 13 inde
 pendent variables in this R2.) Thus, from (10.2.10), g = .25/.45 = .5556, 
 and from (10.2.11), 122 = .0206/.5556 = .0371. Note that although this ES 
 remains quite small, it is nevertheless three times as large as in the original 
-design (.0128). u = 2 (3) = 6 (as before), m = 120 -(2 + 8) -(2 + 3 + 
+design (.0128). u = 2 (3) = 6 (as before), m = 120 - (2 + 8) - (2 + 3 + 
 3)/2 = 106, so v = 106 (2) + 1 -2 (3)/2 = 210. Finally, from (10.3.1), we 
 have>. = .0371 (6 + 210 + 1) = 8.1. The specifications are: 
 a= .05 u=6 v = 210 )., = 8.1, 
@@ -1845,12 +1860,15 @@ measures will account for .25 of the variance in post-test measures, also ad
 justed for H and pre-test measures. A less formal statement might be that Tis 
 believed to account for .25 of the variance in (regressed) change, controlling 
 for hospital effects. 
-kv = 2, and kx = ky = 2, so s = 2. From (10.2.7), they find L = 1 -.25 = .75, and from (10.2.2), the Modell 12 = .1547. They expect that when 
-l£21 = 1 -R2 o,cens is used, it will be about (g =) .90 as large, so from 
-(10.2.11), 122 = .1547/.90 = .1719. For the df, u = 2 (2) = 4, m = 120 -(5 
-+ 6) -(2 + 2 + 3)/2 = 105.5, so v = 105.5 (2) + 1 - 2 (2)/2 = 210. Then,>. = .1719 (4 + 210 + 1) = 37.0. The specification summary is: 
+kv = 2, and kx = ky = 2, so s = 2. From (10.2.7), they find L = 1 -.25 
+= .75, and from (10.2.2), the Modell 12 = .1547. They expect that when 
+l£21 = 1 - R2 o,cens is used, it will be about (g =) .90 as large, so from 
+(10.2.11), 122 = .1547/.90 = .1719. For the df, u = 2 (2) = 4, m = 120 - (5 
++ 6) - (2 + 2 + 3)/2 = 105.5, so v = 105.5 (2) + 1 - 2 (2)/2 = 210. Then,>. 
+= .1719 (4 + 210 + 1) = 37.0. The specification summary is: 
 a= .05 u=4 v = 210 )., = 37.0. 
-No interpolation is necessary in Table 9.3.2-power is greater than .995. If a = .01 (Table 9.3.1) were specified, power would still be greater than .99! 
+No interpolation is necessary in Table 9.3.2-power is greater than .995. If a 
+= .01 (Table 9.3.1) were specified, power would still be greater than .99! 
 It is for the test of the H x T interaction that the original design was
 
 10.3 DETERMINING POWER 513 
@@ -1863,7 +1881,7 @@ they need in order to find Lp from Equation (10.2.7) includes in its set of
 covariates, not only the two pre-experimental ratings, but also the combined 
 H and T sets, the partialling of which from the HT product set defines the H 
 x T interaction. Thus, the full covariate set A in R2 D·A,HT·A contains (kA =) 7 
-variables. They posit R2 D·A,HT·A = .18. SoL = 1 -.18 = .82, and, for s = 2, 
+variables. They posit R2 D·A,HT·A = .18. SoL = 1 - .18 = .82, and, for s = 2, 
 from (10.2.2) the Modell f2 = .1043. (Recall that it is Modell error that is 
 appropriate for this interaction test.) 
 As in the original design, u = kv kx = k0 kHT = 2 (6) = 12. m is now 120 
@@ -1877,8 +1895,9 @@ the .77 power found for N = 180. It is true that these results depend on a
 strong covariate set, but such increases in power are not atypical when the 
 measures used for pre and post have good psychometric properties. 
 Consider now the tests involving the two unique dependent variables, 
-d1•d2 and d2•d1• With the two baseline ratings as covariates, they posit the 
-effect ofT•H on each ofthese as f22 = .14. Thus, kv = 1, kx = kT = 2, and s = 1. For the df, u = 1 (2) = 2, m = 120-(5 + 6) -1 + 2 + 3)/2 = 106, so 
+d1 •d2 and d2 •d1 • With the two baseline ratings as covariates, they posit the 
+effect ofT•H on each ofthese as f22 = .14. Thus, kv = 1, kx = kT = 2, and s 
+= 1. For the df, u = 1 (2) = 2, m = 120- (5 + 6) -1 + 2 + 3)/2 = 106, so 
 v = 106 (1) + 1 -1 (2)/2 = 106. >.. = .14 (2 + 106 + 1) = 15.3, so the spec
 ification summary is: 
 a= .05 u=2 v = 106 ).. = 15.3. 
@@ -1900,8 +1919,8 @@ gressed change in ratings, power was . 76.
 Finally, they assess the power of the four tests: each treatment contrast 
 for each unique rating component, but now also employing the covariates. 
 Because of the potent covariates, they now posit 12 2 = .09. The associations 
-here are bipartials between two single variables, for example, t1•t2 + H +A 
-with d2•d1 +H. Thus, kv = kx = s = u = 1 (as before); m = 120 -(6 + 6) 
+here are bipartials between two single variables, for example, t1 •t2 + H +A 
+with d2 •d1 +H. Thus, kv = kx = s = u = 1 (as before); m = 120 - (6 + 6) 
 -(1 + 1 + 3)/2 = 105.5, so v = 105.5 (1) + 1 (1)/2 = 106. h = .09 (1 + 
 106 + 1) = 9. 7. The summary specification: 
 a= .05 u = 1 v = 106 h = 9.7. 
@@ -1935,20 +1954,21 @@ The procedure for determining N is as follows:
 desired power, u, and a trial value ofv, usually v = 120, and determine the 
 value of>-.. 
 2. Inverting Equation (10.3.1), a value ofv is implied by this>-., f2, and u: 
-(10.4.1) }.. v=pu-1. 
+(10.4.1) }.. 
+v=pu-1. 
 f2 is set by means of the methods of Section 10.2.2. 
 3. To find the }.. for the implied v, one must interpolate in Tables 
 9.4.1-2. Interpolation between}.. values for a given vis linear in the recipro
 cals of the v's. For the lower and upper tabled v values between which the im
 plied v falls (vL, Yu) and their respective }.. values (AL, Au), the interpolated 
 value of}.. for vis given by Equation (9.4.2), restated here for convenience: 
-(10.4.2) 1/vL -1/v {\ -}.. ) 
-1/vL -llvu '"L u . 
+(10.4.2) 1/vL - 1/v {\ - }.. ) 
+1/vL - llvu '"L u . 
 Note that when the trial v = 120 and the implied v > 120, which is fre
 quently the case, vL = 120, 1/vL = .00833, and Yu = oo, so llvu = 0. 
 4. Substitute this}.. in Equation (10.4.1) to obtain the iterated value ofv. 
 Then, to find N, substitute in 
-(10.4.3) 1 ( u 1) kv + kx + 3 ( k ) N = s v + 2 -+ 2 + max kc, A + k0 , 
+(10.4.3) 1 ( u 1) kv + kx + 3 ( k ) N = s v + 2 - + 2 + max kc, A + k0 , 
 whose terms are as defined in Equations (10.1.6-9). 
 The procedure is illustrated in the examples, which are organized by 
 types of design, as in Section 10.3. The reader will find it useful to refer to 
@@ -1968,22 +1988,24 @@ relationship between personality traits and consumer attitudes, represented
 respectively by 6 and 4 measures. They estimate that the population R2 v,x be
 tween these sets is .20. Using a = .01, for power = .90, what N is required? 
 For kv = 6, kx = 4, Table 10.2.1 gives s = 3.49. Since for whole associ
-ation, Lis R2-complementary, from (10.2.2), f2 = (1 -.80)-113·49 -1 = 
+ation, Lis R2-complementary, from (10.2.2), f2 = (1 - .80)- 113·49 -1 = 
 .0660. u = 6 (4) = 24. Summarizing the ingredients for the determination of 
 N, 
 a= .01 
-f2 = .0660 u = 24 
-s = 3.49 power= .90 
+f2 = .0660 
+u = 24 
+s = 3.49 
+power= .90 
 kv = 6 kx = 4. 
 First, Table 9.4.1 (for a = .01) gives for u = 24 at power = .90 for trial 
 v = 120,A = 42.7,andforv = oo,A = 36.1. Tofindtheimpliedv,(10.4.1) 
 gives 42.7 I .0660 -24 - 1 = 622. Then, Equation (10.4.2) gives the interpo
 lated A= 
-42.7-·~~~3; ~~22 (42.7-36.1) = 37.4, 
+42.7- ·~~~3; ~~22 (42.7- 36.1) = 37.4, 
 which, when substituted back in Equation (10.4.1), gives the iterated value: 
-v = 37.4/.0660 -24 - 1 = 542. Substituting this value together with the 
+v = 37.4/.0660 - 24 - 1 = 542. Substituting this value together with the 
 other parameters in Equation (10.4.3), gives 
-N = -1-(542 + 24 -1) + 4 + 6 + 3 + o = 165 3.49 2 2 . 
+N = - 1- (542 + 24 - 1) + 4 + 6 + 3 + o = 165 3.49 2 2 . 
 Thus, a sample of 165 cases will have a probability of rejecting the null 
 hypothesis (at a = .01) in the relationship between the sets of personality 
 and consumer attitude measures if the population R2 v,x = .20. 
@@ -1991,10 +2013,11 @@ They will of course also be interested in various follow-up tests. One set
 of these is made up of the relationship between the set of personality meas
 ures and each of the unique consumer attitudes, the latter defined as an atti
 tude score from which the other three attitude scores have been partialled. 
-The form of association of R2 v xis Y -semi partial, R2 0.c 8, where B is the per- . ' sonality set, D is one of the attitude scores (say, a2), and C is a set made up of 
+The form of association of R2 v xis Y -semi partial, R2 0 .c 8 , where B is the per-. ' 
+sonality set, D is one of the attitude scores (say, a2), and C is a set made up of 
 the other attitude scores (a1 + a3 + a4). They posit f2 = .075 (conventional
 ly, between a "small" and "medium" ES), and wish to determine the N for 
-power= .90, at a = .01, as before. Now kv = k0 = 1, kx = k8 = 3, and kc 
+power= .90, at a = .01, as before. Now kv = k 0 = 1, kx = k 8 = 3, and kc 
 = 3. With one dependent variable, what they have now is a multiple correla
 tion with a partialled dependent variable, so s = 1, and u = 3. The specifi
 cations for these four tests are:
@@ -2048,8 +2071,10 @@ from 48 to 6. Thus revised, she found power to be .88. She wondered what
 sample size would be needed to increase power to .90 for the revised specifi
 cations: 
 a= .01 
-12 = .1180 u=6 
-s=2 power= .90 
+12 = .1180 
+u=6 
+s=2 
+power= .90 
 kv = 3 kx = 2. 
 From Table 9.4.1, for u = 6 at power = .90, for trial v = 120, A = 24.8, and 
 for V = oo, A = 23.2. From (10.4.1), the implied v = 203. Interpolating with 
@@ -2074,8 +2099,10 @@ formed at a = .OS. These specifications resulted in power = .69. What N
 would be required for the conventional .80 power? The complete specifica
 tions are: 
 a= .05 
-12 = .1666 u=6 
-s=2 power= .80 
+12 = .1666 
+u=6 
+s=2 
+power= .80 
 kv = 2 kx = 3. 
 In Table 9.4.2, we find that at u = 6 for power = .80, at trial v = 120, A = 
 14.3. Equation (10.4.1) gives the implied vas 79. With A = 15.0 at v = 60, 
@@ -2099,7 +2126,8 @@ nal plans. Clearly, there is no power advantage in dropping the anxiety scale.
 Nevertheless, out of curiosity perhaps, what sample size would be required 
 for the revised plans to have power = .80? The specifications summary is: 
 a= .05 u = 3 
-t2 = .2512 s = 1 power= .80 
+t2 = .2512 s = 1 
+power= .80 
 kv = 1 kx = 3. 
 For u = 3 and power = .80, Table 9.4.1 gives for trial v = 120, A = 11.1 
 and Equation (10.4.1)gives thevimplied to be40. Forv = 20, A= 13.2, and 
@@ -2109,11 +2137,11 @@ N for the revised specifications as 47.
 10.4.2 WHOLE ASSOCIATION: CATEGORICAL WITH QUANTITATIVE; K 
 GROUP MANOV A. The conditions here are as in the preceding section, ex
 cept that set X ( = set B) is a categorical variable (nominal scale); that is, one 
-made up of K mutually exclusive and exhaustive groups, and kx = K -1. 
+made up of K mutually exclusive and exhaustive groups, and kx = K - 1. 
 These conditions are those of a simple (one-way) MANOVA or discriminant 
 analysis. TheN that is solved for is the total N. The distribution of N over the 
 K groups partly determines R2 v,x (as in MRC, see Cohen & Cohen, 1983, pp. 
-190-193) and therefore f2, so it must be taken into consideration when set
+190-193) and therefore f2 , so it must be taken into consideration when set
 ting the latter. 
 Illustrative Examples 
 10.20 The experimental psychologist of example 10.5 was planning a 
@@ -2128,8 +2156,10 @@ power to be .80? The specifications are:
 
 520 10 SET CORRELATION AND MULTIVARIATE METHODS 
 a= .05 
-f2 = .0847 u=6 
-s=2 power= .80 
+f2 = .0847 
+u=6 
+s=2 
+power= .80 
 kv = 2 kx = 3. 
 In Table 9.4.2, at u = 6 and power = .80, for trial v = 120, A = 14.3, and 
 for v = oo, A = 13.6. Applying (10.4.1), the implied v = 162, and from 
@@ -2172,7 +2202,7 @@ In Table 9.4.2, for power = .80 and trial v = 120: for u = 30, AL = 29.0 and
 for u = 40, Au = 33.8. Substituting in (10.4.2) gives for u = 36 and v = 120, 
 A = 32.2. Similarly, applying (10.4.4) at v = oo, where AL = 24.5 and Au = 
 27.6, gives for u = 36 and v = oo, A= 26.6. We can now find from (10.4.1) 
-using the trial value of 120 for v, the implied v = 32.2/.0566 -36 - 1 = 
+using the trial value of 120 for v, the implied v = 32.2/.0566 - 36 - 1 = 
 532, from (10.4.2) the interpolated A= 27.9, from (10.4.1) the iterated v = 
 455, and finally, from (10.4.3), N = 169. 
 Then our advertising psychologist considered an alternative plan in 
@@ -2181,21 +2211,25 @@ the same R2v x = .15. With the news =2.43, f2 = .0692, and for the original
 N = 120, at a = .05, power = .89. If she follows this plan and is prepared to 
 have power = .80, she can do the study with fewer than 120 cases. How 
 many fewer? The specifications are: 
-a= .05 e = .o692 u=9 
-s = 2.43 power= .80 
+a= .05 
+e = .o692 
+u=9 
+s = 2.43 
+power= .80 
 kv = 3 kx = 3. 
 The values needed from Table 9.4.2 are, for u = 9 and power = .80, at trial 
 v = 120, A = 16.7, and at v = oo, A = 15.6. Going through the cycle of 
 Equations (10.4.1-3), we find that N = 98 cases will provide .80 power, are
 duction of 22 (180Jo). 
 But she also found that the ANOV A test of each of the three individual 
-summary scores, positing R2 v,x = .05 (now a multiple R2 or 712-see Cohen & 
+summary scores, positing R2 v,x = .05 (now a multiple R2 or 712- see Cohen & 
 Cohen, 1983, pp. 196-198),had power = .52 for N = 120. Clearly,it would 
 not do to reduce the sample size because of the power of the MANOV A. But 
 now she asks, "What N do I need for .80 power for these individual tests?" 
 The specifications are now: 
 a= .05 
-f2 = .0526 u = 3 power = . 80 
+f2 = .0526 
+u = 3 power = . 80 
 s = 1 kv = 1 kx = 3. 
 For u = 3 and power = .80 in Table 9.4.2, at trial v = 120, A = 11.1, and v 
 = oo, A = 10.9. Equations (10.4.1-3) yield N = 209. Thus, rather than drop 
@@ -2227,8 +2261,10 @@ R2v,x = .125,whichfors = 1,1edtof 2 = .1429,andforthesespecifications,
 power was found to be .73. We compute theN necessary to bring power up 
 to the conventional .80 level. The complete specifications are: 
 a= .05 
-12 = .1429 u=6 
-s = 1 power= .80 
+12 = .1429 
+u=6 
+s = 1 
+power= .80 
 kv = 1 kx = 6. 
 Table 9.4.2 for u = 6 at power = .80 gives for trial v = 120, A = 14.3, so 
 Equation (10.4.1) gives the implied v = 14.3/.1429 -6 -1 = 93. Table 
@@ -2240,7 +2276,8 @@ be analyzed as ordinary t tests, but he elected to test them in the SC frame
 work. He posited R2 v,x = (r-2 pb =) .05, so 12 = .0526, and found that power 
 for the planned N of 90 cases was .57. The specifications for the N necessary 
 for power = .80 are: 
-a= .05 u = 1 power= .80 e = .o526 s = 1 kv = 1 kx = 1. 
+a= .05 u = 1 power= .80 
+e = .o526 s = 1 kv = 1 kx = 1. 
 In Table 9.4.2 for u = 1 and power = .80, at both v = 120 and v = oo, A= 
 7 .8, and the implied v from (10.4.1) is 146. No interpolation for A nor there
 fore iteration ofv is necessary, so, substituting in (10.4.3) results inN = 148.
@@ -2293,17 +2330,17 @@ Thus, it helped, but not very much.
 10.4.3.1 K-GROUP MANCO VA. This is the special case of the APV in which 
 set B is a categorical variable (nominal scale) made up of K groups. As not
 ed, Equation (10.4.3) gives the total N, and its distribution over the K groups 
-relates to R2 v,x and 12• When not otherwise specified, equality is presumed. 
+relates to R2 v,x and 12 • When not otherwise specified, equality is presumed. 
 Illustrative Example 
 10.24 Our experimental psychologist of examples 10.5, 10.9, and 10.20 
 was planning a learning study involving 3 experimental groups of 10 cases 
-each and one control group of 20 cases (total N = 50, kx = K -1 = 3) using 
+each and one control group of 20 cases (total N = 50, kx = K - 1 = 3) using 
 time and error scores as dependent variables (kv = 2). In example 10.5, he 
 found that for R20,8 = .15 (12 = .0847), power at a= .05 was .51. In exam
 ple 10.20, he learned that for power = .80, his total N had to be 85. In exam
 ple 10.9, he considered the effect of using a set of (kA =) 2 verbal ability 
 measures as covariates with the originally planned N = 50. The partial 
-R20.A,B·A that was posited was .23, and 12 = .1396. At a = .05, he found 
+R20 .A,B·A that was posited was .23, and 12 = .1396. At a = .05, he found 
 power = .74. What N would be needed to get power up to .80? 
 a= .05 u = 6 power= .80 
 12 = .1396 s = 2 kv = 2 kx = 3 
@@ -2330,7 +2367,7 @@ these tests, and therefore power greater than .80 for the overall test. This
 presumes, of course, that neither the strength of the experimental effect nor 
 that of the verbal ability covariates has been overestimated. 
 10.4.3.2 BIPARTIAL ANALYSIS. In this form of analysis, the generic R2 v,x 
-is realized as R2 0.c,B·A• the partialling sets differing for the dependent and 
+is realized as R2 0 .c,B·A• the partialling sets differing for the dependent and 
 independent variables. See Section 10.3.3.2 for the circumstances that re
 quire this design and the setting of f2 for bipartial association. 
 Illustrative Example 
@@ -2384,7 +2421,8 @@ posited and a = .01, for the MMPI set, power was only .55. What N would
 be needed for this test to have power of .80? The specifications (see example 
 10.11 for the rationale) are: 
 a= .01 u = 20 
-f2 = .0260 s = 2 ky = 2 power= .80 
+f2 = .0260 s = 2 ky = 2 
+power= .80 
 kx = 10 
 Table 9.4.1 (for a = .01) gives from u = 20 for power = .80, at trial v = 
 120,). = 32.6, and at v = oo,). = 28.2. Equation (10.4.1) gives the implied v 
@@ -2400,7 +2438,7 @@ ambiguity of this result.
 Alternatively, it is quite possible that a much smaller set of MMPI vari-
 
 10.4 DETERMINING SAMPLE SIZE 527 
-abies, selected either a priori or by factor-or cluster-analytic reduction, may 
+abies, selected either a priori or by factor- or cluster-analytic reduction, may 
 be expected to account for all or nearly all of this multivariate relationship, 
 and so may have greater power. 
 10.27 The longitudinal study by the developmental psychologist in ex
@@ -2542,7 +2580,8 @@ planned sample size. They then ask with regard to the interaction test, what
 N would be necessary for power to be at the conventional .80 level? The 
 specifications for this test are: 
 a= .05 u = 12 
-12 = .1043 s = 2 ky = 2 power= .80 
+12 = .1043 s = 2 ky = 2 
+power= .80 
 kx = 6 
 The relevant A values from Table 9.4.2 (u = 12, power = .80) are 18.8 for v 
 = 120 and 17.8 for v = oo ). Applying the standard procedure and Equa

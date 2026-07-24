@@ -95,12 +95,12 @@ and (b) that thestandardofproofis a sample result that would occur less than
 defining the phenomenon under study as that for which the parameter value 
 for A is larger than that of B (i.e., one-tailed) and the probability of falsely 
 rejecting the null is set at .10 would be symbolized as a significance criterion of 
-a1 = .10. The combination of the probability and the sidedness of the test 
+a 1 = .10. The combination of the probability and the sidedness of the test 
 into a single entity, the significance criterion, is convenient l;>ecause this 
 combination defines in advance the "critkal region," i.e., the range of values 
 of the outcome which leads to rejection of the null hypothesis and, perforce, 
 the range of values which leads to its nonrejection. Thus, when an investi
-gator plans a statistical test at some given significance criterion, say a1 = .10, 
+gator plans a statistical test at some given significance criterion, say a 1 = .10, 
 he has effected a specific division of all the possible results of his study into 
 those which will lead him to conclude that the phenomenon exists (with 
 risk a no greater than .10 and a one-sided definition of the phenomenon) and 
@@ -171,7 +171,7 @@ be the case were he prepared to use the less stringent standard of a 10% risk
 of false rejection. 
 The practice of taking a very small ("the smaller the better") then 
 results in power values being relatively small. However, the complement of 
-the power (l -power), here symbolized as b, is also error, called Type II 
+the power (l - power), here symbolized as b, is also error, called Type II 
 or beta error, since it represents the "error" rate of failing to reject a false 
 null hypothesis. Thus it is seen that statistical inference can be viewed as 
 weighing, in a manner relevant to the substantive issues of an investigation, 
@@ -190,7 +190,7 @@ ception of the relative seriousness of Type I to Type II error (risk of false nu
 rejection to risk of false null acceptance) of bfa = .90/.001 = 900 to I, i.e., 
 he implicitly believes that mistakenly rejecting the null hypothesis under the 
 assumed conditions is 900 times more serious than mistakenly accepting it. 
-In another situation, with a = .05, power= .80, and hence b = I -.80 = .20, 
+In another situation, with a = .05, power= .80, and hence b = I - .80 = .20, 
 the relative seriousness of Type I to Type II error is bfa = .20/.05 = 4 to I; 
 thus mistaken rejection of the null hypothesis is considered four times as 
 serious as mistaken acceptance. 
@@ -208,12 +208,12 @@ equal for all practical purposes to a test at 2a2•
 
 6 1 THE CONCEPTS OF POWER ANALYSIS 
 Concretely, if an experiment is performed to detect a difference between 
-the means of populations A and 8, say mA and m8, in either direction at the 
+the means of populations A and 8, say mA and m 8 , in either direction at the 
 a2 = .05 significance criterion, under given conditions, the test will have a 
 certain power. If, instead, an anticipation of mA greater than m8 leads to a 
 test at a1 = .05, this test will have power approximately equal to a two-tailed 
 test with a2 = .10, hence greater power than the test at a2 = .05, provided that 
-in fact mA is greater than m8. If m8 is greater than mA> the test at a1 = .05 
+in fact mA is greater than m8 . If m8 is greater than mA> the test at a 1 = .05 
 has no power, since that conclusion is inadmissible. The temptation to perform 
 directional tests because of their greater power at the same a level should be 
 tempered by the realization that they preclude finding results opposite to those 
@@ -221,15 +221,15 @@ anticipated. There are occasional circumstances where the nature of the
 decision is such that the investigator does not need to know about effects in 
 the opposite direction. For example, he will take a certain course of action if 
 mA is greater than m8 and not otherwise. If otherwise, he does not need to 
-distinguish between their equality and m8 greater than mA-In such infrequent 
+distinguish between their equality and m8 greater than mA- In such infrequent 
 instances, one-tailed tests are appropriate (Cohen, 1965, pp. 106-111). 
 In the tables in this book, provision is made for tests at the .01, .05, and 
 . 10 significance levels. Where a statistical test may ordinarily be performed 
-either nondirectionally or directionally, both a2 and a1 tables are provided. 
+either nondirectionally or directionally, both a2 and a 1 tables are provided. 
 Since power for a1 = .05 is virtually identical with power for a2 = .10, a 
-single power table suffices. Similarly, tables for a1 = .01 provide values for 
+single power table suffices. Similarly, tables for a 1 = .01 provide values for 
 a2 = .02, and tables for a1 = .10 values for a2 = .20; also, tables for a2 = .01 
-provide values for a1 = .005, tables at a2 = .05 provide values for a1 = .025. 
+provide values for a1 = .005, tables at a 2 = .05 provide values for a1 = .025. 
 1.3 RELIABILITY OF SAMPLE RESULTS AND SAMPLE SIZE 
 The reliability (or precision) of a sample value is the closeness with 
 which it can be expected to approximate the relevant population value. It 
@@ -251,7 +251,7 @@ population variance of X, and n is the number of independent units in (i.e.,
 the size of) the sample. 
 Concretely, if a sample of n = 49 cases yields a variance estimate for IQ 
 of 196, then the standard error of the mean is given by 
-sEx= J5:-= J~6 = 2. 
+sEx= J5:- = J~6 = 2. 
 Thus, sample means based on 49 cases can be expected to have variability 
 as measured by their own standard deviation of 2 IQ units. Clearly the greater 
 the degree to which means of different samples vary among themselves, the 
@@ -319,7 +319,7 @@ a population parameter. For example, in a study to determine whether there
 is a sex difference in incidence of paranoid schizophrenia, the investigator 
 may draw a sample of patients bearing that diagnosis from the relevant popu
 lation and determine the proportion of males. The null hypothesis being tested 
-is that the population proportion of males is .50, a specific value. 3•4 Equiva
+is that the population proportion of males is .50, a specific value.3 •4 Equiva
 lently, we might say that the size of the "effect" of sex on the presence of 
 3 The assumption is made here that .50 is the proportion of males in the population 
 of interest. 
@@ -387,8 +387,8 @@ bearing a diagnosis of paranoid schizophrenia is 52%. and the effect is
 measured as a departure from the hypothesized 50%. the ES is 2%; if it is 
 60%, the ES is 10%, a larger ES. 
 2. If children of multiple births have a population mean IQ of 96, the 
-ES is 4 IQ units (or-4, depending on directionality of significance criterion); 
-if it is 92, the ES is 8 (or -8) IQ units, i.e., a larger ES. 
+ES is 4 IQ units (or- 4, depending on directionality of significance criterion); 
+if it is 92, the ES is 8 (or - 8) IQ units, i.e., a larger ES. 
 3. If the population product moment r between neurophysiological and 
 questionnaire measures of introversion-extroversion is .30, the ES is .30; if 
 th~ r is .60, so is the ES, a larger value and a larger departure from the null 
@@ -564,7 +564,7 @@ each, one of these parameters is determined as a function of the other three
 1.5.1 POWER AS A FUNCTION OF a, ES, AND n. The preceding material 
 has been largely oriented toward the type of analysis in which, given the 
 specification of a, ES, and n, power is determined. For example, an investi
-gator plans a test of the significance of a product moment r at a2 = .05 using 
+gator plans a test of the significance of a product moment r at a 2 = .05 using 
 n = 30 cases. The ES he wishes to detect is a population r of .40. Given these 
 specifications, he finds (by the methods of Section 3.3 in Chapter 3) that power 
 equals .61. He may then decide to change his specifications to increase power. 
@@ -622,7 +622,7 @@ an investigator whose anticipated ES is a population r of .30, who wishes
 power to be . 75, and who as an n of 50, which she cannot increase. These 
 specifications determine the significance criterion he must use, which can 
 be found (by rough interpolation between subtables in Table 3.4.1) to be 
-about a1 =·.os, or a2 = .15). 
+about a 1 =·.os, or a2 = .15). 
 This type of analysis is very uncommon, at least partly because of the 
 strength of the significance criterion convention, which makes investigators 
 loath to consider "large" values of a. We have seen that this frequently 
@@ -636,7 +636,7 @@ reader has become familiar with the tables, it can be accomplished for all
 16 THE CONCEPTS OF POWER ANALYSIS 
 the statistical tests discussed in this book by interpolation between subtables 
 of the sample size tables (B.4.A), or when more convenient, between power 
-tables (B.3.A), within the range provided for a, i.e., a2: .0 1-.20, and a1 : 
+tables (B.3.A), within the range provided for a, i.e., a2 : .0 1-.20, and a1 : 
 .005-.10. 
 In summary, four types of power analysis have been described. This book 
 is designed primarily to facilitate two of these, the solutions for power and 
@@ -659,7 +659,7 @@ that the population ES is literally zero, but rather that it is negligible, or
 trivial. This proposition may be validly asserted under certain circumstances. 
 Consider the following: for a given hypothesis test, one defines a numerical 
 value I (for iota) for the ES, where i is so small that it is appropriate in the 
-context to consider it negligible (trivial, inconsequential). Power (l -b) is 
+context to consider it negligible (trivial, inconsequential). Power (l - b) is 
 then set at a high value, so that b is relatively small. When, additionally, a is 
 specified, n can be found. Now, if the research is performed with this nand it 
 results in nonsignificance, it is proper to conclude that the population ES is 

@@ -33,16 +33,16 @@ of the density of the argument relative to the needed accuracy.
 
 544 12 COMPUTATIONAL PROCEDURES 
 12.2 t TEST FOR MEANS 
-12.2.1 POWER VALUES AND d0• The approximation given by Dixon and 
+12.2.1 POWER VALUES AND d0 • The approximation given by Dixon and 
 Massey (1957, p. 253) was used for computing the power values in Tables 
-2.3.1-2.3.6. Expressing it in terms of d, solving forz1_b, setting n1 = n2 = n 
-and df = 2 ( n -1), gives (using the present notation): 
+2.3.1-2.3.6. Expressing it in terms of d, solving forz 1_b, setting n1 = n2 = n 
+and df = 2 ( n - 1), gives (using the present notation): 
 (12.2.1) d(n -I)$ 
-zl-b = 2(n -I) + 1.2l(z1_8 -1.06) -z•-• 
-where z1-b =the percentile of the unit normal curve which gives power, 
-z1_a = the percentile of the unit normal curve for the significance 
-criterion-for one-tailed tests, a = a1, and for two-tailed 
-tests, a = a2/2, 
+zl-b = 2(n - I) + 1.2l(z 1 _ 8 - 1.06) - z•-• 
+where z1 -b =the percentile of the unit normal curve which gives power, 
+z1 _a = the percentile of the unit normal curve for the significance 
+criterion-for one-tailed tests, a = a 1, and for two-tailed 
+tests, a = a 2/2, 
 d =the standardized mean difference [formula (2.2.1)], and 
 n = the size of each sample. 
 This approximation was found to be quite accurate over the range of 
@@ -54,12 +54,12 @@ tencies reconciled with the latter, which is an exact procedure (see Section
 The de values of the table, i.e., the sampled value necessary for significance, 
 were found from the following relationship: 
 (12.2.2) 8 = d Ji = t,_. + tl-b• 
-where t1_8 and t1_b are percentile points for significance and power on the 
-t distribution for df = 2(n-I), and 8 (delta) is the noncentrality parameter 
+where t 1 _ 8 and t 1 _b are percentile points for significance and power on the 
+t distribution for df = 2(n- I), and 8 (delta) is the noncentrality parameter 
 for noncentral t. As throughout, a in the subscript is a1 or a2/2. Since the 
-de value occurs when power = .50, i.e., when t1_b = 0, then 
+de value occurs when power = .50, i.e., when t 1 _b = 0, then 
 (12.2.3) de= tl-aJ~. 
-The necessary t1 -a values were obtained from Owen (1962, Table 2.1 ). 
+The necessary t 1 -a values were obtained from Owen (1962, Table 2.1 ). 
 12.2.2 SAMPLE SIZE VALUES. Owen (1965) provides tables for the non
 centrality parameter of the t test, 8, as a function of degrees of freedom, a, 
 and b. With equal sample sizes, each of n cases, 
@@ -70,15 +70,16 @@ so that
 (12.2.5) 
 The df for trial in Owen's tables was estimated from the power tables, 
 and o was found and substituted in formula (12.2.5) together with the d value 
-for the column being computed in order to find n. When 2(n-l) did not 
-agree with the trial entry df, the table was reentered with new df = 2(n -1), 
+for the column being computed in order to find n. When 2(n- l) did not 
+agree with the trial entry df, the table was reentered with new df = 2(n - 1), 
 until agreement was found. 
 Owen's (1965) tables serve for all the a values in the subtables of Table 
 2.4.1 except a1 = .1 0, and for all the desired power values except .25, f, . 75, 
 and .85. Then entries for these cases were found by the following procedure; 
 Formula (12.2.1) was rewritten as 
-(12.2.6) z:,_. + z:,_b (n -l)j2n 
-=~--~~~~------~ d 2(n -1) + 1.21(z: 1_.-1.06) · 
+(12.2.6) z:,_. + z:,_b (n - l)j2n 
+=~--~~~~------~ 
+d 2(n - 1) + 1.21(z:1 _.- 1.06) · 
 The left-hand side was found for a given table entry, and the integral 
 value of n determined which made the right-hand side as nearly equal to it 
 as possible. 
@@ -86,11 +87,12 @@ as possible.
 12.3.1 POWER VALUES AND rc. The t test for the significance of r is 
 given by 
 rjdf 
-t = --;:=== Jt-r2 (12.3.1) 
-where r = the sample r and df = n -2. 
+t = --;:=== Jt- r 2 
+(12.3.1) 
+where r = the sample r and df = n - 2. 
 Solving formula (12.3.1) for r gives 
 (12.3.2) r=J-::::. 
-Criterion values for t at the requisite values for a and df = n -2 were 
+Criterion values for t at the requisite values for a and df = n - 2 were 
 found from Owen (1962, Table 2.1) and applied in (12.3.2), yielding the rc 
 necessary for significance at a for the given df. 
 To find the power values, two procedures were used. For n = 8 (I) 25, 
@@ -100,7 +102,7 @@ give the frequency distribution of sample r's for population r = .10 (.10)
 located in the appropriate column in David's tables and the probability
 
 546 12 COMPUTATIONAL PROCEDURES 
-integral (b, the Type II error rate) found by linear interpolation.1 The comple
+integral (b, the Type II error rate) found by linear interpolation. 1 The comple
 ment of this value is the value entered in the power tables of Chapter 3. 
 For n other than the above, power values were found by means of the 
 arctanh r function, after several other approximations were checked and 
@@ -109,12 +111,13 @@ transformation "has the remarkable property of approximating the normal
 distribution even for fairly small n" (1961, p. 209). An even better approxi
 mation, recommended by Pearson and Hartley (1954, p. 29) was used, as well 
 as their values for the transformation (Table 14): 
-(12.3.3) r 
+(12.3.3) 
+r 
 z' = arctanh r + 2(n _ 1) 
 This transformation was applied to both the ES = r P (yielding zp') and 
 r c (yielding zc'). Then, for each necessary table value, the percentile value for 
-the unit normal curve which gives power, z1_b, was found from 
-(12.3.4) Z1-b = (zp' -Zc')j n -3. 
+the unit normal curve which gives power, z1 _b, was found from 
+(12.3.4) Z 1-b = (zp' - Zc')j n - 3. 
 The resulting power values were found to agree with ± 1 unit as tabled 
 with those found from David (1938), as described above. 
 12.3.2 SAMPLE SIZE VALUES. Two procedures were used here. For n 
@@ -122,24 +125,25 @@ up to 40 (and where possible up to 60), the already computed power tables
 were used to find n for the given power value (i.e., inversely). Since most of 
 these values were obtained via the David (1938) exact distribution tables, 
 they were both more easily and more accurately determined than by transpo
-sition of (12.3.4) The other values were found by substituting z,_.l.../n -3 
+sition of (12.3.4) The other values were found by substituting z,_.l.../n - 3 
 for Zc' in formula (12.3.4), and solving for n: 
--(zt-b + Zt-•)2 3 n- + ' z, 
-p (12.3.5) 
-where z1_b and z1_8 are, as before, the percentile values of the unit normal 
+- (zt-b + Zt-•)2 3 n- + ' z, 
+p 
+(12.3.5) 
+where z1 _b and z1 _ 8 are, as before, the percentile values of the unit normal 
 distribution for desired power and the a significance criterion (i.e., a in the 
 subscript is a1 or a2/2). 
 12.4 DIFFERENCES BETWEEN CORRELATION COEFFICIENTS 
 12.4.1 POWER VALUES AND qc. The significance test of the difference 
 between r's is accomplished via the Fisher z transformation, i.e., z = arctanh 
-r, and the ES is q = z1 -z2. Since the sample q is approximately normally 
+r, and the ES is q = z 1 - z2 . Since the sample q is approximately normally 
 1 Except for n = 100, rp = .40, where an error in printing seems to have occurred in 
 which all values are displaced upward by one interval. For these values the arctanh 
 transformation procedure was used (see below).
 
 12.5 THE TEST THAT A PROPORTION IS .50 AND THE SIGN TEST 547 
 distributed, power is given by 
-(12.4.1) Jn-3 x'l-b = q -2--x,_., 
+(12.4.1) Jn-3 x'l-b = q -2-- x,_., 
 where x,_b and x,_. are, respectively, the normal curve percentiles for power 
 and significance criterion (a in the subscript is a1 or a2/2). (xis used in place 
 of z to denote the normal curve deviate in order to avoid confusion of the 
@@ -158,7 +162,7 @@ where n = the size of each sample yielding an r.
 the power values of Tables 5.3 were found from the Harvard tables of the 
 cumulative binomial probability distribution (1955). For each value of n 
 of our standard set, the appropriate Harvard table for P = .50 was entered, 
-and the value of v (where v > n-v) was found which came nearest to the 
+and the value of v (where v > n- v) was found which came nearest to the 
 given a value. Both v, the frequency needed for significance, and the" nearest" 
 (exact) value of a are given in Tables 5.3.1-5.3.6. Then, the distributions for 
 each of our standard values of P (=.50 ± g) were entered with v to deter
@@ -168,12 +172,13 @@ The Harvard tables are unusually comprehensive, giving distributions for
 62 values of P and 135 values of· n, but it happens that none are given 
 for n = 250, 350, and 450. For these values, power was found by means of 
 the normal approximation: 
-(12.5.1) nP-v + .5 
+(12.5.1) nP- v + .5 
 z,_b= JnP(l-P)'
 
 548 12 COMPUTATIONAL PROCEDURES 
-where the v necessary for significance at a ( = a1 or a2/2) is 
-n+z1_.Jn+1 v = --~:'--'----2 ' (12.5.2) 
+where the v necessary for significance at a ( = a1 or a 2/2) is 
+n+z 1 _.Jn+1 v = --~:'--'----
+2 ' (12.5.2) 
 rounding both v and power to the nearest value. 
 Formulas (12.5.1) and (12.5.2) can be used for nontabled values of n, 
 a, and g. For n > SO, they agree closely with the exact value given by the 
@@ -184,14 +189,14 @@ less than the value stated for the subtable (rather than nearest values). These
 n values are those obtained from the Harvard tables, which given= 1 (I) 50. 
 For n > SO, formula (12.5.2) was substituted in formula (12.5.1) and the lat
 ter solved for n, giving 
-(12.5.3) = [2z1_.JP(l- P) + z1_11]2 
-n 2P-1 ' 
+(12.5.3) = [2z1 _.JP(l-P) + z1 _ 11] 2 
+n 2P- 1 ' 
 rounding to the nearest value. Formula (12.5.3) may be used to determine 
 values of n for values of power, a, or g not given in Table 5.4.1. 
 12.6 DIFFERENCES BETWEEN PROPORTIONS 
 12.6.1 POWER VALUES AND he. The significance test of the difference 
 between proportions is accomplished through the use of the arcsin transfor-
-mation, i.e., 4> = 2 arcsin JP, and the ES is h = t/>1 -t/>2• Since the sample 
+mation, i.e., 4> = 2 arcsin JP, and the ES is h = t/>1 - t/>2 • Since the sample 
 h is approximately normally distributed, power is given by 
 (12.6.1) 
 the z value being the normal curve percentiles for power and a level (a is 
@@ -218,7 +223,7 @@ and it can readily be used to find power (Table I) and sample size (Table II)
 outside the limits of the tables provided in Chapter 7. 
 12.7.1 POWER VALUES. The relationship between A, the noncen
 trality parameter, and w, the ES index, is simply 
-(12.7.1) A= w2N, 
+(12.7.1) A= w2 N, 
 where N = the total sample size. 
 Table I of Haynam et a/. (1962) was used for a, u, and A as found from 
 (12.7.1), and power values were determined. Where interpolation for A was 
@@ -235,8 +240,8 @@ for any combination of the parameters.
 for theN tables {Tables 7.4.1-7.4.15). The requisite a, u, and desired power 
 were found and A was determined. Since transposing formula (12. 7.1 ), 
 A (12.7.2) N = 2• w 
-the tabulated A was divided by the requisite w2, and the resulting N found to 
-the nearest integer. Due to the reciprocal relationship between N and w2, 
+the tabulated A was divided by the requisite w2 , and the resulting N found to 
+the nearest integer. Due to the reciprocal relationship between N and w2 , 
 formula (7.4.1) quite accurately gives N for nontabulated w, making un
 necessary either interpolation for w in Tables 7.4, or reference to Haynam 
 eta/. (1962) for the a, u, and power entries provided by Tables 7.4.
@@ -247,26 +252,29 @@ eta/. (1962) for the a, u, and power entries provided by Tables 7.4.
 cance, Fe, were based on the (central) F table provided by Owen (1962) in 
 his Table 4.1. It contains as argument all the numerator df ( = u) needed for 
 our Tables 8.3. For v (denominator df), which for these tables is (u + 1) 
-(n-1), Owen gives as argument I (I), 30, 40, 48, 60, 80, 120, oo. Interpolation 
+(n- 1), Owen gives as argument I (I), 30, 40, 48, 60, 80, 120, oo. Interpolation 
 between these values was linear in the reciprocal of the required values. 
 The basic procedure used for computing the tabled power values was 
 Laubscher's square root normal approximation of noncentral F (1960, 
 Formula 6). In the present notation, this is 
-(12.8.1) J2(u + ,\)-_u_+_2_,\-J(2v-I) _uF_c u+,\ v 
+(12.8.1) 
+J 2(u + ,\)- _u_+_2_,\-J(2v- I) _uF_c 
+u+,\ v 
 z1-b = -----J;=,==~..---ufc + u + 2,\ 
 v U+A 
 where the noncentrality parameter is 
-(12.8.2) ,\ = f2n(u + 1), 
+(12.8.2) ,\ = f 2 n(u + 1), 
 and the denominator df is 
-(12.8.3) v = (u + 1)(n-1). 
-The unit normal percentile value for power, z1_b, gave excellent agree
+(12.8.3) v = (u + 1)(n- 1). 
+The unit normal percentile value for power, z 1 _b, gave excellent agree
 ment with exact value determinations given in the literature (e.g., Laubscher, 
 1960; Lehmer, 1944; Tang, 1938) and computed from tables supplied by the 
 National Bureau of Standards (NBS tables, see Section 12.8.2) except when 
 n and f are small. Therefore, Laubscher's cube root normal approximation 
 of noncentral F (1960, Formula 7) was also determined for all power values: 
-1-2(u + 2,\)-(t-~)( uFc )1/3 
-9(u + ,\)2 9v u + ,\ (12.8.4) zt-b = [(2.) (~)2/3 + 2(u + 2,\)J 112 · 
+1- 2(u + 2,\)- (t-~)( uFc )1/3 
+9(u + ,\)2 9v u + ,\ (12.8.4) 
+zt-b = [(2.) (~)2/3 + 2(u + 2,\)J 112 · 
 9v u+,\ 9(u+,\) 2 
 The cube root formula was used as a check and provided most of the 
 power values for n, f small except for smoothing and reconciliation at avail
@@ -291,9 +299,9 @@ Bureau of Standards," Tables of Power Points of Analysis of Variance Tests"
 and power = . 70, .80. 
 In both sources, the necessary u values are tabled, and interpolation for v 
 was linear in the reciprocal. 
-12.9 MULTIPLE REGRESSION AND CORRELATION ANALYSIS 3 
+12.9 MULTIPLE REGRESSION AND CORRELATION ANALYSIS3 
 12.9.1 POWERASAFuNCTIONOFA, U, V,ANDa. Thenoncentralitypara
-meter, >..,absorbs the information of the ES, f2, and the numerator (u) and 
+meter, >..,absorbs the information of the ES, f2 , and the numerator (u) and 
 denominator (v) degrees offreedom in Equation (9.3.1): >.. = t2 (u + v + 1). 
 Power is an increasing monotonic function of the distribution parameters >.., 
 v, and a, and a decreasing monotonic function of u. Because power does not 
@@ -316,7 +324,7 @@ clude the u parameter and have a denser argument for }., they provide many more 
 therefore are more accurate.
 
 552 12 COMPUTATIONAL PROCEDURES 
-Tiku (1967) tables b ( = 1 -power) as a function of the q, of Equation 
+Tiku (1967) tables b ( = 1 - power) as a function of the q, of Equation 
 (12.8.5), which was readily converted to 
 (12.9.1) A = q, ..j(u + 1). 
 Lagrangian 3-point interpolation was used for </>. Tiku provides tables for u 
@@ -666,7 +674,8 @@ with samples of equal size and, 356-359,
 with samples of unequal size and, 356, 
 359-364,393-396 
 F tests of variance proportions and, 
-426-427,432-433 multiple regression/correlation approach 
+426-427,432-433 
+multiple regression/correlation approach 
 to,426-427,432-433,457 
 ANCOV A, see Analysis of covariance 
 (ANCOVA) 
@@ -747,7 +756,8 @@ Cohen, J ., xi, xii, xiii, xiv, xvii, xviii, xix,
 494,496,497,500,507,517,519,521, 
 523,532,537,540,542,551n, 552, 
 553, 554, 555, 557, 558 
-Cohen, P., xiv, xvii, 23, 75, 78, 109, 282, INDEX 
+Cohen, P., xiv, xvii, 23, 75, 78, 109, 282, 
+INDEX 
 407,408,411,413,424-426,429,432, 
 433,435,437,438,440,443,444,456, 
 460,467,468,470,473,477,487,488, 
@@ -848,7 +858,8 @@ negligible, 16
 as percent nonoverlap, 21-27,66 
 power analysis and, 531-535 
 power and, 10-11,14-15 
-power as a function of, 27-38, 83-95, 561 
+power as a function of, 27-38, 83-95, 
+561 
 116-129,150-163,185-198,227-248, 
 289-356,414-424 
 "pure" measures of, 532 
@@ -951,7 +962,8 @@ analysis of covariance and, 429,
 analysis of variance and, 426-427, 
 432-433 
 curvilinear regression and, 425, 431, 
-443-444 INDEX 
+443-444 
+INDEX 
 factorial design and, 440-442 
 illustrative examples and, 424-444 
 sample size from )1. tables for, 444-465 
@@ -1050,12 +1062,14 @@ Lehmer, E., 550,551,556
 Leone,F.C.,549,55l,552,556 
 Lev, J., 268,558 
 Levenson, R. L., xii, 556 
-Levin, J. R., 537, 556 Lynn, R. L., 536, 554 
+Levin, J. R., 537, 556 
+Lynn, R. L., 536, 554 
 LoVerde, M.A., 100,557 
 MacKinnon, W.J., 146,556 
 McGaw, 8., xii, 555 
 McNeil, J. T., 407,557 
-McNeil, K. A., 407, 557 563 
+McNeil, K. A., 407, 557 
+563 
 Mahalanobis, P. C., 490, 522, 556 
 MANCOV A, see Multivariate analysis of 
 covariance (MANCOV A) 
@@ -1150,7 +1164,8 @@ Power
 basis of .80 convention for, 53-56 
 computation of tables for, 543-552 
 desired, 14, 53, 77 
-sample size tables and, 53-56, 99, 100, INDEX 
+sample size tables and, 53-56, 99, 100, 
+INDEX 
 133,135-136,169-170,204,206,268, 
 390, 444-445 
 effect size and, 1 0-ll 
@@ -1253,7 +1268,8 @@ between proportions and, 204-209
 F tests on means and, 380-403 
 product moment correlation and, 99-105 
 sign test and, 166-175 
-t test for means and, 52-71 Sawyer, A. G., xii, xiii, 558 
+t test for means and, 52-71 
+Sawyer, A. G., xii, xiii, 558 
 SC, see Set correlation (SC) 
 Scheffe, H., 20, 43, 71,274,558 
 Schmidt, F. L., xii, 100,556, 558 
@@ -1267,7 +1283,8 @@ semipartial, 469,480, 516
 whole, 469,480,482-493, 515-523 
 determining power in, 482-514 
 analysis of partial variance and 
-covariance and, 493-500 565 
+covariance and, 493-500 
+565 
 factorial design multivariate analysis of 
 covariance and, 511-514 
 factorial design multivariate analysis of 
@@ -1357,8 +1374,10 @@ Toft, C. A., xiii, 558
 Tolman, R. M., xi, 557 
 t test for a correlation coefficient, 76 
 ttest for means, 19-74,75 
-computation procedures for power and sample size for, 543-545 
-effect size index for, 22-27 INDEX 
+computation procedures for power and 
+sample size for, 543-545 
+effect size index for, 22-27 
+INDEX 
 relationship to correlation and propor
 tion of variance, 23-24 
 size of values and, 24-27 
@@ -1412,7 +1431,8 @@ quantitative with quantitative, 482-487,
 515-519 
 Wilks, S. S., 470,471,473,477, 523, 528, 
 558 
-Wilks' L (lambda), 470, 523, 528 567 
+Wilks' L (lambda), 470, 523, 528 
+567 
 Williams, R. H., 537,558 
 Winer, B. J., 273,364,367,370,379,558 
 Wooley, T. W., xi, xii, 558 

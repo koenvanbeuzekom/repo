@@ -1,6 +1,13 @@
-import PyPDF2
+"""Extraheer Cohen's 'Statistical Power Analysis for the Behavioral
+Sciences' uit raw/Books/CohenPower.pdf en splits per hoofdstuk naar
+Markdown-notes in wiki/sources/cohen-power/, inclusief een index-README.
+"""
+
 import re
 import os
+import sys
+
+from pdf_helpers import open_pdf, clean_text
 
 PDF_PATH = "raw/Books/CohenPower.pdf"
 OUT_DIR = "wiki/sources/cohen-power"
@@ -20,16 +27,12 @@ CHAPTERS = [
     (12, "Computational Procedures"),
 ]
 
-def clean_text(text):
-    # Fix soft hyphens and common OCR artifacts
-    text = text.replace("\xad", "")
-    text = text.replace("’", "'").replace("‘", "'")
-    text = text.replace("“", '"').replace("”", '"')
-    # Remove excessive blank lines
-    text = re.sub(r'\n{3,}', '\n\n', text)
-    return text.strip()
-
 def is_chapter_start(text, chapter_num):
+    """Bepaal of de opgeschoonde paginatekst het begin van chapter_num is.
+
+    Elk hoofdstuk heeft eigen OCR-eigenaardigheden (zie inline commentaar
+    per geval), dus dit is geen generieke regex maar per hoofdstuk maatwerk.
+    """
     # Only match within the first 100 chars of the page.
     # Each chapter has OCR quirks handled individually.
     head = text[:100]
@@ -48,13 +51,23 @@ def is_chapter_start(text, chapter_num):
     return bool(re.match(rf'CHAPTER\s+{chapter_num}\b', text))
 
 def extract_all_pages(reader):
+    """Extraheer en schoon de tekst van elke pagina in de PDF op.
+
+    Geeft een lijst van (pagina_index, opgeschoonde_tekst) terug, in
+    volgorde en zonder pagina's over te slaan (ook lege pagina's blijven
+    staan, nodig om hoofdstukgrenzen correct te kunnen matchen).
+    """
     pages = []
     for i, page in enumerate(reader.pages):
         text = page.extract_text() or ""
-        pages.append((i, clean_text(text)))
+        pages.append((i, clean_text(text, normalize_quotes=True)))
     return pages
 
 def split_into_chapters(pages):
+    """Zoek voor elk hoofdstuk in CHAPTERS de eerste pagina-index waar het begint.
+
+    Geeft een dict {hoofdstuknummer: start_page_index} terug.
+    """
     chapter_boundaries = {}  # chapter_num -> start_page_index
 
     for i, (page_num, text) in enumerate(pages):
@@ -66,6 +79,11 @@ def split_into_chapters(pages):
     return chapter_boundaries
 
 def build_chapter_content(pages, boundaries):
+    """Voeg de paginateksten per hoofdstuk samen tot doorlopende content.
+
+    Elk hoofdstuk loopt van zijn eigen start_idx tot de start_idx van het
+    volgende hoofdstuk (of het einde van de PDF voor het laatste hoofdstuk).
+    """
     sorted_chapters = sorted(boundaries.items())
     chapter_texts = {}
 
@@ -81,12 +99,17 @@ def build_chapter_content(pages, boundaries):
     return chapter_texts
 
 def slugify(title):
+    """Zet een hoofdstuktitel om naar een bestandsnaam-vriendelijke slug."""
     title = title.lower()
     title = re.sub(r'[^a-z0-9\s]', '', title)
     title = re.sub(r'\s+', '-', title.strip())
     return title
 
 def write_chapter_note(out_dir, ch_num, title, content):
+    """Schrijf een hoofdstuk weg als Markdown-note met frontmatter.
+
+    Geeft de bestandsnaam terug (relatief aan out_dir).
+    """
     slug = slugify(title)
     filename = f"ch{ch_num:02d}-{slug}.md"
     filepath = os.path.join(out_dir, filename)
@@ -108,6 +131,7 @@ tags: [cohen, power-analysis, statistics]
     return filename
 
 def write_index_note(out_dir, chapters_written):
+    """Schrijf een README.md met een overzicht (index) van alle hoofdstukken."""
     filepath = os.path.join(out_dir, "README.md")
     lines = [
         "---",
@@ -141,13 +165,19 @@ def write_index_note(out_dir, chapters_written):
         f.write("\n".join(lines))
 
 def main():
+    """Lees de Cohen-PDF, splits op hoofdstuk en schrijf Markdown-notes weg
+    naar OUT_DIR (inclusief een index-README)."""
     os.makedirs(OUT_DIR, exist_ok=True)
 
     print(f"Reading {PDF_PATH}...")
-    with open(PDF_PATH, "rb") as f:
-        reader = PyPDF2.PdfReader(f)
-        print(f"Total pages: {len(reader.pages)}")
-        pages = extract_all_pages(reader)
+    try:
+        reader = open_pdf(PDF_PATH)
+    except FileNotFoundError as e:
+        print(f"FOUT: {e}")
+        sys.exit(1)
+
+    print(f"Total pages: {len(reader.pages)}")
+    pages = extract_all_pages(reader)
 
     print("\nDetecting chapter boundaries...")
     boundaries = split_into_chapters(pages)

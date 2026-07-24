@@ -11,7 +11,8 @@ tags: [cohen, power-analysis, statistics]
 CHAPTER 
 Multiple Regression and 
 Correlation Analysis 
-9.1 INTRODUCTION AND USE 9 
+9.1 INTRODUCTION AND USE 
+9 
 During the past decade, under the impetus of the computer revolution 
 and increasing sophistication in statistics and research design among be
 havioral scientists, multiple regression and correlation analysis (MRC) has 
@@ -41,7 +42,7 @@ may be correlated with each other or uncorrelated (as in the factorial designs
 discussed in the preceding chapter), naturally occurring properties like sex or 
 religion or IQ or, alternatively, experimentally manipulated "treatments." 
 In short, virtually any information may be represented as a research factor and 
-its relationship to (or effect on) Y studied by MRC.1 
+its relationship to (or effect on) Y studied by MRC. 1 
 The details of the methods of representation and study of research factors 
 in general MRC are obviously beyond the scope of this chapter. The reader 
 is referred to Cohen & Cohen (1983), which provides a comprehensive expo
@@ -82,9 +83,10 @@ As written, (9.1.1) contains in both numerator and denominator a pro
 portion of Y variance divided by its df, hence a normalized mean square. Thus, 
 as in the analysis of variance, F is a ratio of mean squares, each based on a 
 given number of df. We shall shortly see that the PVs are functions of squared 
-multiple correlations (R2s). 
+multiple correlations (R2 s). 
 It is useful to rewrite equation (9.1.1) as 
-(9.1.2) PVs v f=-XpyE U (df = u, v). 
+(9.1.2) PVs v f=-XpyE U 
+(df = u, v). 
 The left-hand term is a measure of effect size (ES) in the sample, the propor
 tion of Y variance accounted for by the source in question relative to the 
 proportion of error, a signal-to-noise ratio. The right-hand term carries infor
@@ -96,20 +98,20 @@ involved.
 Dependent on how the source and error are defined, the formulas for F 
 given above are variously specialized, and, in parallel, so are their respective 
 power-analytic procedures. Three cases may be distinguished: 
-Case 0. A set B, made up of u variables, is related to Y, and R~.8 is 
-determined; its complement, 1 -Ri.8, is the error variance proportion. The 
-null hypothesis is that the population value of R~.8 is zero. 
+Case 0. A set B, made up of u variables, is related to Y, and R~. 8 is 
+determined; its complement, 1 - Ri.8 , is the error variance proportion. The 
+null hypothesis is that the population value of R~. 8 is zero. 
 Case 1. The proportion of Y variance accounted for by a set B, over and 
 above what is accounted for by another set A, is determined. This quantity is 
 given by R?.A,a- Ri.A· The source ofYvariance under test may be repre
 sented as B · A, i.e., set B from which set A has been partialled, or, the 
 unique contribution of set B in accounting for Y variance. The null hypothesis 
 is that B · A accounts for no Y variance in the population. In Case I, the 
-error variance proportion is 1 -R?. A, a· 
+error variance proportion is 1 - R?. A, a· 
 Case 2. As in Case 1, the source of variance under test is B · A, its sample 
-value is R?.A,B -Ri·A• and the null hypothesis holds that the latter value is 
+value is R?.A,B - Ri·A• and the null hypothesis holds that the latter value is 
 zero in the population. In Case 2, however, there are yet other variables (set C) 
-employed in the definition of the error term, which is now 1 -R~·A,a,c· It 
+employed in the definition of the error term, which is now 1 - R~·A,a,c· It 
 will be shown that this is the most general case-Cases 0 and 1 (and others) 
 may be derived from it as special cases.
 
@@ -118,7 +120,7 @@ may be derived from it as special cases.
 Since the same F sampling distribution is used here as in the analysis of 
 variance, the same ES index, f, is employed. However, since the MRC system 
 proceeds more naturally with PVs, i.e., squared correlation values, it is more 
-convenient to work directly with f2 rather than f. We emphasize, however, 
+convenient to work directly with f 2 rather than f. We emphasize, however, 
 that the index is fundamentally the same, and that the properties and relation
 ships described for fin the context of Chapter 8, e.g., as a standard deviation 
 of standardized means, continue to hold here. 
@@ -131,56 +133,60 @@ a population signal-to-noise ratio. For each of the Cases 0, l, and 2, the
 source/error population variances are differently operationalized, as they are 
 in the F tests, but they have the same conceptual meaning. 
 In the simple Case 0 applications, with the source of Y variance of interest 
-defined as set B, only a single population parameter is involved: PV 5 is R?. 8, 
-PVE is I -R? .•. so 
-(9.2.2) f2-R?.a 
-- 2 I-Ry.8 
+defined as set B, only a single population parameter is involved: PV 5 is R?. 8 , 
+PVE is I - R? .•. so 
+(9.2.2) f 2- R?.a 
+- 2 I- Ry. 8 
 Thus, if the alternate hypothesis for a set B comprised of u variables is that 
 R~ .• = .20, then the ES employed in power and sample size analyses is 
-.20/(1 -.20) = .25. 
+.20/(1 - .20) = .25. 
 In Case l applications, it is the partialled B · A that is the source of in
-terest, so the PV 5 is R?.A,a -R?.A· Since the proportion R~·A,B of the Y 
+terest, so the PV 5 is R?.A,a - R?.A· Since the proportion R~·A,B of the Y 
 variance in the population has been accounted for by sets A and B, PV E = 
-I -R~·A,a (Model I error; see Cohen & Cohen, 1983, pp. 155 -158); thus, 
+I - R~·A,a (Model I error; see Cohen & Cohen, 1983, pp. 155 -158); thus, 
 (9 .2.1) specializes to 
-(9.2.3) f2-R?.A,B- R?.A 
-- 2 I-Ry.A,B 
-Note that two population R2s must be posited to determine f2 (but see the 
+(9.2.3) f 2- R?.A,B- R?.A 
+- 2 
+I- Ry.A,B 
+Note that two population R2s must be posited to determine f 2 (but see the 
 next section.) If it is assumed that set A accounts for .30 ( = R?.A) of the Y 
 variance, and that sets A and B account together for .45 ( = R?.A,a) of the 
 Y variance, then B ·A (orB uniquely) accounts for .15 ( = R?.A,B- R?.A) of 
-theY variance; .55 ( = l -R?.A,a) is the Case 1 error variance proportion, 
-and f2 = .I5/.55 = .2727.
+theY variance; .55 ( = l - R?.A,a) is the Case 1 error variance proportion, 
+and f 2 = .I5/.55 = .2727.
 
-9.2 THE EFFECT SIZE INDEX: f2 411 
+9.2 THE EFFECT SIZE INDEX: f 2 411 
 Finally, in Case 2 applications, the same B · A source of Y variance is 
-under scrutiny, so PV s is again R~. A,a -R~. A· But the "noise" is further 
-reduced by the other variables, comprising a set C, so PVE = I -R~·A,a,c 
+under scrutiny, so PV s is again R~. A,a - R~. A· But the "noise" is further 
+reduced by the other variables, comprising a set C, so PVE = I - R~·A,a,c 
 (Model II error, Cohen & Cohen, 1983, pp. 158-160). With the PVs thus 
 specified, formula (9.2.1) becomes 
 f2 = R~·A,.- R~.A 
-R2 • I -Y·A,B,C (9.2.4) 
+R2 • 
+I - Y·A,B,C 
+(9.2.4) 
 Here, three population parameter R2 values must be posited (or, at least the 
 difference between two for the numerator and a third for the denominator) 
-in order to determine f2. Thus, if as before, set B accounts uniquely (relative 
-to set A) for .15 (= R~·A,a- R~.A = .45-.30) of theY variance, and 
-R?.A.a,c = .60, then the Model II error is 1 -R~·A,a,c = .40, and f2 = 
+in order to determine f 2 . Thus, if as before, set B accounts uniquely (relative 
+to set A) for .15 (= R~·A,a- R~.A = .45- .30) of theY variance, and 
+R?.A.a,c = .60, then the Model II error is 1 - R~·A,a,c = .40, and f 2 = 
 .15/.40 = .3750. Note that for the same proportion of Y variance accounted 
-for by B · A, f2 in Case 2 cannot be smaller than in Case 1 and will generally 
+for by B · A, f 2 in Case 2 cannot be smaller than in Case 1 and will generally 
 be larger. This is because R?.A.a,c is generally larger than R?.A,B• and in any 
 case cannot be smaller. 
-9.2.1 f2, R2, SEMIPARTIAL AND PARTIAL R2, AND rt We have seen 
-above that f2 for a set B is, in general, a function of R2 values and that in 
-Case 0 it is simply R?.a/(1 -R~.8). If this; relationship is inverted, one can 
+9.2.1 f 2 , R2 , SEMIPARTIAL AND PARTIAL R2 , AND rt We have seen 
+above that f 2 for a set B is, in general, a function of R2 values and that in 
+Case 0 it is simply R?.a/(1 - R~. 8 ). If this; relationship is inverted, one can 
 determine what value of R~. 8 is implied by any given value off 2 in Case 0: 
-(9.2.5) f2 
+(9.2.5) 
+f2 
 R?.a = 1 + f2. 
 If this relationship seems familiar, it is because the right-hand expression is 
-identically what was given in the formula for 7]2 in Chapter 8 (8.2.19). As was 
+identically what was given in the formula for 7] 2 in Chapter 8 (8.2.19). As was 
 briefly noted there, when group membership (a nominal scale) is rendered as 
-a set of IVs (set B here), the proportion of Y variance it accounts for is R~. 8. 
+a set of IVs (set B here), the proportion of Y variance it accounts for is R~. 8 . 
 Thus, as an example of the generality of the MRC system, we see that the 7]2 
-of the one-way analysis of variance is a special case of R2. 
+of the one-way analysis of variance is a special case of R2 . 
 But set B need not, of course, represent group membership. It may carry 
 any kind of information (e.g., linear and nonlinear aspects of quantitative 
 research factors), and R?.a is interpreted as the PV in Y for which it accounts 
@@ -189,20 +195,21 @@ In Cases I and 2, the PV5 is R?.A,a- R?·A• the proportion of Y variance
 accounted for by B ·A. So conceived, it may be symbolized as R?·<B·A>• a 
 squared multiple semiportial (or part) correlation. Thus, as above, if R?.A = 
 .30 and R?.A,a = .45, then the increment due to Bover A is R~·A,B- R~.A = 
-.15 = R?. < 8. A)· The notation and conception are analogous to those for 
+.15 = R?. < 8 . A)· The notation and conception are analogous to those for 
 single variables; as the subscripts indicate, it relates Y to B · A. It is a semi
 partial R2 because A is partialled from B, but not from Y. When A is par-
 
 412. 9 f TESTS OF VARIANCE PROPORTIONS 
 tialled from both B and Y, the resulting coefficient is a squared multiple 
-partial correlation, symbolized as R?8.A, whose formula is 
-R2 -R?.A,8- R?.A-R?·(8·A) 
-Y8. A -I R2 -I R2 . -Y·A -Y·A (9.2.6) 
+partial correlation, symbolized as R?8 .A, whose formula is 
+R2 - R?.A,8- R?.A- R?·(8·A) 
+Y8. A - I R2 - I R2 . - Y·A - Y·A 
+(9.2.6) 
 Instead of expressing the Y variance due to B · A as a proportion of the total 
-Y variance, as does the semipartial R2, the partial R2 expresses it as a propor
+Y variance, as does the semipartial R2 , the partial R2 expresses it as a propor
 tion of that part of the total Y variance not accounted for by set A, i.e., of 
-1-R?.A· Thus, with R?.A.8-R?.A = .45-.30 = .15 = R?.<8·A)• R?8.A = 
-.15/(1 -.30) = .2143. Another and perhaps most useful conception of R?8.A 
+1- R?.A· Thus, with R?.A.8 - R?.A = .45- .30 = .15 = R?.<8·A)• R?8.A = 
+.15/(1 - .30) = .2143. Another and perhaps most useful conception of R?8 .A 
 is that it is the proportion of Y variance accounted for by set B (on the 
 average) in subsets of the cases in the population having the same scores on 
 the variables in set A; therefore, it is R?. 8 when set A is" held constant," or 
@@ -210,51 +217,52 @@ the variables in set A; therefore, it is R?. 8 when set A is" held constant," or
 relation follows, for sets, the same interpretation as for partial correlations 
 for single variables. 
 In Case I circumstances, when an investigator can express his alternate 
-hypothesis in terms of a value for R?8. A, that is the only parameter necessary 
-to determine f2. Some simple algebraic manipulation demonstrates that the 
-Case I f2 can be written as 
-(9.2.7) f2 _ R?8·A -I-R? •.• 
-i.e., exactly as for Case 0, but substituting the R?8.A for R?.8. For the 
-R?8.A = .2143 exemplified above, (9.2.7) gives .2143/(1 -.2143) = .2727, the 
-same f2 as was found from (9.2.3). 
-If (9.2.7) is inverted, one ·obtains the partial R2 implied by f2 in a Case I 
+hypothesis in terms of a value for R?8 . A, that is the only parameter necessary 
+to determine f 2 . Some simple algebraic manipulation demonstrates that the 
+Case I f 2 can be written as 
+(9.2.7) f2 _ R?8·A 
+-I- R? •.• 
+i.e., exactly as for Case 0, but substituting the R?8.A for R?. 8. For the 
+R?8 .A = .2143 exemplified above, (9.2.7) gives .2143/(1 - .2143) = .2727, the 
+same f 2 as was found from (9.2.3). 
+If (9.2.7) is inverted, one ·obtains the partial R2 implied by f 2 in a Case I 
 application, 
 f2 
 R?8. A = 1 + f 2 ' (9.2.8) 
 exactly the same expression as for R?. 8 in Case 0, formula (9.2.5). Note that 
-these relationships are the same as between f2 and partial7J 2 (Section 8.3.3), 
-thus demonstrating that partial 7]2 is merely a special case of partial R 2, just 
-as 7]2 is a special case of R2. 
-9.2.2 "SMALL," "MEDIUM," AND "LARGE" f2 VALUES. In MRC ap
+these relationships are the same as between f 2 and partial7J 2 (Section 8.3.3), 
+thus demonstrating that partial 7]2 is merely a special case of partial R 2 , just 
+as 7]2 is a special case of R2 . 
+9.2.2 "SMALL," "MEDIUM," AND "LARGE" f 2 VALUES. In MRC ap
 plications, the natural means of expressing alternate hypotheses is in terms of 
 proportions of variance in Y (the dependent variable) accounted for by the 
-source under study, i.e., as an R2, partial R2, or semipartial R2. These may 
+source under study, i.e., as an R2 , partial R2 , or semipartial R2 . These may 
 then be translated into f 2 values using the formulas of the preceding section. 
 Since, as we have seen throughout this book, PV constitutes a quasi-universal
 
-9.2 THE EFFECT SIZE INDEX: f2 413 
+9.2 THE EFFECT SIZE INDEX: f 2 413 
 and fairly readily understood measure of strength of relationship or effect 
 size when the dependent variable is an interval, ratio, or dichotomous scale, 
 the need to think in terms of f 2 is reduced, and with it, the need to rely on 
 conventional operational definitions of " small," " medium," and "large" 
-values for f2. We nevertheless offer such conventions for the frame of re
+values for f 2. We nevertheless offer such conventions for the frame of re
 ference that they provide, and for use in power surveys and other methodo
 logical investigations. We reiterate the caveat that they can represent only a 
 crude guide in as diverse a colleciton of areas as fall under the rubric of 
 behavioral science. 
-The values for f2 that follow are somewhat larger than strict equivalence 
+The values for f 2 that follow are somewhat larger than strict equivalence 
 with the operational definitions for the other tests in this book would dictate. 
 For example, when there is only 1 ( = u) independent variable, the F test for 
-R2 specializes to t2 of the t test for r, whose ES operational definitions are 
-respectively .10, .30, and .50 (Section 3.2.1), hence, for r2, .01, .09, and .25. 
-These in turn yield f2 values (for Case 0), respectively, of .01, .10, and .33 
-(from formula 9.2.2), each smaller than the respective f2 value given below. 
-The reason for somewhat higher standards for f2 for the operational defini
+R2 specializes to t 2 of the t test for r, whose ES operational definitions are 
+respectively .10, .30, and .50 (Section 3.2.1), hence, for r 2 , .01, .09, and .25. 
+These in turn yield f 2 values (for Case 0), respectively, of .01, .10, and .33 
+(from formula 9.2.2), each smaller than the respective f 2 value given below. 
+The reason for somewhat higher standards for f 2 for the operational defini
 tions in MRC is the expectation that the number of IVs in typical applications 
 will be several (if not many). It seems intuitively evident that, for example, 
-if f2 = .10 defines a "medium" r2 (= .09), it is reasonable for f2 = .15 to 
+if f 2 = .10 defines a "medium" r 2 (= .09), it is reasonable for f 2 = .15 to 
 define a" medium" R2 (or partial R2) of .15 when several IVs are involved. 
-SMALL EFFECT SIZE: f2 = .02. Translated into R2 (9.2.5) or partial R2 
+SMALL EFFECT SIZE: f 2 = .02. Translated into R2 (9.2.5) or partial R2 
 for Case I (9.1.8), this gives .02/(l + .02) = .0196. We thus define a small 
 effect as one that accounts for 2% of the Y variance (in contrast with l % for 
 r), and translate to an R = J.0196 = .14 (compared to .10 for r). This is a 
@@ -263,7 +271,7 @@ quently in practice represents the true order of magnitude of the effect being
 tested. The discussion under " Small Effect Size" in Section 3.2.1 is relevant 
 here: what may be a moderate theoretical ES may easily, in a "noisy" 
 research, be no larger than what is defined here as small. 
-MEDIUM EFFECT SIZE: f2 = .15. In PV terms, this amounts to an R2 or 
+MEDIUM EFFECT SIZE: f 2 = .15. In PV terms, this amounts to an R2 or 
 partial R2 of .15/(1 + .15) = .13, hence R or partial R = .36 (compared to 
 r = .30 for a medium ES). It may seem that 13% is a paltry amount of 
 variance to define as "medium" when a set made up of several variables is 
@@ -273,7 +281,7 @@ shrinkage of a sample R2 (Cohen & Cohen, 1983, pp. 105-107). In any case,
 if an investigator finds this criterion too small (or, for that matter, too large) 
 for an area in which he is experienced, he clearly has no need for conventions 
 -he should specify the R2 (or partial R2) appropriate to his substantive con
-tent and type ofF test, and determine the f2 from the relevant formula in the 
+tent and type ofF test, and determine the f 2 from the relevant formula in the 
 preceding material.
 
 414 9 MULTIPLE REGRESSION AND CORRELATION ANALYSIS 
@@ -328,9 +336,9 @@ where v falls between vL and Yu, the lower and upper values tabled in 9.3.1
 and 9.3.2, e.g., vL = 60, vu = 120. The power values Power Land Power u 
 are obtained for A at vL and at Vu by linear interpolation. Then, to obtain 
 power for the given v, substitute in 
-) 1/vL-1/v (9.3.2 Power = PowerL + 11 11 (Poweru -PowerL). VL-Vu 
+) 1/vL- 1/v (9.3.2 Power = PowerL + 11 11 (Poweru - PowerL). VL- Vu 
 Note that for Vu = oo, llvu = 0, so that for v > 120, the denominator 
-of (9.3.2) = 1/120 -0 = .0833. 
+of (9.3.2) = 1/120 - 0 = .0833. 
 As throughout this manual, the values in the table are power times 100, 
 the percent of significance tests performed on random samples (under the 
 conditions specified for a, u, v, and A) which will yield a value of F that re
@@ -338,14 +346,14 @@ sults in rejecting the null hypothesis. They are rounded to the nearest unit
 and are accurate to within one unit as tabled. 
 9.3.1 CASE 0: TEST OF R2• The simplest case is one in which a set B, 
 made up of a number (u) of independent variables, is correlated with a de
-pendent variable Y, and R;,.8, the PV of Y accounted for by the set B, is de
+pendent variable Y, and R;,.8 , the PV of Y accounted for by the set B, is de
 termined. The null hypothesis is simply that the population R2v.a is zero. 
 Specializing the general F test of formula (9 .1.2) for Case 0, PV s is the sam
-ple R;_.8, PVE = 1 -R;_.8, and N = u + v + 1. 
+ple R;_.8 , PVE = 1 - R;_.8 , and N = u + v + 1. 
 For the power analysis, only the alternate-hypothetical population R2v.a 
-is required, since f2 = R;,.8/(1 -R;..8), as given in (9.2.2). (Alternatively, a 
+is required, since f2 = R;,.8 /(1 - R;..8 ), as given in (9.2.2). (Alternatively, a 
 conventional f2 value may be used.) Thus, formula (9 .3 .1) becomes for Case 0 
-~ = R~.~ N n. I R X • -Y·B (9.3.3) 
+~ = R~.~ N n. I R X • - Y·B (9.3.3) 
 Since in the MRC system virtually any information can be represented as 
 a set of IVs, the MRC Case 0 test is a very general test which, in addition to 
 its conventional application with multiple quantitative IVs, subsumes a great 
@@ -354,7 +362,8 @@ variety of other test procedures as special cases. Some examples:
 k groups, so the one-way analysis of variance F test for equal (Chapter 8, 
 Case 0) or unequal (Chapter 8, Case 1) sample sizes are special cases. As
 
-Table 9.3.1 ~ .... 
+Table 9.3.1 ~ 
+.... 
 Power of the F Test as a Function of ~. u, and v 01 
 a= .01 
 >. 
@@ -362,35 +371,45 @@ u v 2 4 6 8 10 12 14 16 18 20 24 28 32 36 40
 1 20 10 23 37 51 63 73 80 86 90 94 97 99 
 60 12 26 42 57 69 79 86 91 94 96 99 * 
 120 12 27 44 58 71 80 87 92 95 97 99 ID 
-00 12 28 45 60 72 81 88 92 95 97 99 * 3: 
-2 20 06 15 26 37 48 58 67 75 81 86 93 96 98 99 * c: 
-t"" 60 08 18 30 45 57 68 76 83 88 92 97 99 99 * -1 - 120 08 19 33 47 59 70 78 85 90 93 97 99 * ., 
+00 12 28 45 60 72 81 88 92 95 97 99 * 
+3: 
+2 20 06 15 26 37 48 58 67 75 81 86 93 96 98 99 * c: t"" 
+60 08 18 30 45 57 68 76 83 88 92 97 99 99 * -1 
+-120 08 19 33 47 59 70 78 85 90 93 97 99 * ., 
 t"" 
 00 08 20 35 49 61 72 80 87 91 94 98 99 * trl 
 ~ 
-3 20 05 11 20 29 39 48 57 65 72 78 87 93 96 98 99 trl 0 
-60 06 14 25 37 49 60 69 77 83 88 94 97 99 * ~ trl 120 06 15 27 39 51 62 72 79 85 90 95 98 99 * Cll Cll 
+3 20 05 11 20 29 39 48 57 65 72 78 87 93 96 98 99 trl 
+0 
+60 06 14 25 37 49 60 69 77 83 88 94 97 99 * ~ 
+trl 
+120 06 15 27 39 51 62 72 79 85 90 95 98 99 * Cll Cll 
 00 07 16 29 42 54 65 74 82 87 91 96 98 * 0 z 
 4 20 04 09 16 23 32 41 49 57 64 71 81 89 93 96 98 > 
-60 05 12 21 31 42 53 62 71 78 83 91 96 98 99 * z 0 120 05 13 23 34 45 58 66 74 81 86 93 97 98 * 8 00 06 14 25 37 49 60 69 77 84 89 95 98 99 * ~ 
+60 05 12 21 31 42 53 62 71 78 83 91 96 98 99 * z 0 
+120 05 13 23 34 45 58 66 74 81 86 93 97 98 * 
+8 00 06 14 25 37 49 60 69 77 84 89 95 98 99 * ~ 
 5 20 03 07 13 20 27 35 43 50 58 64 76 84 90 93 96 ~ 
 60 04 10 18 28 37 48 57 66 73 79 88 94 97 98 99 E 120 04 11 20 30 41 51 61 70 77 83 91 95 98 99 * 0 
 00 05 12 22 33 44 55 65 74 80 86 93 97 99 99 * z 
 37 70 79 95 > 6 20 03 06 11 17 23 30 45 52 58 86 91 z 
 60 04 09 16 24 34 43 52 61 69 75 85 92 96 98 99 > t"" 
 120 04 10 17 27 37 47 57 66 73 79 89 94 97 99 * -< Cll 
-05 11 19 30 41 51 61 70 77 83 91 96 98 99 * - 00 Cll
+05 11 19 30 41 51 61 70 77 83 91 96 98 99 * -00 Cll
 
 7 20 03 05 09 15 20 26 33 40 46 53 65 74 82 88 92 ~ 60 04 08 14 22 30 39 48 57 64 71 82 90 94 97 99 IN 
 120 04 09 16 24 34 43 53 62 69 76 86 93 96 96 99 
-04 10 18 27 37 46 58 67 74 81 90 95 98 99 * ~ 
+04 10 18 27 37 46 58 67 74 81 90 95 98 99 * 
+~ 
 CD 0 
 8 20 02 05 08 13 18 23 29 36 42 48 60 70 78 84 89 ~ 
-60 03 07 13 20 27 36 44 53 61 67 79 87 93 96 98 )Ill 
+60 03 07 13 20 27 36 44 53 61 67 79 87 93 96 98 
+)Ill 
 120 03 08 14 22 31 40 49 58 66 73 84 91 95 98 99 ;;! 
 04 09 16 25 35 45 55 64 72 78 88 94 97 99 99 = CD r-' 
 ttl 
-9 20 02 04 07 11 16 21 26 32 38 44 55 65 74 81 86 Cll 
+9 20 02 04 07 11 16 21 26 32 38 44 55 65 74 81 86 
+Cll 
 60 03 06 11 18 25 33 41 49 57 64 76 85 91 95 97 
 120 03 07 13 20 29 37 46 55 63 70 81 89 94 97 98 
 CD 04 08 15 23 33 42 52 61 69 76 86 93 96 98 99 
@@ -409,7 +428,8 @@ CD 03 07 12 19 27 36 45 54 62 69 81 89 94 97 99
 13 20 02 04 06 08 11 14 18 22 26 31 40 50 59 67 74 
 60 02 05 08 13 18 25 32 39 46 52 65 76 84 89 93 
 120 02 05 10 15 22 29 37 45 53 60 72 82 89 93 96 
-CD 03 06 11 18 26 35 44 52 60 68 80 88 93 96 98 .. 
+CD 03 06 11 18 26 35 44 52 60 68 80 88 93 96 98 
+.. 
 (Continued) .... .....
 
 ... .... 
@@ -421,10 +441,12 @@ u v 2 4 6 8 10 12 14 16 18 20 24 28 32 36 40
 120 02 05 09 14 21 28 35 43 50 58 70 80 88 92 96 
 00 03 06 11 17 25 33 42 50 59 66 78 87 92 96 98 ID 
 15 20 02 03 05 07 09 12 15 19 23 27 35 44 52 60 67 :: 
-60 02 04 07 11 16 22 28 34 41 47 60 71 80 86 91 c:: r 120 02 05 09 13 19 26 33 41 48 55 68 78 86 90 95 -l 
+60 02 04 07 11 16 22 28 34 41 47 60 71 80 86 91 c:: r 
+120 02 05 09 13 19 26 33 41 48 55 68 78 86 90 95 -l 
 00 02 06 10 16 24 32 40 49 57 64 77 86 92 95 98 :a r ttl 
 18 20 02 03 04 06 08 10 13 15 18 22 29 36 44 51 59 ~ 
-60 02 04 06 10 14 18 23 29 35 41 53 64 74 81 87 ttl 0 
+60 02 04 06 10 14 18 23 29 35 41 53 64 74 81 87 ttl 
+0 
 120 02 04 07 11 17 22 29 36 43 49 62 73 82 88 93 ~ 
 00 02 05 09 14 21 28 36 44 52 59 72 82 89 94 96 Cl.l 
 Cl.l 
@@ -436,8 +458,8 @@ Cl.l
 0 
 24 20 02 03 04 05 06 07 09 11 13 15 20 26 32 38 44 ~ 
 ~ 
-60 02 03 05 07 10 14 17 22 26 31 42 52 62 71 78 ttl r 120 02 03 06 09 13 17 22 28 34 40 52 63 73 81 87 
-~ 00 02 04 07 12 17 23 29 37 44 51 64 75 84 90 94 0 
+60 02 03 05 07 10 14 17 22 26 31 42 52 62 71 78 ttl r 
+120 02 03 06 09 13 17 22 28 34 40 52 63 73 81 87 ~ 00 02 04 07 12 17 23 29 37 44 51 64 75 84 90 94 0 
 30 20 02 02 03 04 05 06 07 08 10 12 15 19 24 29 34 z 
 > 60 02 03 04 06 08 11 14 17 21 25 34 43 52 61 69 z 
 120 02 03 05 07 10 14 18 22 27 33 44 55 65 73 80 > r 
@@ -460,7 +482,8 @@ Cl.l
 60 01 02 02 02 02 03 03 04 
 120 01 02 02 02 03 04 04 05 
 00 01 02 03 04 05 06 08 10 
-*Power values here and to the right are > .995. 07 08 11 13 
+*Power values here and to the right are > .995. 
+07 08 11 13 
 15 18 24 32 
 20 24 33 41 
 31 37 49 60 
@@ -475,7 +498,8 @@ Cl.l
 03 03 03 04 
 04 05 06 08 
 06 07 09 12 
-12 15 20 27 16 20 
+12 15 20 27 
+16 20 
 39 47 
 52 61 
 71 79 
@@ -490,7 +514,8 @@ Cl.l
 04 05 
 09 11 
 15 18 
-35 43 23 
+35 43 
+23 
 55 
 70 
 86 
@@ -505,14 +530,19 @@ Cl.l
 06 
 13 
 22 
-51 \0 w 
-"C 0 
+51 
+\0 
+w 
+"C 
+0 
 ~ tn 
 :;1::1 
 ;! 
 t:l:l 
 t""' tn Cll 
-~ .... \0
+~ 
+.... 
+\0
 
 Table 9.3.2 
 ~ Power of the F Test as a Function of A, u, and v 
@@ -530,26 +560,36 @@ u v 2 4 6 8 10 12 14 16 18 20 24 28 32 36 40
 t"" 
 00 23 42 58 72 82 88 93 96 97 99 * m 
 :;1::1 
-3 20 17 30 44 56 67 75 82 87 91 94 97 99 * m 0 60 19 34 49 62 73 81 87 92 95 97 98 * :;1::1 
+3 20 17 30 44 56 67 75 82 87 91 94 97 99 * m 0 
+60 19 34 49 62 73 81 87 92 95 97 98 * :;1::1 
 120 19 35 50 64 75 83 89 93 95 97 99. * m 
 Cll Cll 
 00 19 36 52 65 76 84 90 93 96 98 99 * 0 
-4 20 15 26 38 49 60 69 76 83 87 91 95 98 z 99 * > 60 17 30 44 57 68 77 83 89 92 95 98 99 * z 0 120 17 31 46 58 70 78 85 90 93 96 98 99 * 8 00 17 32 47 60 72 80 87 91 94 96 99 * :;1::1 
-5 20 13 23 34 44 54 63 71 78 83 87 93 96 98 99 . :;1::1 m 
-60 15 27 40 52 63 72 80 86 90 93 97 99 * t"" 
-120 16 29 41 54 65 75 82 87 91 94 98 99 * ~ 0 00 16 29 43 56 68 77 84 89 93 95 98 99 * z 
+4 20 15 26 38 49 60 69 76 83 87 91 95 98 z 99 * > 60 17 30 44 57 68 77 83 89 92 95 98 99 * z 0 120 17 31 46 58 70 78 85 90 93 96 98 99 * 
+8 00 17 32 47 60 72 80 87 91 94 96 99 * :;1::1 
+5 20 13 23 34 44 54 63 71 78 83 87 93 96 98 99 . :;1::1 
+m 
+60 15 27 40 52 63 72 80 86 90 93 97 99 * 
+t"" 
+120 16 29 41 54 65 75 82 87 91 94 98 99 * ~ 
+0 00 16 29 43 56 68 77 84 89 93 95 98 99 * z 
 6 20 12 21 30 40 50 59 66 73 79 84 91 95 97 99 . > z 
-60 14 25 37 48 59 68 76 83 87 91 96 98 99 . > t"" 120 14 27 39 50 62 71 79 85 89 93 97 99 99 . -< Cll 
+60 14 25 37 48 59 68 76 83 87 91 96 98 99 . > t"" 
+120 14 27 39 50 62 71 79 85 89 93 97 99 99 . -< Cll 
 00 15 27 40 53 64 74 81 87 91 94 97 99 . -Cll
 
-7 20 11 19 28 37 46 54 62 69 75 80 88 93 96 98 99 ~ 60 17 24 35 45 56 65 73 80 85 89 94 97 99 99 . I.H 
+7 20 11 19 28 37 46 54 62 69 75 80 88 93 96 98 99 ~ 
+60 17 24 35 45 56 65 73 80 85 89 94 97 99 99 . I.H 
 120 13 25 37 47 59 68 76 82 87 91 96 98 99 . 
 '1:1 
 CD 14 25 38 50 61 71 79 85 89 93 97 99 99 . 0 
 8 20 10 18 26 34 42 50 58 65 71 76 85 91 94 97 98 ~ 
-:11:1 60 12 23 33 43 52 62 70 77 83 87 93 97 98 99 . '"'I 
+:11:1 
+60 12 23 33 43 52 62 70 77 83 87 93 97 98 99 . '"'I 
 120 12 24 35 45 55 65 73 80 85 89 95 98 99 . > til 
-CD 13 24 36 48 59 68 77 83 88 92 96 99 99 . t"" m til 9 20 10 17 24 32 39 47 54 61 68 73 82 88 93 96 97 
+CD 13 24 36 48 59 68 77 83 88 92 96 99 99 . t"" m 
+til 
+9 20 10 17 24 32 39 47 54 61 68 73 82 88 93 96 97 
 60 11 21 31 41 50 58 67 74 80 85 92 96 98 99 
 120 11 22 33 44 53 62 71 78 83 88 94 97 99 
 CD 13 23 34 45 56 66 74 81 86 90 95 98 99 
@@ -570,7 +610,8 @@ CD 11 20 30 40 50 60 69 76 82 87 93 97 98 99
 120 10 18 26 36 45 54 62 70 76 81 89 94 97 98 99 
 CD 11 19 29 40 50 59 67 75 81 85 92 96 98 99 
 ~ 
-(Continued) N 
+(Continued) 
+N 
 '""
 
 Table 9.3.2 (Continued) t w 
@@ -583,7 +624,7 @@ u v 2 4 6 8 10 12 14 16 18 20 24 28 32 36 40
 \C) 
 15 20 08 12 17 22 27 33 39 44 50 55 65 74 81 86 90 =:: 60 09 15 22 30 38 46 54 61 67 73 83 89 94 96 98 c: 
 120 10 16 24 33 42 51 59 66 73 78 87 92 96 98 99 ~ 
-10 18 27 37 47 56 64 72 78 83 91 95 97 99 99 - 00 ., 
+10 18 27 37 47 56 64 72 78 83 91 95 97 99 99 -00 ., 
 t"" 
 18 20 08 11 15 19 24 29 34 39 44 49 58 67 74 80 85 1:!1 ,., 
 60 09 14 20 27 34 41 48 55 62 68 78 85 91 94 97 1:!1 
@@ -592,21 +633,26 @@ t""
 Cl) 
 20 20 08 11 14 18 22 26 31 38 40 45 54 63 70 77 82 0 
 60 08 13 19 25 31 38 45 52 58 64 75 83 89 93 96 z > 120 09 14 21 28 36 43 51 58 65 71 81 88 93 96 98 z 
-09 16 24 32 41 50 58 65 72 78 87 92 96 98 99 1::1 00 8 24 20 07 10 13 16 19 23 27 31 35 39 47 55 62 69 75 ,., 
+09 16 24 32 41 50 58 65 72 78 87 92 96 98 99 1::1 00 
+8 24 20 07 10 13 16 19 23 27 31 35 39 47 55 62 69 75 ,., 
 60 08 12 17 22 28 34 40 46 52 58 69 78 84 89 93 ~ 
-120 08 13 19 25 32 39 46 53 60 66 76 84 90 94 96 ~ 00 09 15 21 29 37 46 54 61 68 74 83 90 94 97 98 0 
+120 08 13 19 25 32 39 46 53 60 66 76 84 90 94 96 
+~ 00 09 15 21 29 37 46 54 61 68 74 83 90 94 97 98 
+0 
 30 20 07 09 11 14 16 19 22 25 29 32 39 45 53 59 65 z 
 60 08 11 15 19 24 29 34 40 45 51 61 70 78 84 89 > 
-120 08 12 16 22 28 34 40 46 53 59 69 78 85 90 94 ~ 
-t"" 
-00 08 13 19 26 33 41 48 56 62 69 79 87 92 95 97 -< Cl) -Cl)
+120 08 12 16 22 28 34 40 46 53 59 69 78 85 90 94 ~ t"" 
+00 08 13 19 26 33 41 48 56 62 69 79 87 92 95 97 -< Cl) 
+-Cl)
 
 \0 
 iN 
-"1:1 0 
+"1:1 
+0 
 ~ 
 )Ill 
-~ 40 20 07 08 10 11 13 15 18 20 22 25 30 35 41 47 52 = t""' 60 07 10 12 16 19 23 27 32 36 41 50 59 67 74 80 ~ 120 07 10 14 18 23 28 33 38 44 49 60 69 77 83 88 
+~ 40 20 07 08 10 11 13 15 18 20 22 25 30 35 41 47 52 = t""' 
+60 07 10 12 16 19 23 27 32 36 41 50 59 67 74 80 ~ 120 07 10 14 18 23 28 33 38 44 49 60 69 77 83 88 
 00 08 12 17 22 29 35 42 49 55 61 72 81 87 92 95 
 48 20 07 08 09 10 12 14 15 17 19 21 25 30 35 39 44 
 60 07 09 11 14 17 20 24 28 31 35 44 52 59 67 73 
@@ -624,7 +670,7 @@ iN
 e
 
 424 9 MULTIPLE REGRESSION AND CORRELATION ANALYSIS 
-already noted, the 712 of Chapter 8 equals the R~.8 when group membership 
+already noted, the 712 of Chapter 8 equals the R~. 8 when group membership 
 has been coded as IVs, by any of several methods, to yield set B (Cohen & 
 Cohen, 1983, Chapter 5). The MRC approach will produce exactly the same 
 power-analytic results since it is not a different method, but rather a general
@@ -648,19 +694,20 @@ psychologist seeks to determine the efficacy of the prediction of sales success
 in a sample of 95 ( = N) applicants for sales positions using as IVs age, edu
 cation, amount of prior sales experience, and scores on a verbal aptitude test 
 and extraversion questionnaire. These 5 ( = u) variables comprise set B. 
-What is the power of the F test at a = .05 if the population R~.8 is .10? 
-When R~.a = .10, 12 = .10/(1 -.10) = .1111. For N =95 and u = 5, 
-the error df, v = (N - u -1 = 95 - 5 - 1 =) 89. Thus, from (9.3.1) or 
+What is the power of the F test at a = .05 if the population R~. 8 is .10? 
+When R~.a = .10, 12 = .10/(1 - .10) = .1111. For N =95 and u = 5, 
+the error df, v = (N - u - 1 = 95 - 5 - 1 =) 89. Thus, from (9.3.1) or 
 (9.3.3), A= .1111 X 95 = 10.6. 
 The specification summary thus is 
 a= .05, u = 5, v = 89, A= 10.6. 
 Entering Table 9.3.2 (for a = .05) at block u = 5 for v = 60, power at A = 
 10 is .62 and at). = 12 is . 72. Linear interpolation finds the power at v = 60 
-for). = 10.6 to be .66. Similarly, linear interpolation at v = 120 between A = 10 (.65) and). = 12 (. 75) finds power for A = 10.6 to be .68. Finally, using 
+for). = 10.6 to be .66. Similarly, linear interpolation at v = 120 between A 
+= 10 (.65) and). = 12 (. 75) finds power for A = 10.6 to be .68. Finally, using 
 equation (9.3.2) for inverse linear interpolation of our v = 89 between .66 
 (for v = 60) and .68 (for v = 120) gives: 
-. 66 + 1160-1189 
-1160-11120 (.68 -.66) = .67 .
+. 66 + 1160- 1189 
+1160- 11120 (.68 - .66) = .67 .
 
 9.3 POWER TABLES 425 
 As is frequently the case, we could just as well have done this double interpo
@@ -699,7 +746,8 @@ of variance, but also by MRC. Set B may carry the information about the ex
 perimental condition in any one of several ways, e.g., by power polynomials 
 as in the preceding example (p, p2, p3), or by orthogonal polynomial coding 
 into three variables, etc. (Cohen & Cohen, 1983, Chapter 6).With u = 3, 
-however represented, the same R~.a and therefore f2 will result. For u = 3, a = .01, and selecting f2 = .15 as in example 9.2, the specifications are all the 
+however represented, the same R~.a and therefore f2 will result. For u = 3, a 
+= .01, and selecting f2 = .15 as in example 9.2, the specifications are all the 
 same (since v = 90 - 3 - 1 = 86 again, and A = .15[90) = 13.5), so neces
 sarily, the same power of .69 is found.
 
@@ -732,11 +780,11 @@ preted in the MRC context. In the context of the analysis of variance, it
 yields 712 as a PV measure, given in formula (8.2.19), by finding 12/(1 + 12). 
 But, as we have seen, this too is the formula for R2 as a function of I in Case 
 0, given in (9.2.5). Positing f = .25 in example 8.4 is equivalent to positing 712 
-= R~.8 = .252/(1 + .252) + .0588, not quite 60Jo of the attitude score vari
+= R~. 8 = .252/(1 + .252) + .0588, not quite 60Jo of the attitude score vari
 ance accounted for by hospitals. 
 Since t = .2S, t2 = .062S. N = 326 and the error df from (9.3.2) is v = 
-326 -11 - 1 = 314. Thus, (9.3.1) gives>.. = .062S(326) = 20.4. The speci
-fication summary for the F test of R~.8 is 
+326 - 11 - 1 = 314. Thus, (9.3.1) gives>.. = .062S(326) = 20.4. The speci
+fication summary for the F test of R~. 8 is 
 a= .OS, u = 11, v = 314, )., = 20.4. 
 Table 9.3.2 (for a = .OS) gives in block u = 11 for v = 120 power = .8S 
 and .91 for>.. = 20 and 24, respectively; linear interpolation gives power 
@@ -772,7 +820,7 @@ power for the analysis of variance.
 9.6 As another example of the generality of the MRC system of data 
 analysis, reconsider the significance test of a simple product moment r be
 tween two variables X andY. It may be treated as the special case of a Case 0 
-MRC, where set B contains only one IV, X, hence R~.8 = ~.and u = 1. 
+MRC, where set B contains only one IV, X, hence R~. 8 = ~.and u = 1. 
 Chapter 3 was devoted to the test of r, and example 3.1 concerned are
 search study in personality psychology in which, for N = 50 subjects, scores 
 on an extraversion questionnaire and a neurophysiological measure were ob
@@ -781,11 +829,12 @@ tained and correlated. The test was a nondirectional t test performed at a2 =
 the test for these specifications was found to be .57. 
 Analyzed as a Case 0 MRC test, we note first that F tests are naturally 
 nondirectional so the a2 = a = .05. Substituting~ for R~.a in (9.2.2) gives 
-(9.3.4) 2 ~ f=t="7·
+(9.3.4) 2 ~ 
+f=t="7·
 
 428 9 MULTIPLE REGRESSION AND CORRELATION ANALYSIS 
-so t2 = .30Z/(1 -.302) = .09/.91 = .0989. Since u = 1 and N = 50, the er
-ror df v = 50 - 1 -I = 48, and A = .0989(50) = 4.9. Thus, the specifica
+so t2 = .30Z/(1 - .302) = .09/.91 = .0989. Since u = 1 and N = 50, the er
+ror df v = 50 - 1 - I = 48, and A = .0989(50) = 4.9. Thus, the specifica
 tions to test H0: r = 0 by Case 0 of MRC are: 
 a= .05, u = 1, v = 48 A= 4.9. 
 Table 9.3.2 (for a = .05) for u = 1 in row v = 20 gives power of .48 and 
@@ -809,7 +858,7 @@ or, with some algebraic manipulation, one can find t2 for the two-group case
 directly by 
 (9.3.5) 
 where p is the proportion of the total N in either of the two samples, and q = 
-I -p. For sample of the same size, p = q = .5, so (9.3.5) simplifies further 
+I - p. For sample of the same size, p = q = .5, so (9.3.5) simplifies further 
 to 
 (9.3.6) 
 To illustrate the MRC Case 0 approach to the test of the difference be
@@ -817,7 +866,7 @@ tween two independent means, return to example 2.3, where two samples of
 cases in a psychological service center have been treated by a standard (A) 
 and innovative (B) psychotherapeutic technique. The t test is performed for 
 d = .6, and nA = 90, n8 = 60. We will redo the second version of 2.3, where 
-a2 = .05. N = 150, p = 90/150 = .60, q = 1 -.60, = .40. Formula (9.3.5)
+a2 = .05. N = 150, p = 90/150 = .60, q = 1 - .60, = .40. Formula (9.3.5)
 
 9.3 POWER TABLES 429 
 then gives f2 = .60(.40)(.6 2) = .0864. With u = 1, the (Case 0) v = 150 - 1 
@@ -833,11 +882,11 @@ Cases 0 and 2 in Chapter 2 as well.
 Note that it does not matter whether the data analyst actually performs 
 the usual t test in the usual way. Being equivalent, the power analysis as Case 
 0 MRC correctly gives the power of the t test. 
-9.3.2 CASE 1: TEST OF R~·A,B -R~·A• MODEL 1 ERROR. The source 
+9.3.2 CASE 1: TEST OF R~·A,B - R~·A• MODEL 1 ERROR. The source 
 of Y variance under test is the proportion accounted by set 8 (comprised of u 
 IVs) over and above what is accounted for by set A (comprised of w vari
 ables). H0 states that its population value is zero. Recall that this quantity, 
-computed as R~·A,a -R~·A• may be symbolized as R~·<B·Al• the squared 
+computed as R~·A,a - R~·A• may be symbolized as R~·<B·Al• the squared 
 semipartial (or part) multiple correlation, and may be thought of as the pro
 portion of theY variance accounted for by B·A, or uniquely by 8 relative to 
 A. It constitutes a generalization of the methods used to control statistically 
@@ -855,7 +904,7 @@ partial correlation with one or more variables partialled and the analysis of
 covariance. 
 In Case 1, the error variance has had excluded from it not only the Y vari
 ance accounted for by set 8, but also whatever additional variance set A ac
-counts for, i.e., it is 1 -R~·A,B• which (to distinguish it from Case 2) is des
+counts for, i.e., it is 1 - R~·A,B• which (to distinguish it from Case 2) is des
 ignated as Model I error. Since set 8 contains u variables and set A contains 
 w variables, R~·A,a is based on u + w variables, and the Model I error df is 
 (9.3.7) v=N-u-w-1.
@@ -867,11 +916,11 @@ tity by the Model I error to give 12 for Case 1. Alternatively, 12 can be found
 as a function of R~a-A from formula (9.2.7). Multiplying 12 by u + v + I 
 gives A (Eq. 9.3.1); thus 
 (9.3.8) 
-A= R2 -R2 
-Y•A.B 2 Y·A X (U + V + 1), 
+A= 
+R2 - R2 Y•A.B 2 Y·A X (U + V + 1), 
 I X Rv.A.a 
 or, as a function of the squared multiple partial correlation, 
-(9.3.9) R~a-A A = 1 R2 X (u + v + 1). -YB·A 
+(9.3.9) R~a-A A = 1 R2 X (u + v + 1). - YB·A 
 The table for the a specified (9.3.1 or 9.3.2) is entered in the block u and 
 power is found by linear interpolation of A between the columns and inverse 
 interpolation of v between the rows using (9.3.2), exactly as in Case 0. 
@@ -912,7 +961,7 @@ out the effect of age, i.e., to remove from the ASM variance that portion of
 it for which age can account, so as to hold age constant statistically in relat
 ing ASM to education. Age is thus here designated as set A, the set to be 
 partialled, and the source of variance of focal interest is B·A. Since error 
-variance will be I -R~ ·A,B• we have the conditions of Case I. 
+variance will be I - R~ ·A,B• we have the conditions of Case I. 
 Age as set A is defined and has the same parameters as in example 9.2 
 (where it was set B): for the reasons given there, it is represented by three 
 variables as a power polynomial, hence it has (w = ) 3 df, and its f2 is .15, so 
@@ -923,10 +972,10 @@ cation and education-squared), so u = 2.
 To set a value for the Case 1 f2 for B·A, the sociologist may proceed in 
 any of the following ways: 
 1. By positing the increase in R2 when set B is added to set A, explicitly as 
-the semipartial R~·<B·A) ( = R~·A,a -R~.A), or implicitly by positing R~·A,a 
+the semipartial R~·<B·A) ( = R~·A,a - R~.A), or implicitly by positing R~·A,a 
 (since the value for R~.A is already set). f2 may then be found by formula 
 (9.2.3). For example, he may posit an increase in R~.A.a over R~.A of .12, 
-therefore R~·A.a = .25, and t2 for B·A is .12/(1 -.25) = .16. 
+therefore R~·A.a = .25, and t2 for B·A is .12/(1 - .25) = .16. 
 2. By estimating the partial R~a-A of formula (9.2.6), and then entering 
 it in formula (9.2.8) to find f2• For example, he may decide that he expects 
 that .14 of theY variance that is not age-related is accounted for by educa
@@ -960,7 +1009,7 @@ nally presented in example 8.1 as a one-way analysis of variance, and then
 redone as a Case 0 application of MRC in example 9.5. Set B represented 
 membership in one of four methods groups (hence, u = 3), total N = 80, a 
 = .05, andY was a postexperiment achievement test score. 
-Now, f was set at .28, which in turn implies that R~.8 = .282/1 + .282) 
+Now, f was set at .28, which in turn implies that R~. 8 = .282/1 + .282) 
 = .07 (from formula (9.2.5)), and power was found to be .51. Thus, only 
 some 711/o of the postexperiment achievement variance is expected to be ac
 counted for by the methods effect, with only a "fifty-fifty" chance of attain
@@ -986,12 +1035,12 @@ R~.A equals .36. Since cases are randomly assigned to method groups, it may
 be assumed that this variance is simply additive with that due to methods,
 
 9.3 POWER TABLES 433 
-R~.8; therefore, R~·A,a is posited to be .36 + .07 = .43. The ingredients for 
+R~. 8 ; therefore, R~·A,a is posited to be .36 + .07 = .43. The ingredients for 
 the Case I f2 for set B are thus all assembled, and can be entered in formula 
-(9.2.3): (.43 -.36)/(1 -.43) = .07/.57 = .1228 (compared with .0784 for 
+(9.2.3): (.43 - .36)/(1 - .43) = .07/.57 = .1228 (compared with .0784 for 
 Case 0 f2 in the original). The error df will be somewhat smaller since for 
-Case I, formula (9.3.7) also debits w from N: v = N - u -w-I = 80-3 
-- 2 -I = 74 (compared to 76 in the original). The result, by formula 
+Case I, formula (9.3.7) also debits w from N: v = N - u - w- I = 80- 3 
+- 2 - I = 74 (compared to 76 in the original). The result, by formula 
 (9.3.l)isA = .1228(78) = 9.6. Thesummaryofthespecifications: 
 a= .05, u = 3, v = 74, A= 9.6. 
 Table 9.3.2 (for a = .05) gives in block u = 3 for row v = 60 at A = 8, 
@@ -1000,7 +1049,7 @@ linearly interpolated power values for A = 9.6 are .71 for v = 60 and. 73 for
 v = 120. Equation (9.3.2) then gives power = . 72, a rather substantial im
 provement over the .51 found when the total Y (post) variance was analyzed. 
 The reason for the improved power is the reduction in the PV E from 1 -
-R~.a of Case 0 (the analysis of variance) to 1 -R~·A,a of Case 1 (the analysis 
+R~.a of Case 0 (the analysis of variance) to 1 - R~·A,a of Case 1 (the analysis 
 of covariance). As can be seen from the example, this is a powerful(!) data
 analytic device which should be employed when possible. The potential in
 crease in power provides sufficient motivation for partialling procedures in 
@@ -1013,7 +1062,7 @@ ences observed. This type of application, in which an effort is made at statis
 tical and post hoc "equation" of groups on relevant concomitant variables, 
 will be illustrated in the next example. Note that randomization (as in the 
 present example) assures that the population R2s between covariates and 
-group membership are zero-there are no expected group differences. In
+group membership are zero- there are no expected group differences. In
 deed, that is the very purpose of randomization. When the analysis of 
 covariance is used in randomized experiments, the adjusted Y means differ 
 from the unadjusted means only because of sampling error, hence typically 
@@ -1039,15 +1088,15 @@ model that is being entertained, spurious. An analysis of covariance may be
 undertaken, then, to adjust the ethnic group differences for age and educa
 tion. 
 As an MRC Case 1 application, set B is now made up of IVs that repre
-sent ethnic group membership (with u = 5 -1 = 4), and age and education 
+sent ethnic group membership (with u = 5 - 1 = 4), and age and education 
 together comprise the set A to be partialled or adjusted for. Age and educa
 tion are represented polynomially to allow for curvilinearity (see examples 
 9.2 and 9.8) using three and two IVs respectively, hence set A contains 5 ( = 
 w) IVs. In example 9.8, it was posited that they yield a population R2 of .25, 
 hence, as set A is redefined here, R~.A = .25. If it is expected that the addi
 tion of ethnic group membership (set B) to age and education (set A) results 
-in an R~·A.B = .30, then, by formula (9.2.4), 12 = (.30 -.25)/(1 -.30) = 
-.05/.70 = .0714. TheerrordfinCase 1 isv = N-u-w-1 = 90-4-5 
+in an R~·A.B = .30, then, by formula (9.2.4), 12 = (.30 - .25)/(1 - .30) = 
+.05/.70 = .0714. TheerrordfinCase 1 isv = N- u- w- 1 = 90- 4- 5 
 - 1 = 80. Formula (9.3.1) or (9.3.8) thus gives}. = .0714(85) = 6.1, and 
 the specifications are: 
 a= .01, u = 4, v = 80, }. = 6.1. 
@@ -1055,10 +1104,10 @@ Interpolation in Table 9.3.1 in block u = 4 in row v = 60 for}. = 6.1
 gives power = .22 and in row v = 120 gives power = .24; (9.3.2) then gives 
 for v = 80, power = .24. Thus, the expected unique contribution of 
 ethnicity in accounting for ASM variance, R~·<B·Al = .05, is not likely to be 
-detected in this research. Even if theN were twice as large, v = 180 - 4 -5 
+detected in this research. Even if theN were twice as large, v = 180 - 4 - 5 
 - 1 = 170,}. = .0714(175) = 12.5, and power would still be only .61. 
 Note the important distinction between proportion of ASM variance ac
-counted for by ethnicity, R~,8, and the proportion of ASM variance ac
+counted for by ethnicity, R~, 8 , and the proportion of ASM variance ac
 counted for by ethnicity partialling (holding constant, allowing for differ
 ences in) age and education, i.e., the net contribution of ethnicity, R~·<B·Al· 
 The former may well be larger than .05 (or smaller when "suppression" is op
@@ -1108,7 +1157,7 @@ down the investigationwise Type I error rate (Cohen & Cohen, 1983, pp.
 For one of the criteria, it is expected that methods will account for about 
 100Jo of the Y variance remaining after the variance associated with the 
 covariates has been removed, i.e., R~a·A = .10. From this parameter, the f2 
-for Case 1 can be found from formula (9.2. 7): f2 = .10/(1 -.10) = .1111. 
+for Case 1 can be found from formula (9.2. 7): f2 = .10/(1 - .10) = .1111. 
 Since u = 2, and w = 8, from formula (9.3.7) for the Case 1 error df, v = 
 148 - 2 - 8 - 1 = 137. Formula (9.3.1) or (9.3.9) then gives A =
 
@@ -1138,9 +1187,9 @@ plication blank IVs.
 As a Case 1 MRC application, set A is made up of the 3 ( = w) application 
 blank variables, and set B of the 2 ( = u) psychological test variables. It was 
 posited in example 9.1 that the PV accounted for by all five IVs was .10 
-( = R~·A,8). The null hypothesis here is that R~·A,a -R~.A = R~·<A·B> = 0, 
+( = R~·A, 8 ). The null hypothesis here is that R~·A,a - R~.A = R~·<A·B> = 0, 
 and the alternate hypothesis posits it as .04. For Case 1, the 12 value from 
-formula (9.2.3) is .04/(1 -.10) = .0444, the error df is v = 95 - 2 - 3 - 1 
+formula (9.2.3) is .04/(1 - .10) = .0444, the error df is v = 95 - 2 - 3 - 1 
 = 89, and formula (9.3.1) or (9.3.8) gives). = .0444(92) = 4.1. What is the 
 probability that, if the two test variables together uniquely account for .04 
 of theY variance, the null hypothesis will be rejected at a = .05, and they 
@@ -1148,7 +1197,7 @@ will thus be retained in the selection procedure?
 a= .05, u = 2, v = 89, ). = 4.1. 
 Performing the necessary double interpolation in Table 9.3.2 for u = 2, 
 v = 89 and ). = 4.1 gives the probability of rejecting that null hypothesis as 
-.42. The (Type II error) risk is thus (b = 1 -.42 =).58, much too great to 
+.42. The (Type II error) risk is thus (b = 1 - .42 =).58, much too great to 
 use the significance of the sample R~·<B·A> as the basis for excluding the two
 
 9.3 POWER TABLES 437 
@@ -1163,9 +1212,9 @@ lation. This is the special Case 1-1, the test of the unique contribution of a
 single IV, X. Thus, he wishes to guard against the alternative hypothesis that 
 rv(x·AI = .03, where set A is made up of the remaining 4 ( = w) IVs, and set B 
 contains only X. As before, it is assumed that R~·A,a = .10, so 12 from for
-mula (9.2.3) is .03/(1 -.10) = .0333, u = 1, and v from formula (9.3. 7) is 
-95 -1 -4 - 1 = 89 (again; although sets A and B change in their defini
-tion, for all these hypotheses, the PV E remains constant at 1 -.10 = .90 
+mula (9.2.3) is .03/(1 - .10) = .0333, u = 1, and v from formula (9.3. 7) is 
+95 - 1 - 4 - 1 = 89 (again; although sets A and B change in their defini
+tion, for all these hypotheses, the PV E remains constant at 1 - .10 = .90 
 and its df, v, remains constant at 89). Formula (9.3.1) gives>..= .0333 ( 1 + 
 89 + 1) = 3.0. The specifications are thus: 
 a= .05, u = 1, v = 89, >.. = 3.0, 
@@ -1185,11 +1234,11 @@ jority of the group) which make no significant contribution. This strategy is
 heavily exploited in automatic "stepwise" regression procedures. For a de
 tailed appraisal of this method and some generally superior strategies, see 
 Cohen & Cohen (1983, pp. 120-125, 137-139). 
-9.3.3 CASE 2: TEST OF R~·A,B -R~·A• MODEL 2 ERROR. Recall that 
+9.3.3 CASE 2: TEST OF R~·A,B - R~·A• MODEL 2 ERROR. Recall that 
 Case 2 differs from Case 1 only in regard to the error term employed in the F 
 test. Both test the null hypothesis that set B accounts for no Y variance be
-yond what is accounted for by set A, i.e., H0:R~·(A·Bl = R~·A,a -R~.A = 0, 
-but while Case 1 uses as its PVE the term 1 -Rv.A,B• Case 2 uses 1 -
+yond what is accounted for by set A, i.e., H 0 :R~·(A·Bl = R~·A,a - R~.A = 0, 
+but while Case 1 uses as its PVE the term 1 - Rv.A,B• Case 2 uses 1 -
 R~·A,a,c (Model2 error). Set Cis a group of IVs, z in number, whose Yvari
 ance is also removed from error.
 
@@ -1205,7 +1254,7 @@ C. The data analyst employing this Model2 error is simply taking advantage
 of the opportunity afforded by the availability of the z variables in set C to 
 attempt to increase power by reducing error, a centrally important goal of 
 research design. This attempt will succeed when the reduction in PV E• 
-namely R~·A,a,c -R~·A,B• is large enough to offset the loss of the z addi
+namely R~·A,a,c - R~·A,B• is large enough to offset the loss of the z addi
 tional df from the error term, whose df is now 
 (9.3.10) v=N-u-w-z-1. 
 A more concise exposition of general MRC analysis would simply offer 
@@ -1214,8 +1263,8 @@ as special cases. When set Cis taken as an empty set, R~·A,a,c = R~·A,a• z =
 0, and Case 1 results. If set A is empty as well, Case 0 results. Another possi
 bility is for only set A to be empty. 
 Another direction of specialization is to instances where sets A and B 
-share no variance in Y (i.e., are orthogonal): R;..A,B = R;..A + R;..8, thus 
-R;..A,a -R;..A = R;..8 (already illustrated for Case 1 in example 9.9). Such 
+share no variance in Y (i.e., are orthogonal): R;..A,B = R;..A + R;..8 , thus 
+R;..A,a - R;..A = R;.. 8 (already illustrated for Case 1 in example 9.9). Such 
 instances include orthogonal factorial and Latin square analysis of variance 
 and analysis of covariance designs, repeated measurement, split-plot, and 
 other complex orthogonal designs. It is important to note that in the MRC 
@@ -1239,24 +1288,27 @@ The alternate-hypothetical values posited for the three sources are as fol-
 lows: of the total Yvariance, D accounts for.10, H·D for .06, and S·D, H for 
 .04. These PVs are additive to theY variance accounted for by the three 
 groups of variables, R~.o,H,s = .20. They are also the numerators in the ex
-pressions of 12• 
-Consider first the test of H ·D. If we let group H = set B (u = 3), group D = set A (w = 5), and group S = set C (z = 4),then the Model 2 PV E• 1 -
-R~·A,s,c = 1-.20 = .80,anditsdffromformula(9.3.10)isv = 200-3-
-5 -4 - 1 = 187. The 12 for H·D in Case 2 is given by (9.2.4) as .06/.80 = .075, so X = .075(191) = 14.3 by (9.3.1). The specifications for the F test 
+pressions of 12 • 
+Consider first the test of H ·D. If we let group H = set B (u = 3), group D 
+= set A (w = 5), and group S = set C (z = 4),then the Model 2 PV E• 1 -
+R~·A,s,c = 1- .20 = .80,anditsdffromformula(9.3.10)isv = 200-3-
+5 - 4 - 1 = 187. The 12 for H·D in Case 2 is given by (9.2.4) as .06/.80 
+= .075, so X = .075(191) = 14.3 by (9.3.1). The specifications for the F test 
 of the null hypothesis on H • D are 
 a= .01, u = 3, v = 187, X= 14.3, 
 and Table 9.3.1 (for a = .01) in block u = 3 gives power = .74 by interpola
 tion at A = 14.3. 
-Consider next the test of D, for which R~.0 was posited to be .10. If this 
+Consider next the test of D, for which R~. 0 was posited to be .10. If this 
 were a Case Otest, PVE from formula (9.2.2) would give .10/90 = .1111. To 
 treat it as Case 2, we redefine the meaning in the 12 formula for Case 2 (9.2.4) 
 of sets A, B, and C. Now let set A be empty (hence w = 0), let set B contain 
 group D (u = 5), and let set C contain both groups H and S (hence z = 3 + 4 
-= 7). With set A empty, the numerator of (9.2.4), R~·A,s - R2v.A = R2v.8 
--0 = R~.0 = .10, and the denominator PVE, 1 -R~·A,s,c = 1 -R~.s.c = 1 -R2v.o,H,s = .80. The Case 212 is .10/.80 = .125, necessarily larger 
+= 7). With set A empty, the numerator of (9.2.4), R~·A,s - R 2v.A = R2v. 8 
+- 0 = R~. 0 = .10, and the denominator PVE, 1 - R~·A,s,c = 1 - R~.s.c 
+= 1 - R2v.o,H,s = .80. The Case 212 is .10/.80 = .125, necessarily larger 
 than for Case 0 since Y variance due to H and Shave also been removed from 
 thePVE.Formula(9.3.10)givestheCase2errordl,v = 200-5-0-7-
-I = 187, as before. >. = .125(193) = 24.1, so for the F test of R~.0: 
+I = 187, as before. >. = .125(193) = 24.1, so for the F test of R~. 0 : 
 a= .01, u = 5, v = 187, A= 24.1, 
 and Table 9.3 .I, block u = 5, gives power = 92 for A = 24.1 by linear inter
 polation and (9.3.2). 
@@ -1265,7 +1317,7 @@ point made above that Case 1 is a special case of Case 2. To treat this as Case
 2, let set A include groups D and H ( so w = 5 + 3 = 8), let set B be group S 
 (u =4), and let set C be empty,since no variables in addition to those of sets 
 A and Bare used in the error term. The Case 12 formula (9.2.4) for S·D, H 
-( = B·A) is .04/(1 -.20) = .05, and v = 200 - 4 - 8 - 1 = 187, both the 
+( = B·A) is .04/(1 - .20) = .05, and v = 200 - 4 - 8 - 1 = 187, both the 
 same as for Case 1. X is now .05(192) = 9.6. The summary of the specifica
 tions is 
 a= .01, u = 4, v = 187, X= 9.6,
@@ -1299,7 +1351,7 @@ that carry the G information by each of the three IVs that carry the K in
 formation, column by column in the data matrix; the resulting 6 IVs (GK) 
 contain the G x K information, but they carry information from G and K as 
 well. The proportion of Y variance due to G x K is then found by partialling 
-that due to G and K, literally as R~.o x K = R~.o.K,oK -R~.o,K· Note that 
+that due to G and K, literally as R~.o x K = R~.o.K,oK - R~.o,K· Note that 
 this satisfies our paradigm for the numerator of f2 for Case 2: let set B be the 
 6 ( = u) GK product IVs, and let set A carry both the two IVs for G and the 
 three IVs forK (sow = 5); the result is the PV that is due to B·A. 
@@ -1309,7 +1361,7 @@ ponents of the three-way factorial design model: they are, each followed
 parenthetically by the number of IVs (hence df) representing them: S (1), S 
 x G(2), S x K(3), and S x G x K(6), exactly as in the analysis of variance. 
 These latter constitute set C for this analysis of G x K, with its df = 1 + 2 + 
-3 + 6 = 12 = z. The error df for Case 2 is thus v = 120 - 6 -5 -12 - 1 
+3 + 6 = 12 = z. The error df for Case 2 is thus v = 120 - 6 - 5 - 12 - 1 
 = 96, as it was in examples 8.6 and 8. 7. Note that u + w + z = (6 + 5 + 12 
 =) 23, one fewer than the total number of cells (2 x 3 x 4 = 24). The full 
 complement of IVs to represent all the main effects and interactions of a fac-
@@ -1318,7 +1370,8 @@ complement of IVs to represent all the main effects and interactions of a fac-
 torial design is always the number of cells minus one. Each of the IVs carries 
 information about a specific aspect of one of the main or interaction effects. 
 Now assume that the value posited for R~·A,a,c• based on all23 IVs, is 
-.325, so that PVE = 1 -.325 = .675. Assume further that R~·A,a -R~.A ( = R~.o x K) is posited as .042. Then the Case 2 f2 for G x K from formula 
+.325, so that PVE = 1 - .325 = .675. Assume further that R~·A,a - R~.A 
+( = R~.o x K) is posited as .042. Then the Case 2 f2 for G x K from formula 
 (9.2.4) is .0625 (approximately). (These values were chosen here so that they 
 would agree with f = .25 for the G x K [there called A x C] interaction in 
 example 8.7). From formula (9.3.1), A = .0625(103) = 6.4. The specifica
@@ -1337,7 +1390,7 @@ PV for pure K is given by the numerator of the Case 2 formula for f2 (9.2.4).
 We assign to it the alternate-hypothetical value of .108 (selected in this ex
 ample for consistency with example 8.6). Set C now contains the remaining 
 sources of Y variance, the four interaction groups (made up, in all, of 17 
-IVs). the PV E• 1 -R~·A,a,c• remains the same for all the tests; it was posited 
+IVs). the PV E• 1 - R~·A,a,c• remains the same for all the tests; it was posited 
 above to equal .675, based on v = 96. thus, the f2 for K•S, G is .16, and>. = 
 .16(100) = 16.0. The specification summary: 
 a= .05, u = 3, v = 96, A= 16.0. 
@@ -1381,12 +1434,12 @@ Although the latter do not figure in defining the source of variance of inter
 est, which is X, the .05 of the Y variance for which they presumably account 
 should not be included in the PVE. We thus have the conditions for Case 2. 
 (Note that in the standard significance test for rvx• which is a Case 0 test, the 
-error term, 1 -rvx, would be inflated by the PV due to X2 and X3, .05.) 
+error term, 1 - rvx, would be inflated by the PV due to X2 and X3, .05.) 
 Let the single variable X constitute set B (hence u = 1), and X2 and X3 to
 gether made up set c (hence z = 2). Since nothing is to be partialled from X, 
 let set A be empty (hence w = 0). Substituting in the Case 2 formula for t2 
-(9.2.4), the f2 for X is .08/(l -.13) = .0920. The error df is, from (9.3.10), v 
-= 90 - 1 -0 - 2 - 1 = 86 (as in example 9.2). Thus, from (9.3.1), A = 
+(9.2.4), the f2 for X is .08/(l - .13) = .0920. The error df is, from (9.3.10), v 
+= 90 - 1 - 0 - 2 - 1 = 86 (as in example 9.2). Thus, from (9.3.1), A = 
 .0920(88) = 8.1. Using the same a = .01 criterion as before, the specifica
 tion summary for the power of the test on the linear component of age, X, is 
 a= .01, u = 1, v = 86, A= 8.1. 
@@ -1394,7 +1447,8 @@ Interpolation in block u = 1 in Table 9.3.1 for A= 8.1 gives power = .59.
 This is hardly a satisfactory level of power. It might be prudent to plan in
 stead that this test be performed at a = .05, which, upon entering u = 1 and 
 A= 8.1 in Table 9.3.2 for a = .05, gives power = 80. 
-Now consider the test of the null hypothesis that there is in fact no ..
+Now consider the test of the null hypothesis that there is in fact no 
+..
 
 9.3 POWER TABLES 443 
 curvilinearity in the regression of ASM on age. The curvilinearity is carried 
@@ -1406,7 +1460,7 @@ together of .05. Since no further IVs are operating here (but see the further
 evolution of this problem in examples 9.8 and 9.10), there is no set C, so the 
 power analysis may proceed as Case 1, or as we have seen as the special case 
 of Case 2 where set Cis empty. In either case, the f 2 for the two IVs of set B 
-is .05/(1 -.13) = .0575, u = 2, w = 1, and v = 90 - 2 - 1 - 1 = 86 (as 
+is .05/(1 - .13) = .0575, u = 2, w = 1, and v = 90 - 2 - 1 - 1 = 86 (as 
 before). Thus)., = .0575(89) = 5.1. Continuing to use a = .05, the specifica
 tion summary of this test of the null hypothesis on curvilinearity is: 
 a= .05, u = 2, v = 86, )., = 5.1 
@@ -1423,7 +1477,7 @@ term has been included here "just in case." Thus, let set B contain only X2
 define the unique quadratic contribution (hence, w = 1). Set C carries X3 
 (hence z = 1), which we still plan to include in the analysis since it may well 
 carry some variance and reduce the error term. This is a Case 2 MRC test: f2 
-= .05/(1 -.13) = .0575 (as before), v = 90 - 1 - 1 - 1 - 1 = 86 (as be
+= .05/(1 - .13) = .0575 (as before), v = 90 - 1 - 1 - 1 - 1 = 86 (as be
 fore), so that)., = .0575(88) = 5.1. But u = 1 now, instead of 2, which, all 
 other things equal, will yield greater power: 
 a= .05, u = 1, v = 86, }.. = 5.1. 
@@ -1486,24 +1540,25 @@ linear in the reciprocals of the v's; this would be necessary for "exact" values
 of>.. For the lower and upper tabled v values between which v falls (vL, vu) 
 andtheir respective values >. values (>.L, >-u), the interpolated value of>. for 
 the given v is 
-(9.4.2) >. = >.L _ 1/vL -llv (>. _ >. ) llvL -llvu L u . 
+(9.4.2) >. = >.L _ 1/vL - llv (>. _ >. ) llvL - llvu L u . 
 4. Desired Power. The tables provide for the power values: .25, .50, 
 .60, 2/3, . 70(.05).95, and .99. Section 2.4.1 for a discussion of the basis for 
 the choice of desired power values, and of the proposal that power = .80 
 serve as a convention in the absence of another basis for a choice. 
-9.4.1 CASE 0: TEST OF R2. For the simple case where the significance 
-test is on R~.8, and only the u variables of set Bare employed in defining the 
-error variance, the error df, v = N -u -l. Substituting this in (9.4.1) 
+9.4.1 CASE 0: TEST OF R2 . For the simple case where the significance 
+test is on R~. 8 , and only the u variables of set Bare employed in defining the 
+error variance, the error df, v = N - u - l. Substituting this in (9.4.1) 
 above and solving for N gives 
 (9.4.3) N = >. ? 
 If the Case 0 f2 is spelled out in PV terms (9.2.2) and substituted, 
-(9.4.4) N = >.(1 -R~.a) R2 
+(9.4.4) N = >.(1 - R~.a) 
+R2 
 Y•B 
 To determine N, enter the table for the a specified in the row for the 
 number of IVs, u, and the column for the desired power, and read out>. for a 
 trial value ofv. >.is then entered into (9.4.3) when the effect size is expressed 
 as f2 or (9.4.4) when the effect size is expressed as a function of R~.a (9.2.2), 
-and N for the trial vis computed. Since v = N -u -1, the computed value 
+and N for the trial vis computed. Since v = N - u - 1, the computed value 
 of N will imply a value for v different from the trial v. If the disparity is 
 great, one may repeat the process to obtain a new value of>. by interpolation 
 using (9.4.2). One can reiterate this process with the new value of N, al
@@ -1514,7 +1569,7 @@ illustrated in the examples.
 Illustrative Examples 
 9.16 Recall the personnel psychologist in example 9.1 who was working 
 with a selection battery made up of 5 ( = u) variables (set B), which he pos
-ited accounted for .10 ( = R~.8) of the criterion variance in the population. 
+ited accounted for .10 ( = R~. 8) of the criterion variance in the population. 
 Using the significance criterion a = .05 for a sample of 95 ( = N) cases, it 
 was found that the power of the F test on the sample R~.a was .66. What 
 must N be for the power of the test to be .80? The specifications are thus: 
@@ -1522,48 +1577,48 @@ a= .05, u = 5, R~.a = .10, power= .80.
 Table 9.4.2 (for a = .05) gives in block u = 5, column power = .80, A = 
 13.3 for v = 120, which we take as a trial value. Substituting in Equation 
 (9.4.4), 
-N = 13.3 (1 -.10) = 120 
+N = 13.3 (1 - .10) = 120 
 .10 
-which, since v = N -u -1, implies that v = 120 -5 -1 = 114. The dis
+which, since v = N - u - 1, implies that v = 120 - 5 - 1 = 114. The dis
 parity between the v = 120 value for which he obtained A = 13.3 and the im
 plied value of 114 is quite small (i.e., less than lOOJo), and for practical pur
 poses the inexact computed N of 120 would generally be adequate. If he 
 nevertheless wished the "exact" N, he would reiterate by means of (9.4.2): He 
 seeks A for 114. Substituting for vL, vu (60, 120) the values in Table 9.4.2 for 
 AL, Au (14.0, 13.3),he obtains 
-1160-11114 A = 14.0 -1160 _ 11120 (14.0 -13.3) = 13.3. 
+1160- 11114 A = 14.0 - 1160 _ 11120 (14.0 - 13.3) = 13.3. 
 Thus, when rounded to one decimal place, there is no difference between the 
 interpolated A value for v = 114 and the tabled A value for v = 120; the orig
 inally computed N = 120 value stands. 
 9.17 The sociologist investigating correlates of attitude toward social
 ized medicine in a sample of 90 cases (example 9.2) found that at a = .01, us
 ing a third-order polynomial representation of age (set 8, u = 3), and as
-suming that f2 = .15, had power of .69 for the F test of the sample R~.8• 
+suming that f2 = .15, had power of .69 for the F test of the sample R~. 8 • 
 What N would be necessary for power of .80? The specifications are: 
 a= .01, u = 3, f2 = .15, power= .80. 
 Table 9.4.1 (for a = .01) in block u = 3 for column power = .80 gives 
 for the trial value of v = 120, X = 16.1. Substituting in (9.4.3) gives N =
 
 9.4 >.TABLES AND THE DETERMINATION OF SAMPLE SIZE 447 
-16.11.15 = 107, which implies v = 107 -3 -1 = 103. A more accurate 
+16.11.15 = 107, which implies v = 107 - 3 - 1 = 103. A more accurate 
 value for N requires reiteration by interpolating for A between v = 60 and v 
 = 120 with Equation (9.4.2): 
-1160-11103 A= 16.9- 1I60 _ 11120 (16.9- 16.1) = 16.2, 
+1160- 11103 A= 16.9- 1I60 _ 11120 (16.9- 16.1) = 16.2, 
 for which N = 16.2/.15 = 108, barely different from the previous value. 
 Obviously no further iteration is necessary. 
 9.18 A clinical psychologist is planning a research on the prediction of 
 success in psychotherapy from demographic, psychological test and projec
 tive technique data routinely gathered at intake. This collection of predictive 
 factors (set B) are expressed as 20 ( = u) IVs. She posits that they will ac
-count for some .16 ( = R~.8) of the variance in consensus ratings of success 
+count for some .16 ( = R~. 8 ) of the variance in consensus ratings of success 
 (Y), and wishes to ascertain the sample size necessary for the F test at a = .05 
 to have power = .90. Thus, 
-a= .05, u = 20, R~.8 = .16, power= .90. 
+a= .05, u = 20, R~. 8 = .16, power= .90. 
 Table 9.4.2, in block v = 20 for power = .90 gives for the trial value ofv 
-= 120 (again), A = 29.6. Substituting in (9.4.4) gives N = 29.6 (1 -.16)/ .16 
-= 155, which implies v = 155 -20 -1 = 134. Reiterating, we find with 
+= 120 (again), A = 29.6. Substituting in (9.4.4) gives N = 29.6 (1 - .16)/ .16 
+= 155, which implies v = 155 - 20 - 1 = 134. Reiterating, we find with 
 Equation (9.4.2) that for v = 134, interpolating between v = 120 and oo, that 
-A = 29.6 -1112~1~2~1134 (29.6 -26.1) = 29.2, 
+A = 29.6 - 1112~1~2~1134 (29.6 - 26.1) = 29.2, 
 whichvia(9.4.4)yieldsN = 29.2(1- .16)/.16 = 153.Sincethishardlydif
 fers from the previous value, no further iteration is necessary. She finds this 
 N rather large given the expected rate of case acquisition. 
@@ -1574,11 +1629,13 @@ power, as u increases, A increases and thus (since A is a positive linear func
 tion of N) N increases. She decides to reduce her 20 IVs to four by some com
 bination of a priori judgment and factor analysis. She expects that, having 
 captured much ofthe criterion relevant variance in the reduced set of IVs,the 
-population R~.8 will only be reduced to .12. The revised specifications are: 
-a= .05, u = 4, Rt.8 = .12, power =.90.
+population R~. 8 will only be reduced to .12. The revised specifications are: 
+a= .05, u = 4, Rt. 8 = .12, power =.90.
 
-Table 9.4.1 £ A values of the F Test as a Function of Power, u, and v 
-a= .01 --
+Table 9.4.1 
+£ A values of the F Test as a Function of Power, u, and v 
+a= .01 
+--
 Power 
 u v .25 .50 .60 2/3 .70 .75 .80 .85 .90 .95 .99 
 20 4.3 7.8 9.4 10.7 11.3 12.5 13.8 15.4 17.6 21.1 28.5 
@@ -1608,36 +1665,46 @@ ttl
 5 20 9.5 15.9 18.7 20.8 21.9 23.8 25.9 28.6 32.1 37.6 49.1 ttl 
 t"' 
 60 7.5 12.4 14.6 16.2 17.0 18.5 20.2 22.2 24.9 29.2 38.1 > 
-120 7.0 11.7 13.7 15.2 16.0 17.4 18.9 20.9 23.4 27.4 35.7 -! 0 
+120 7.0 11.7 13.7 15.2 16.0 17.4 18.9 20.9 23.4 27.4 35.7 -! 
+0 
 00 6.6 11.0 12.9 14.3 15.1 16.4 17.9 19.7 22.0 25.8 33.5 z 
 6 20 10.5 17.5 20.5 22.8 24.0 26.1 28.4 31.3 35.0 41.0 53.3 > z 
 60 8.1 13.4 15.7 17.4 18.3 19.8 21.6 23.8 26.6 31.1 40.4 > t"' 
 120 7.6 12.5 14.6 16.2 17.1 18.5 20.2 22.2 24.8 29.0 37.7 -< en 
 00 7.1 11.8 13.7 15.2 16.0 17.3 18.9 20.7 23.2 27.0 35.0 rii
 
-7 20 11.5 19.1 22.4 24.8 26.1 28.3 30.8 33.9 37.9 44.2 57.4 10 60 8.8 14.3 16.7 18.5 19.5 21.1 23.0 25.2 28.2 32.9 42.5 ~ 
+7 20 11.5 19.1 22.4 24.8 26.1 28.3 30.8 33.9 37.9 44.2 57.4 10 
+60 8.8 14.3 16.7 18.5 19.5 21.1 23.0 25.2 28.2 32.9 42.5 ~ 
 120 8.1 13.3 15.5 17.2 18.1 19.6 21.3 23.4 26.1 30.5 39.4 
-7.6 12.4 14.5 16.0 16.8 18.2 19.8 21.7 24.2 28.2 36.4 >' 00 -l > 8 20 12.5 20.7 24.1 26.7 28.1 30.5 33.1 36.4 40.7 47.4 61.3 til 
+7.6 12.4 14.5 16.0 16.8 18.2 19.8 21.7 24.2 28.2 36.4 >' 00 
+-l 
+> 8 20 12.5 20.7 24.1 26.7 28.1 30.5 33.1 36.4 40.7 47.4 61.3 til 
 t"' 60 9.4 15.2 17.7 19.6 20.6 22.3 24.2 26.6 29.7 34.6 44.6 tr1 
-120 Cll 8.6 14.0 16.4 18.1 19.0 20.6 22.3 24.5 27.4 31.9 41.0 > 
+120 
+Cll 
+8.6 14.0 16.4 18.1 19.0 20.6 22.3 24.5 27.4 31.9 41.0 > 
 00 8.0 13.0 15.1 16.7 17.6 19.0 20.6 22.6 25.2 29.3 37.7 z 
 t::) 
-9 20 13.5 22.2 25.9 28.6 30.1 32.6 35.4 38.9 43.4 50.5 65.1 -l :I: 60 9.9 16.1 18.7 20.7 21.7 23.5 25.5 27.9 31.1 36.2 46.6 tr1 
+9 20 13.5 22.2 25.9 28.6 30.1 32.6 35.4 38.9 43.4 50.5 65.1 -l 
+:I: 60 9.9 16.1 18.7 20.7 21.7 23.5 25.5 27.9 31.1 36.2 46.6 tr1 
 120 9.1 14.7 17.1 18.9 19.9 21.5 23.4 25.6 28.5 33.2 42.7 t::) 
-00 8.4 13.6 15.8 17.4 18.3 19.8 21.4 23.5 26.1 30.3 38.9 ~ 
-tr1 
-10 20 14.5 23.7 27.6 30.5 32.1 34.7 37.7 41.3 46.1 53.6 69.0 ::0 
+00 8.4 13.6 15.8 17.4 18.3 19.8 21.4 23.5 26.1 30.3 38.9 ~ tr1 
+10 20 14.5 23.7 27.6 30.5 32.1 34.7 37.7 41.3 46.1 53.6 69.0 
+::0 
 ::::: 
 60 10.5 16.9 19.7 21.7 22.8 24.6 26.7 29.2 32.5 37.8 48.5 z 
 120 9.6 15.4 17.9 19.8 20.8 22.4 24.3 26.6 29.7 34.4 44.2 ~ 
 00 8.8 14.1 16.4 18.1 19.0 20.5 22.2 24.3 27.0 31.3 40.0 0 
 11 20 15.4 25.2 29.3 32.4 34.0 z 36.8 39.9 43.7 48.7 56.6 72.8 0 
 60 11.0 19.5 22.6 24.9 26.1 28.2 30.6 33.5 37.2 43.2 55.3 'Tl 
-Cll 120 10.0 16.1 18.6 20.5 21.6 23.3 25.2 27.6 30.7 35.6 45.7 > 
+Cll 
+120 10.0 16.1 18.6 20.5 21.6 23.3 25.2 27.6 30.7 35.6 45.7 > 
 00 9.1 14.6 17.0 18.7 19.6 21.1 22.9 25.0 27.8 32.2 41.1 ::::: 
 '1:1 
-t"' 12 20 16.4 26.6 31.0 34.2 35.9 38.8 42.1 46.1 51.4 59.6 76.5 tr1 
-60 11.6 18.5 21.4 23.6 24.8 26.7 29.0 31.7 35.2 40.8 52.1 Cll 
+t"' 
+12 20 16.4 26.6 31.0 34.2 35.9 38.8 42.1 46.1 51.4 59.6 76.5 tr1 
+60 11.6 18.5 21.4 23.6 24.8 26.7 29.0 31.7 35.2 40.8 52.1 
+Cll 
 N 120 10.5 16.7 19.4 21.3 22.4 24.1 26.2 28.6 31.8 36.8 47.1 tr1 
 00 9.5 15.1 17.5 19.3 20.2 21.8 23.6 25.7 28.6 33.0 42.1 
 13 20 17.3 28.1 32.7 36.0 37.8 40.8 44.3 48.5 54.0 62.6 80.2 
@@ -1653,8 +1720,11 @@ u v .25 .50 .60 2/3 .70 .75 .80 .85 .90 .95 .99
 14 20 18.3 29.5 34.3 37.8 39.7 42.9 46.5 50.8 56.6 65.5 83.8 
 60 12.6 20.0 23.2 25.5 26.7 28.8 31.2 34.0 37.8 43.7 55.6 
 120 11.3 17.9 20.7 22.8 23.9 25.7 27.9 30.4 33.8 39.0 49.8 
-00 10.1 16.0 18.5 20.4 21.3 23.0 24.8 27.1 30.3 34.6 44.0 "' 15 20 19.2 31.0 36.0 39.6 41.6 44.9 48.7 53.2 59.1 68.5 87.5 ~ 60 13.1 20.8 24.0 26.4 27.7 29.8 32.2 35.2 39.0 45.1 57.4 c: 
-120 11.7 18.5 21.4 23.5 24.7 26.5 28.7 31.3 34.8 40.1 51.1 I""' 
+00 10.1 16.0 18.5 20.4 21.3 23.0 24.8 27.1 30.3 34.6 44.0 
+"' 15 20 19.2 31.0 36.0 39.6 41.6 44.9 48.7 53.2 59.1 68.5 87.5 ~ 
+60 13.1 20.8 24.0 26.4 27.7 29.8 32.2 35.2 39.0 45.1 57.4 c: 
+120 11.7 18.5 21.4 23.5 24.7 26.5 28.7 31.3 34.8 40.1 51.1 
+I""' 
 ~ 
 00 10.4 16.5 19.0 20.9 21.9 23.5 25.4 27.7 30.7 35.4 44.9 ~ 
 I""' 
@@ -1666,34 +1736,46 @@ lil'
 20 20 23.8 38.1 44.1 48.5 50.9 54.8 59.3 64.8 71.9 83.0 105.6 0 z 60 15.5 24.4 28.1 30.8 32.2 34.6 37.4 40.7 45.1 51.8 65.6 > 120 13.6 21.3 24.5 26.8 28.1 30.2 32.6 35.5 39.3 45.2 57.2 z 
 0 
 00 11.8 18.5 21.2 23.2 24.3 26.1 28.2 30.6 33.9 38.9 49.0 (') 
-0 24 20 27.4 43.7 50.5 55.5 58.2 62.7 67.8 73.9 81.9 94.4 119.8 lil' 
+0 
+24 20 27.4 43.7 50.5 55.5 58.2 62.7 67.8 73.9 81.9 94.4 119.8 lil' 
 60 17.4 27.1 31.2 34.1 35.7 38.3 41.3 45.0 49.7 57.0 71.9 lil' m 
-120 15.0 23.4 26.8 29.4 30.7 33.0 35.6 38.7 42.7 49.0 61.8 I""' > 
-00 12.8 19.9 22.8 24.9 26.1 27.9 30.1 32.7 36.1 41.3 51.9 ~ -0 
+120 15.0 23.4 26.8 29.4 30.7 33.0 35.6 38.7 42.7 49.0 61.8 I""' 
+> 
+00 12.8 19.9 22.8 24.9 26.1 27.9 30.1 32.7 36.1 41.3 51.9 ~ 
+-0 
 30 20 32.8 52.1 60.1 65.9 69.1 74.3 80.3 87.5 96.8 111.4 141.0 z 
 60 20.1 31.1 35.7 39.0 40.8 43.7 47.1 51.1 56.4 64.5 81.0 > z 
 120 14.5 23.4 27.1 29.7 31.2 33.6 36.3 39.6 43.9 50.6 64.0 > I""' 
-00 14.1 21.8 24.9 27.2 28.4 30.4 32.7 35.5 39.1 44.6 55.9 -< Vl r.;;
+00 14.1 21.8 24.9 27.2 28.4 30.4 32.7 35.5 39.1 44.6 55.9 -< Vl 
+r.;;
 
 \C) 
 ~ 
 >" 
-....,) > = t"" ttl fl) 
+....,) 
+> = t"" 
+ttl 
+fl) 
 > 
 40 20 41.7 65.9 75.9 83.2 87.1 93.6 101.0 109.9 121.5 139.5 176.1 z 
-0 60 24.4 37.5 42.9 46.8 48.9 52.4 56.3 61.0 67.1 76.6 95.7 ....,) 
+0 
+60 24.4 37.5 42.9 46.8 48.9 52.4 56.3 61.0 67.1 76.6 95.7 ....,) 
 120 20.0 30.9 35.3 38.5 40.2 43.1 46.3 50.1 55.2 62.9 78.5 ::r: ttl 
 QO 16.1 24.5 28.0 30.5 31.8 34.0 36.6 39.6 43.5 49.5 61.6 
 ~ 48 20 48.8 76.9 88.5 96.9 101.4 108.9 117.5 127.7 141.2 161.9 203.9 
 60 27.8 42.5 48.5 52.9 55.2 59.1 63.5 68.7 75.5 88.0 107.0 "' 3::: 120 22.6 34.4 39.2 42.7 44.6 47.7 51.2 55.4 60.9 69.3 86.2 
-~ QO 17.5 26.5 30.2 32.9 34.3 36.6 39.3 42.5 46.6 52.9 65.6 
+~ 
+QO 17.5 26.5 30.2 32.9 34.3 36.6 39.3 42.5 46.6 52.9 65.6 
 60 20 59.4 93.4 107.3 117.4 122.9 131.9 142.2 154.5 170.5 195.4 245.6 -0 
 60 32.9 50.0 56.9 62.0 64.7 69.1 74.1 60.2 88.0 100.0 124.0 z 
 0 120 26.2 39.6 45.1 49.0 51.1 54.6 58.5 63.3 69.4 78.8 97.5 ..., 
-QO 19.4 29.2 33.2 36.0 37.6 40.1 43.0 46.4 50.8 57.6 71.1 fl) > 
+QO 19.4 29.2 33.2 36.0 37.6 40.1 43.0 46.4 50.8 57.6 71.1 
+fl) 
+> 
 120 20 112.3 175.3 201.0 219.6 229.7 246.2 265.0 287.5 316.8 362.0 453.3 3::: 
 "a 
-60 57.3 86.1 97.7 106.0 110.5 117.7 126.0 135.8 148.4 167.9 206.4 t"" ttl 
+60 57.3 86.1 97.7 106.0 110.5 117.7 126.0 135.8 148.4 167.9 206.4 t"" 
+ttl 
 120 42.9 63.9 72.2 78.2 81.5 86.8 92.7 99.8 109.0 123.0 150.6 ~ 
 QO 26.7 39.6 44.7 48.4 50.4 53.7 57.4 61.7 67.4 76.1 93.3 N ttl 
 ~ 
@@ -1701,7 +1783,8 @@ QO 26.7 39.6 44.7 48.4 50.4 53.7 57.4 61.7 67.4 76.1 93.3 N ttl
 
 Table 9.4.2 ""' Ul 
 ;>,.Values of the F Test as a Function of Power, u, and v N 
-a= .05 ---
+a= .05 
+---
 Power 
 u v .25 .50 .60 213 .70 .75 .80 .85 .90 .95 .99 
 20 1.9 4.1 5.3 6.2 6.7 7.5 8.5 9.7 11.4 14.1 20.1 
@@ -1717,7 +1800,8 @@ u v .25 .50 .60 213 .70 .75 .80 .85 .90 .95 .99
 )11:1 
 3 20 3.2 6.9 8.6 9.9 10.6 11.8 13.2 14.9 17.2 20.9 28.7 m 
 Cl 
-60 2.8 6.0 7.5 8.6 9.3 10.3 11.5 13.0 15.0 18.3 25.1 )11:1 m 
+60 2.8 6.0 7.5 8.6 9.3 10.3 11.5 13.0 15.0 18.3 25.1 )11:1 
+m 
 120 2.7 5.8 7.3 8.4 9.0 10.0 11.1 12.6 14.5 17.7 24.3 til til 
 00 2.7 5.8 7.2 8.2 8.8 9.8 10.9 12.3 14.2 17.2 23.5 0 z 
 4 20 3.8 8.0 9.9 11.4 12.2 13.5 15.0 16.9 19.5 23.5 32.1 > 
@@ -1741,21 +1825,26 @@ I:)
 7 20 5.4 11.0 13.4 15.3 16.3 18.0 19.9 22.3 25.5 30.5 41.0 IC 
 60 4.4 8.8 10.8 12.3 13.1 14.5 16.0 17.9 20.5 24.5 33.0 :... 
 120 4.1 8.3 10.2 11.6 12.4 13.6 15.1 16.9 19.4 23.2 31.2 >' 
-00 3.9 8.0 9.7 11.0 11.8 13.0 14.4 16.0 18.3 21.8 29.2 '"'I > 
+00 3.9 8.0 9.7 11.0 11.8 13.0 14.4 16.0 18.3 21.8 29.2 '"'I 
+> 
 8 20 5.9 11.9 14.5 16.5 17.6 19.4 21.5 24.0 27.4 32.7 43.8 = r" 
 60 4.7 9.4 11.5 13.0 13.9 15.3 17.0 19.0 21.6 25.8 34.6 ttl en 
 120 4.4 8.8 10.8 12.2 13.1 14.4 15.9 17.8 20.3 24.3 32.6 > 
-4.2 8.4 10.2 11.6 12.3 13.6 15.0 16.8 19.1 22.7 30.4 z 00 t:l 
-9 20 6.4 12.8 15.6 17.7 18.9 20.8 23.0 25.7 29.2 34.8 46.6 '"'I :c 
+4.2 8.4 10.2 11.6 12.3 13.6 15.0 16.8 19.1 22.7 30.4 z 
+00 t:l 
+9 20 6.4 12.8 15.6 17.7 18.9 20.8 23.0 25.7 29.2 34.8 46.6 '"'I 
+:c 
 60 5.0 10.0 12.2 13.8 14.7 16.2 17.9 20.0 22.7 27.1 36.2 ttl 
-0 120 4.7 9.3 11.4 12.9 13.7 15.1 16.7 18.7 21.3 25.4 33.9 ~ 00 4.2 8.8 10.7 12.1 12.9 14.2 15.6 17.4 19.8 23.6 31.4 ttl ,a 
+0 120 4.7 9.3 11.4 12.9 13.7 15.1 16.7 18.7 21.3 25.4 33.9 ~ 
+00 4.2 8.8 10.7 12.1 12.9 14.2 15.6 17.4 19.8 23.6 31.4 ttl ,a 
 10 20 6.9 13.7 16.7 18.9 20.1 22.1 24.4 27.3 31.0 37.0 49.2 ::: 
 60 5.3 10.5 12.8 14.5 15.4 17.0 18.7 20.9 23.8 28.3 37.7 z > 120 5.0 9.8 11.9 13.5 14.3 15.8 17.4 19.5 22.1 26.4 35.2 :::! 
 00 4.4 9.2 11.2 12.6 13.4 14.7 16.8 18.1 20.5 24.4 32.4 0 z 
-11 20 7.3 14.6 17.7 20.0 21.3 23.4 25.9 28.9 32.8 39.0 51.9 0 
-'t1 60 5.6 11.0 13.4 15.2 16.1 17.7 19.6 21.8 24.8 29.5 39.2 en 
+11 20 7.3 14.6 17.7 20.0 21.3 23.4 25.9 28.9 32.8 39.0 51.9 0 't1 
+60 5.6 11.0 13.4 15.2 16.1 17.7 19.6 21.8 24.8 29.5 39.2 en 
 120 5.2 10.2 12.4 14.0 14.9 16.4 18.1 20.2 23.0 27.3 36.4 > ::: 
-00 4.9 9.6 11.6 13.1 13.9 15.2 17.3 18.7 21.2 25.1 33.3 "" r" 
+00 4.9 9.6 11.6 13.1 13.9 15.2 17.3 18.7 21.2 25.1 33.3 
+"" r" 
 12 20 7.8 15.4 18.7 21.2 22.5 24.8 27.3 30.5 34.6 41.1 54.5 ttl 
 en 
 60 5.9 11.6 14.0 15.9 16.9 18.5 20.4 22.7 25.8 30.6 40.6 N 
@@ -1767,14 +1856,14 @@ en
 00 5.3 10.2 12.4 13.9 14.8 16.2 17.8 19.8 22.4 26.5 35.0 
 A. u. (Continued) ~
 
-Table 9.4.2 (Continued) ~ 
-olio. 
+Table 9.4.2 (Continued) ~ olio. 
 Power 
 u v .25 .50 .60 213 .70 .75 .80 .85 .90 .95 .99 
 14 20 8.7 17.1 20.8 23.5 24.9 27.4 30.2 33.6 38.0 45.1 59.6 
 60 6.5 12.6 15.2 17.2 18.2 20.0 22.0 24.5 27.7 32.8 43.4 
 120 5.9 11.5 13.9 15.7 16.6 18.2 20.1 22.4 25.3 30.0 39.7 
-CX> 5.5 10.6 12.7 14.3 15.2 16.7 18.3 20.4 23.0 27.2 35.8 10 
+CX> 5.5 10.6 12.7 14.3 15.2 16.7 18.3 20.4 23.0 27.2 35.8 
+10 
 15 20 9.2 18.0 21.8 24.6 26.1 28.7 31.6 35.1 39.8 47.1 62.2 3: 60 6.7 13.1 15.8 17.8 18.9 20.7 22.8 25.3 28.7 33.9 44.7 c: 
 120 6.1 11.9 14.3 16.2 17.2 18.8 20.7 23.1 26.1 30.9 40.8 I"" 
 :::! 
@@ -1782,16 +1871,19 @@ CX> 5.6 10.9 13.1 14.7 15.6 17.1 18.8 20.9 23.6 27.8 36.6 "'0
 I"" 
 18 20 10.5 20.5 24.8 27.9 29.6 32.5 35.7 39.7 44.9 53.0 69.8 I'll 
 :;o 
-60 7.5 14.5 17.4 19.6 20.8 22.8 25.0 27.8 31.4 37.0 48.6 I'll 0 120 6.8 13.0 15.7 17.6 18.7 20.5 22.5 25.0 28.2 33.3 43.8 :;o 
-CX> 6.1 11.7 14.1 15.8 16.8 18.3 20.1 22.3 25.2 29.6 38.8 I'll Vl Vl 
+60 7.5 14.5 17.4 19.6 20.8 22.8 25.0 27.8 31.4 37.0 48.6 I'll 
+0 120 6.8 13.0 15.7 17.6 18.7 20.5 22.5 25.0 28.2 33.3 43.8 :;o 
+CX> 6.1 11.7 14.1 15.8 16.8 18.3 20.1 22.3 25.2 29.6 38.8 I'll 
+Vl Vl 
 20 20 11.4 22.2 26.8 30.1 32.0 35.0 38.5 42.7 48.3 57.0 74.8 0 
 60 8.1 15.4 18.5 20.8 22.1 24.1 26.5 29.4 33.2 39.1 51.2 z > 120 7.2 13.7 16.5 18.6 19.7 21.6 23.7 26.3 29.6 34.9 45.8 z 
-6.4 12.3 14.7 16.5 17.5 19.1 21.0 23.2 26.1 30.7 40.1 0 
-CX> 8 24 20 13.2 25.5 30.7 34.5 36.6 40.0 43.9 48.7 54.9 64.7 84.7 :;o 
+6.4 12.3 14.7 16.5 17.5 19.1 21.0 23.2 26.1 30.7 40.1 0 CX> 
+8 24 20 13.2 25.5 30.7 34.5 36.6 40.0 43.9 48.7 54.9 64.7 84.7 :;o 
 60 9.1 17.2 20.6 23.1 24.5 26.7 29.3 32.5 36.6 43.0 56.0 :;o 
 I'll 
 120 8.0 15.1 18.2 20.4 21.6 23.6 25.9 28.6 32.3 37.9 49.5 ~ 
-CX> 7.0 13.3 15.9 17.8 18.8 20.5 22.5 24.8 27.9 32.8 42.6 o-i 0 
+CX> 7.0 13.3 15.9 17.8 18.8 20.5 22.5 24.8 27.9 32.8 42.6 o-i 
+0 
 30 20 15.9 30.4 36.5 41.0 43.4 47.4 52.0 57.6 64.9 76.2 99.4 z 
 60 10.5 19.8 23.6 26.6 28.0 30.5 33.4 36.9 41.5 48.6 63.1 > z 
 120 9.1 17.1 20.5 22.9 24.3 26.5 29.0 32.0 36.0 42.2 54.7 > I"" 
@@ -1803,34 +1895,31 @@ Cii
 >"' 
 ;! 
 til 
-t'"' 
-tTl til > 40 20 20.2 38.5 46.1 51.7 54.7 59.7 65.4 72.3 81.3 95.3 123.7 z 
+t'"' tTl 
+til 
+> 40 20 20.2 38.5 46.1 51.7 54.7 59.7 65.4 72.3 81.3 95.3 123.7 z 
 60 12.9 23.9 28.5 31.9 33.7 36.7 40.1 44.1 49.5 57.8 74.5 0 
 --! 
-120 10.9 20.2 24.1 26.9 28.4 31.0 33.8 37.3 41.8 48.8 63.0 ::t: 
-tTl 
+120 10.9 20.2 24.1 26.9 28.4 31.0 33.8 37.3 41.8 48.8 63.0 ::t: tTl 
 00 9.0 16.6 19.7 22.5 23.2 25.2 27.6 30.3 33.9 39.5 50.8 g 
-48 20 23.7 44.9 53.8 60.2 63.7 69.5 76.0 84.0 94.3 110.4 143.0 --! 
-tTl 60 14.7 27.1 32.3 36.0 38.1 41.4 45.2 49.7 55.6 64.8 83.3 :;o 
+48 20 23.7 44.9 53.8 60.2 63.7 69.5 76.0 84.0 94.3 110.4 143.0 --! tTl 
+60 14.7 27.1 32.3 36.0 38.1 41.4 45.2 49.7 55.6 64.8 83.3 :;o 
 120 12.2 22.5 26.8 29.9 31.6 34.3 37.5 41.3 46.2 53.8 69.1 ~ 
-00 9.8 18.0 21.3 23.8 25.1 27.2 29.7 32.6 36.5 42.4 54.3 ~ 
---! 
+00 9.8 18.0 21.3 23.8 25.1 27.2 29.7 32.6 36.5 42.4 54.3 ~ --! 
 60 20 26.6 51.7 62.0 69.6 73.7 80.4 88.2 97.4 109.5 128.3 166.3 0 
 60 19.9 35.0 41.1 45.5 47.9 51.9 56.3 61.7 68.7 79.4 101.0 z 
 120 14.2 26.0 30.9 34.4 36.3 39.4 42.9 47.1 52.7 61.2 78.2 0 .., 
-00 10.9 19.9 23.5 26.2 27.6 29.9 32.6 35.8 39.9 46.3 59.0 til > 
-120 20 49.9 96.4 115.4 129.3 136.8 156.7 163.1 179.9 201.7 235.5 303.9 ~ 
-"1:1 
-60 30.5 55.3 65.2 72.4 76.3 82.6 89.7 98.3 109.3 126.2 159.9 t'"' 
-tTl 
+00 10.9 19.9 23.5 26.2 27.6 29.9 32.6 35.8 39.9 46.3 59.0 til 
+> 
+120 20 49.9 96.4 115.4 129.3 136.8 156.7 163.1 179.9 201.7 235.5 303.9 ~ "1:1 
+60 30.5 55.3 65.2 72.4 76.3 82.6 89.7 98.3 109.3 126.2 159.9 t'"' tTl 
 120 23.5 42.2 49.7 55.1 58.0 62.7 68.1 74.5 82.8 95.5 120.7 til 
-00 15.2 27.2 32.0 35.5 37.3 40.4 43.9 48.0 53.4 61.6 78.1 N 
-tTl 
+00 15.2 27.2 32.0 35.5 37.3 40.4 43.9 48.0 53.4 61.6 78.1 N tTl 
 a
 
 456 9 MULTIPLE REGRESSION AND CORRELATION ANALYSIS 
 Table 9.4.2 gives for block u = 4, power = .90, at a trial value v = 120, 
-).. = 16.0. Formula (9.4.4) now gives N = 16.0 (1 -.12)/.12 = 117. Reiter
+).. = 16.0. Formula (9.4.4) now gives N = 16.0 (1 - .12)/.12 = 117. Reiter
 ating would produce little if any change. This tactic has thus resulted in a re
 duction inN demand from 153 to 117, that is, by 240Jo. 
 The increase in ).., and therefore with N as u increases, which is apparent 
@@ -1842,29 +1931,31 @@ crease) when u is large, but the rate of spurious rejections of null hypotheses
 (experimentwise a) increases as well (Cohen & Cohen, 1983, pp. 166-169). 
 9.19 A behavioral scientist, working in a relatively uncharted area, 
 plans to relate a set of 5 IVs to a dependent variable using MRC. With no 
-clear idea of what the population R~.8 is likely to be, he determines the necl 
-essary N for a range of possible R~.8 values. Using power = .80, and a = 
+clear idea of what the population R~. 8 is likely to be, he determines the necl 
+essary N for a range of possible R~. 8 values. Using power = .80, and a = 
 .01 and .05, he consults Tables 9.3.1 and 9.3.2 and using Equations (9.4.2) 
 and (9.4.4) generates the following table of N's: 
-R~.8 .02 .05 
+R~. 8 .02 .05 
 a = .01 884 347 
-a = .05 632 248 .10 .15 
+a = .05 632 248 
+.10 .15 
 166 108 
-121 78 .20 .25 .30 .35 
+121 78 
+.20 .25 .30 .35 
 77 60 50 41 
 57 44 36 30 
 Let us assume that, upon reviewing this table, he narrows down the prob
 lem by deciding to use a = .OS as his criterion. He then may reconsider his 
-sense of the likely magnitude of R~.8 and decide, somewhat uncertainly, to 
+sense of the likely magnitude of R~. 8 and decide, somewhat uncertainly, to 
 posit it to be .1 0 (let us say), and use N = 120. 
 A Bayesian-inspired alternative procedure is worth consideration. In
 stead of expressing his alternative hypothesis as a point (R~.a = .10), he 
 may express it as a distribution of subjective probabilities among the Rta by 
-assigning P (probability) values to the alternative R~.8 possibilities such that 
+assigning P (probability) values to the alternative R~. 8 possibilities such that 
 the P values add up to 1.00. He has enough of an idea of the likely strength 
-of the effect to consider some values of R~.8 to be much more likely than 
+of the effect to consider some values of R~. 8 to be much more likely than 
 others, and even to scale these in this manner. For simplicity, let us assume 
-that he rules out completely (assigns P = 0 to) R~.8 values outside the range 
+that he rules out completely (assigns P = 0 to) R~. 8 values outside the range 
 of .05 to .15, and within that range, assigns P.os = .3, P.10 = .5, and P.1s = 
 .2. He then uses the Pi as weights to yield a value of N, e.g., 
 (9.4.4) 
@@ -1892,10 +1983,10 @@ Table 9.4.2 gives for u = 3, power = .80, at trial v = 120,). = II. I. For
 mula (9.4.3) gives N = 11.1/.0784 = 142, which does not change on itera
 tion using (9.4.2), and is in good agreement with the value found in example 
 8.10. 
-9.4.2 CASE 1: TEST OF R~·A,B -R~·A• MODEL I ERROR. In the test of 
+9.4.2 CASE 1: TEST OF R~·A,B - R~·A• MODEL I ERROR. In the test of 
 the increase in R2 that occurs when set B (containing u IVs) is added to set A 
-(containing w IVs), the PVE is I -RtA.a -R~·A• and its df given by for
-mula (9.3. 7) as v = N - u - w -1. Substituting this in formula (9.4.1) and 
+(containing w IVs), the PVE is I - RtA.a - R~·A• and its df given by for
+mula (9.3. 7) as v = N - u - w - 1. Substituting this in formula (9.4.1) and 
 solving for N gives 
 (9.4.6) ). 
 N = f2 + w. 
@@ -1904,7 +1995,7 @@ If 12 is expressed as a function of R~.A and R~·A,a as given for Case I in
 (9.4.7) 
 Expressing the Case I 12 as a function of the squared multiple partial correla
 tions, R~a-A• as given by formula (9.2.7), gives 
-(9.4.8) N = ).(1 -R~a-A) R2 + w. 
+(9.4.8) N = ).(1 - R~a-A) R2 + w. 
 YB•A
 
 458 9 MULTIPLE REGRESSION AND CORRELATION ANALYSIS 
@@ -1935,7 +2026,8 @@ Now consider that in the same investigation, in example 9.17 for the Case
 0 test on age, the specifications (a = .01, u = 3, f2 = .15, power = .80) re
 sulted in N = 108 cases. For this N, the power for the test on education 
 partialling age may be found by determining from formula (9.3.8) that A = 
-.16 (3 + 102 + 1) = 17 .0, which, from power Table 9.3.1 yields for u = 2, v = 102, by interpolation, power = .87. 
+.16 (3 + 102 + 1) = 17 .0, which, from power Table 9.3.1 yields for u = 2, v 
+= 102, by interpolation, power = .87. 
 9.22 In another phase of the same sociological investigation of ASM 
 correlates described in example 9.1 0, the effect of ethnic group membership, 
 controlling (adjusting) for age and education (represented polynomially) 
@@ -1944,8 +2036,8 @@ of 4 ( = u) artificial variates carrying information about group membership
 (in one of five groups). Set A now contains the 5 ( = w) covariate IVs carry
 ing age and education information. It was posited that the covariates ac
 counted for .25 ( = R~.~ of the ASM variance, to which ethnic group mem
-bership added another .05, thus R~·A,B -R~.A = .05, R~·A,s = .30, and the 
-Case 1 f2 of (9.2.3) is .05/(1-.30) = .0714. When to these specifications are
+bership added another .05, thus R~·A,B - R~.A = .05, R~·A,s = .30, and the 
+Case 1 f2 of (9.2.3) is .05/(1- .30) = .0714. When to these specifications are
 
 9.4 ). TABLES AND THE DETERMINATION OF SAMPLE SIZE 459 
 added a = .01 and N = 90, it was found that the power of the F test on 
@@ -1959,7 +2051,7 @@ have power = .80? The specifications are:
 a= .01, u = 4, 12 = .0714, power= .80. 
 Table 9.4.1 in block u = 4 for column power = .80 gives A = 17.6 for a 
 trial v = 120. Then (9.4.6) gives N = 17.6/.0714 + 5 = 251. This implies 
-(9.3. 7) v = 251 - 4 -5 -1 = 241. Reiteration with (9.4.2) yields A = 17.1, 
+(9.3. 7) v = 251 - 4 - 5 - 1 = 241. Reiteration with (9.4.2) yields A = 17.1, 
 hence (9.4.6) N = 17.1/.0714 + 5 = 244. This is a rather large sample, and 
 it helps not a bit to use the alternative formula (9.4.7)-it gives, as it must, 
 the same result. This test demands 2& times the N required by the other, and 
@@ -1984,7 +2076,7 @@ should be). Assume that a = .01, and that the power desired is .90. The
 complete specifications are thus: 
 a= .01, u = 2, R~B·A = .10, power= .90. 
 In Table 9.4.1, for u = 2, power= .90, we find A= 18.0 forthetrialv = 
-120. Since ES is expressed as R~.8, Equation (9.4.8) is used: N = 18.0 (1 -
+120. Since ES is expressed as R~. 8 , Equation (9.4.8) is used: N = 18.0 (1 -
 .10)/ .10 + 8 = 170, which iterates to 169.
 
 460 9 MULTIPLE REGRESSION AND CORRELATION ANALYSIS 
@@ -2002,7 +2094,7 @@ lection costs by testing whether they significantly (a = .05) increase the sam
 ple R2 provided by the other three, dropping them if they fail to do so. This is 
 a Case 1 MRC test, with set B made up ofthe 2 ( = u) IVs under scrutiny, and 
 set A of the other 3 ( = w). It was posited that all five had a population PV of 
-.10 (= R~·A,8), and that set B uniquely accounted for .04 (= R~·<B·A)) of 
+.10 (= R~·A, 8 ), and that set B uniquely accounted for .04 (= R~·<B·A)) of 
 that amount. It was found that N = 95 resulted in such low power (.42) that 
 this planned strategy would be a poor one. 
 We now ask what N would be required to make the nonsignificance of 
@@ -2013,7 +2105,7 @@ Type II error-b is the rate of failing to reject a false null hypothesis. As
 sume he decides b = .10, so the power desired is .90. Now the specifications 
 are complete: 
 a= .05, u = 2, R~·<A·B) = .04 power = .90. 
-1 -R~•A,B = .90, 
+1 - R~•A,B = .90, 
 Table 9.4.2 gives A = 12.8 for u = 2, trial v = 120, power = .90. For
 mula (9.4.7) then gives N = 12.8 (.90)/.04 + 3 = 291. Reiterating with v 
 = 291 - 2 - 3 - 1 = 285 via (9.4.2) gives A = 12.7 and N = 289. He must 
@@ -2035,7 +2127,7 @@ A now containing the other 4 ( = w). It was found that for N = 95, power
 was only .33 for the two t (or F) tests. Again, we invert the problem and ask 
 what N would be required for power to be .90. The specifications: 
 a= .05, U = 1, r;.(X•A) = .03 power= .90. 
-I -R;..A,B = .90, 
+I - R;..A,B = .90, 
 In block u = 1 of Table 9.4.2, for both v = 120 and v = oo, A = 10.5 at 
 power = .90. Thus, N = 10.5 (.90)/.04 + 3 = 319 (with no iteration neces
 sary). Even for power = .80, for both v = 120 and v = oo, A = 7 .8, so N = 
@@ -2047,7 +2139,7 @@ short of a sample of infinite size, hence the population, can prove such a
 statement. But in many circumstances, all that is intended by "proving" the 
 null hypothesis is that the ES is not necessarily zero but small enough to be 
 negligible, i.e., no larger than I (Section 1.5.5). How large I is will vary with 
-the substantive context. Assume, for example, that ES is expressed as 12, and 
+the substantive context. Assume, for example, that ES is expressed as 12 , and 
 that the context is such as to consider 12 no larger than .02 to be negligible; 
 thus I = .02. Then, one sets a large value for power, say .95, hence the Type 
 II error probability, b = .05. If one then sets a at some conventionally small 
@@ -2076,11 +2168,11 @@ nificant result with N = 30 or 50, or 100, are clearly unwarranted, even when
 "no" is qualified, as intended, to mean negligible. They are yet further symp
 toms of the relative neglect of power analysis in research inference in the be
 havioral sciences. 
-9.4.3 CASE 2: TEST OF R~·A,B -R~·A• MODEL 2 ERROR. The determi
+9.4.3 CASE 2: TEST OF R~·A,B - R~·A• MODEL 2 ERROR. The determi
 nation of N proceeds here exactly as in Case 1, except that PV E is now 1 -
 R~·A,a,c; set C is recruited to reduce PV E• while not involved in the defini
 tion of the source of Y variance being tested. Since Model2 error dl is now v 
-= N -u -w -z -1, substituting in the general formula (9 .4.1) and solv
+= N - u - w - z - 1, substituting in the general formula (9 .4.1) and solv
 ing for N gives 
 (9.4.9) N = >.. + w + z. f2 
 Expressing Case 2 12 as a function of the three R2s involved then gives 
@@ -2097,12 +2189,12 @@ erarchy were to be considered: five demographic-socioeconomic IVs (D),
 three psychiatric history variables (H), and four symptom scale scores deter
 mined at time of admission (S). The tests to be performed were forD, H•D, 
 and S·D, H, this pattern reflecting the presumed causal priority of the three 
-factors. Since the PVE is 1 -R~.o,H,s• the tests of D and H·D are Case 2 
+factors. Since the PVE is 1 - R~.o,H,s• the tests of D and H·D are Case 2 
 tests. The significance criterion is a = .01 throughout. 
 It was posited that D accounted for .10 of theY variance, H·D for .06, 
 and S· D,H for .04. The additivity of semi partial R2s in this type of hierarchi
 cal pattern implies that R~.o,H,s = .10 + .06 + .04 = .20, so the Model 2 
-PV E = 1 -.20 = .80 throughout. For the test on H • D (letting H = set B, D 
+PV E = 1 - .20 = .80 throughout. For the test on H • D (letting H = set B, D 
 = set A, and S = set C), the 12 from formula (9.2.4) is .06/.80 = .075. When
 
 9.4 >.TABLES AND THE DETERMINATION OF SAMPLE SIZE 463 
@@ -2145,12 +2237,12 @@ for these two tests the determination of N when considered as Case 2 of an
 
 464 9 MULTIPLE REGRESSION AND CORRELATION ANALYSIS 
 MRC analysis. Repetition of the details of how interaction IVs are created 
-and how the sets are defined is omitted here-the reader is referred to exam
+and how the sets are defined is omitted here- the reader is referred to exam
 ple 9.14 for these; only the highlights and specifications are given. 
 Fixed factorial designs are traditionally analyzed with all main effects 
 and interaction sources of Y variance removed from error, so PV E is the 
 complement of the PV accounted for by all u + w + z = 23 ( = 2 x 3 x 4 
--1) IVs which collectively carry the cell membership information. For the 
+- 1) IVs which collectively carry the cell membership information. For the 
 test on the G x K interaction, whose f2 was posited as .0625 and u = 6, the 
 power at a = .05 was found to be .40 when (total) N = 120 was assumed. To 
 attain a conventional power of .80 for this test, what N would be required? 
@@ -2177,17 +2269,17 @@ provide an adequate test of the curvilinearity of a regression. In example
 9.15, we returned to the sociological investigation of the relationship of atti
 tude toward socialized medicine (ASM = Y) to age to determine the power 
 of tests which would appraise the shape of this relationship. Age was repre
-sented polynomially as X, X2, and X3, and it posited that this group of 3 IVs 
+sented polynomially as X, X2 , and X3, and it posited that this group of 3 IVs 
 accounted for .13 of the ASM variance (hence PVE = .87). It was also pos
 ited that X alone (linear age) could account for .08 of the ASM variance, the 
-balance (.05) requiring the curvilinear aspects X2 and X3• When N was taken
+balance (.05) requiring the curvilinear aspects X2 and X3 • When N was taken
 
 9.4 ). TABLES AND THE DETERMINATION OF SAMPLE SIZE 465 
 as 90, at a = .01 it was found that the test of the linear component of age had 
 power of only .59, but that at a = .05, it reached a satisfactory power of .80. 
 The analysis of the curvilinear components proved to be another matter 
-entirely. Treating X2 and X3 as set 8 (u = 2), and X as set A, R~.A.a -R~.A = 
-.13 -.08 = .05, and f2 = .0575; at a = .05, u = 2, for N = 90, power was 
+entirely. Treating X2 and X3 as set 8 (u = 2), and X as set A, R~.A.a - R~.A = 
+.13 - .08 = .05, and f2 = .0575; at a = .05, u = 2, for N = 90, power was 
 only .50. Even when all the .05 curvilinear variance was assigned to X2 (actu
 ally X2•X), so that u was reduced from 2 to 1, power for N = 90 at a = .05 
 was still only.60. 
@@ -2197,9 +2289,9 @@ a= .05, u = 2, t2 = .0575, power= .80.
 Table 9.4.2 gives for these specifications A = 9.7 which is unchanged by 
 iteration, so (9.4.9) yields N = 9.7/.0575 + 1 + 1 = 171, about twice theN 
 originally considered. 
-Even if all the curvilinearity is assigned to X2, u becomes 1, and for power 
+Even if all the curvilinearity is assigned to X2 , u becomes 1, and for power 
 = .80, N works out to 139. 
 The amount of curvilinearity of ASM on age posited here is not negligi
 ble-it would be readily perceived, for example, in a scatter diagram. Yet it 
-would take an N of 150 -200 for adequate power to demonstrate it statisti
+would take an N of 150 - 200 for adequate power to demonstrate it statisti
 cally.
