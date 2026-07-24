@@ -3,7 +3,7 @@ source: "Statistical Power Analysis for the Behavioral Sciences"
 author: "Jacob Cohen"
 chapter: 12
 title: "Computational Procedures"
-tags: [cohen, power-analysis, statistics]
+tags: #cohen #power-analysis #statistics
 ---
 
 # Chapter 12: Computational Procedures

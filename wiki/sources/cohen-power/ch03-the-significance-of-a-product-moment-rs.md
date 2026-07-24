@@ -3,7 +3,7 @@ source: "Statistical Power Analysis for the Behavioral Sciences"
 author: "Jacob Cohen"
 chapter: 3
 title: "The Significance of a Product Moment rs"
-tags: [cohen, power-analysis, statistics]
+tags: #cohen #power-analysis #statistics
 ---
 
 # Chapter 3: The Significance of a Product Moment rs

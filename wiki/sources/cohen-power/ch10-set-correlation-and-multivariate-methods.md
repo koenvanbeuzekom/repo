@@ -3,7 +3,7 @@ source: "Statistical Power Analysis for the Behavioral Sciences"
 author: "Jacob Cohen"
 chapter: 10
 title: "Set Correlation and Multivariate Methods"
-tags: [cohen, power-analysis, statistics]
+tags: #cohen #power-analysis #statistics
 ---
 
 # Chapter 10: Set Correlation and Multivariate Methods

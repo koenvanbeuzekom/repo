@@ -3,7 +3,7 @@ source: "Statistical Power Analysis for the Behavioral Sciences"
 author: "Jacob Cohen"
 chapter: 7
 title: "Chi-Square Tests for Goodness of Fit and Contingency Tables"
-tags: [cohen, power-analysis, statistics]
+tags: #cohen #power-analysis #statistics
 ---
 
 # Chapter 7: Chi-Square Tests for Goodness of Fit and Contingency Tables

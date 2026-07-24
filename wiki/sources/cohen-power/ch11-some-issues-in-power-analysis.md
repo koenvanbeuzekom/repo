@@ -3,7 +3,7 @@ source: "Statistical Power Analysis for the Behavioral Sciences"
 author: "Jacob Cohen"
 chapter: 11
 title: "Some Issues in Power Analysis"
-tags: [cohen, power-analysis, statistics]
+tags: #cohen #power-analysis #statistics
 ---
 
 # Chapter 11: Some Issues in Power Analysis

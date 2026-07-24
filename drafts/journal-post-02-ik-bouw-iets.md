@@ -1,3 +1,9 @@
+---
+tags: [personal-brand, website, journal, draft]
+status: concept
+datum: 2026-06-08
+---
+
 # Ik bouw iets
 
 In augustus vertrek ik naar Zweden.

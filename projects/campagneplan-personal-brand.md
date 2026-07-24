@@ -1,3 +1,8 @@
+---
+tags: [project, personal-brand, campagne]
+status: active
+---
+
 # Campagneplan — Personal Brand Koen van Beuzekom
 
 > Gegenereerd: 2026-06-06

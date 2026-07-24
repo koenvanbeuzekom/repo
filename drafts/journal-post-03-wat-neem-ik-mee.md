@@ -1,3 +1,9 @@
+---
+tags: [personal-brand, website, journal, draft, referentie]
+status: referentie
+datum: 2026-07-03
+---
+
 # Wat neem ik mee naar Zweden?
 
 Over zes weken rijd ik naar Jönköping.

@@ -1,7 +1,7 @@
 ---
 source: "Statistical Power Analysis for the Behavioral Sciences"
 author: "Jacob Cohen"
-tags: [cohen, power-analysis, statistics]
+tags: #cohen #power-analysis #statistics
 ---
 
 # Cohen – Statistical Power Analysis for the Behavioral Sciences (2nd ed.)

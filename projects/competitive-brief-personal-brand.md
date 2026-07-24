@@ -1,3 +1,8 @@
+---
+tags: [project, personal-brand, research]
+status: active
+---
+
 # Competitive Brief — Personal Brand Koen van Beuzekom
 
 > Gegenereerd: 2026-06-06

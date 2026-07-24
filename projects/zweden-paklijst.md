@@ -1,3 +1,8 @@
+---
+tags: [zweden, vertrek, checklist]
+aangemaakt: 2026-07-23
+---
+
 # Zweden-paklijst — 10 maanden Jönköping
 
 > Vertrek: ± augustus 2026, per auto. Master Strategic Marketing, Jönköping University.
@@ -45,15 +50,17 @@
 
 - [ ] 1 goed koksmes
 - [ ] De pan waar ik aan gehecht ben
-- [ ] Kruiden & specerijen voorraad (duur/onvindbaar in ICA)
+- [ ] **Kruiden & specerijen** (dekken de prep-maaltijden; duur in ICA): komijn, paprikapoeder (zoet + gerookt), chilipoeder/chilivlokken, knoflookpoeder, Italiaanse kruiden/oregano, curry/garam masala, kaneel, laurier, zwarte peper + bouillonblokjes (kip/groente). → aanvullen bij de Duitsland-inkoopstop (dm/Rossmann, spotgoedkoop). **Niet meenemen:** zout (goedkoop + voor fermentatie), dille (Zweeds/vers), verse knoflook/ui/citroen/gember
 - [ ] Typisch NL: hagelslag, pindakaas, stroopwafels (ook als cadeau/icebreaker)
 - [ ] Cabau-fles
 - [ ] NIET: servies, bestek, pannen-set, keukenmachines → IKEA Jönköping
 
 ## 🛏️ Kamer & huishouden
 
-- [ ] Dekbedovertrek + hoeslaken (1 set van thuis = thuisgevoel; rest daar)
-- [ ] Handdoeken (2)
+> **Råslätt (JU-bevestigd 2026-07-23):** inbegrepen = bed (90×210), dekbed, kussen, kledingkast. **NIET inbegrepen = lakens/hoeslaken én handdoeken** → dus meenemen of daar kopen, essentieel.
+
+- [ ] Hoeslaken(s) + dekbedovertrek — **niet door JU geleverd** (1 set van thuis = thuisgevoel; rest daar/IKEA)
+- [ ] Handdoeken (2) — **niet door JU geleverd**
 - [ ] NIET: dekbed, kussens, lampen, opbergers → IKEA
 - [ ] Klein gereedschap/multitool
 - [ ] Wasmiddel-strips voor de eerste weken

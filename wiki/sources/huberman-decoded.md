@@ -1,7 +1,7 @@
 ---
 source: "Andrew Huberman Decoded"
 author: "Success Decoded"
-tags: [huberman, neuroscience, health, summary]
+tags: #huberman #neuroscience #health #summary
 ---
 
 # Andrew Huberman Decoded

@@ -1,7 +1,7 @@
 ---
 source: "G*Power 3.1 Manual"
 author: "Faul, Erdfelder, Lang, Buchner"
-tags: [gpower, power-analysis, statistics, tools]
+tags: #gpower #power-analysis #statistics #tools
 ---
 
 # G*Power 3.1 Manual
